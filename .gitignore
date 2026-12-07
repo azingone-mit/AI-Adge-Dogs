@@ -7,6 +7,9 @@ artifacts/fold_models.pkl
 data/
 deck/
 evaldata/
+local_app/.venv/
+local_app/bundle/photos/
+local_app/runs_local/
 train_images/
 train_metadata/
 train_sentiment/

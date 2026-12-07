@@ -3,11 +3,11 @@ import numpy as np
 import pandas as pd
 import pulp
 import actions as A
-from simulate import combo_table
 
 
 def candidate_table(kennel, models, costs, paid=A.PAID_ACTIONS):
     """Rows = (listing, action combination) with total RM cost and expected animal-days. Free quick wins applied first."""
+    from simulate import combo_table   # lazy: needs LightGBM; the local app passes precomputed candidates instead
     k, combos, days = combo_table(kennel, models, paid)
     unit = {a: A.unit_cost(k, a, costs) for a in paid}
     elig = {a: A.eligible(k, a) for a in paid}

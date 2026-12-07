@@ -6,19 +6,25 @@ import numpy as np, pandas as pd, pulp
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
-from features import DATA                                    # noqa: E402
-from model import DAYS, expected_days_from_exceed            # noqa: E402
-from simulate import predict_exceed, load_final_models       # noqa: E402
-from optimize import candidate_table, rule_vet_first        # noqa: E402
 import actions as A                                          # noqa: E402
+from optimize import rule_vet_first                          # noqa: E402
+DATA = ROOT / "data"
 from copilot.checks import check_bio, STATUS, looks_adopted                 # noqa: E402
 from copilot import subagents as SA                          # noqa: E402
 
 MANDATORY = ["vaccinate", "deworm"]   # welfare floor: never traded away for adoption speed
-LABELS = {k: pd.read_csv(DATA / f"{k}_labels.csv") for k in ["breed", "color", "state"]}
-BREED = dict(zip(LABELS["breed"].BreedID, LABELS["breed"].BreedName))
-COLOR = dict(zip(LABELS["color"].ColorID, LABELS["color"].ColorName))
-STATE = dict(zip(LABELS["state"].StateID, LABELS["state"].StateName))
+def _labels():
+    """Breed, colour and state names: from data/ when the full pipeline is installed, else from the app bundle."""
+    import json
+    if (DATA / "breed_labels.csv").exists():
+        L = {k: pd.read_csv(DATA / f"{k}_labels.csv") for k in ["breed", "color", "state"]}
+        return (dict(zip(L["breed"].BreedID, L["breed"].BreedName)), dict(zip(L["color"].ColorID, L["color"].ColorName)),
+                dict(zip(L["state"].StateID, L["state"].StateName)))
+    b = json.loads((ROOT / "local_app" / "bundle" / "labels.json").read_text())
+    return tuple({int(k): v for k, v in b[n].items()} for n in ["breed", "color", "state"])
+
+
+BREED, COLOR, STATE = _labels()
 SEX = {1: "male", 2: "female", 3: "mixed group"}
 SIZE = {1: "small", 2: "medium", 3: "large", 4: "extra large", 0: "not specified"}
 FUR = {1: "short", 2: "medium", 3: "long", 0: "not specified"}
@@ -30,13 +36,21 @@ def _r(x, n=1):
 
 
 class Shelter:
-    def __init__(self, listings: pd.DataFrame, models, photo_dir=None, costs_path=None, name="Shelter"):
+    def __init__(self, listings: pd.DataFrame, models, photo_dir=None, costs_path=None, name="Shelter",
+                 base_days=None, candidates=None, bio_days=None):
+        """models=None with precomputed base_days, candidates and bio_days runs without LightGBM (the local app)."""
         self.k0 = listings.reset_index(drop=True).copy()
         self.models, self.name = models, name
+        self._pre_cand, self._bio_days = candidates, bio_days
         self.photo_dir = Path(photo_dir) if photo_dir else None
         self.costs_path = Path(costs_path) if costs_path else A.DEFAULT_COSTS
         self.costs = A.load_costs(self.costs_path)
-        self.base_days = expected_days_from_exceed(predict_exceed(models, self.k0), DAYS)
+        if base_days is not None:
+            self.base_days = np.asarray(base_days, dtype=float)
+        else:
+            from model import DAYS, expected_days_from_exceed
+            from simulate import predict_exceed
+            self.base_days = expected_days_from_exceed(predict_exceed(models, self.k0), DAYS)
         self.bios, self.photo_reviews, self.queue, self.outbox, self.events = {}, {}, [], [], []
         self.plan, self.alt_plan, self.price_info, self.report = None, None, None, None
         self._cand = None
@@ -44,6 +58,7 @@ class Shelter:
     # ---------- construction ----------
     @classmethod
     def from_rescuer(cls, rescuer_id, photo_dir=None, out_of_fold=True, **kw):
+        from simulate import load_final_models
         df = pd.read_csv(DATA / "pets_model_table.csv")
         idx = np.where(df.RescuerID == rescuer_id)[0]
         fold_file = ROOT / "artifacts" / "fold_models.pkl"   # made by src/run_effects.py; not committed (large)
@@ -169,10 +184,7 @@ class Shelter:
                 if not violations:
                     break
             en = res.get("bio_en", "")
-            k2 = self.k0.iloc[[i]].copy()
-            k2["DescWords"] = len(en.split())
-            k2["HasName"] = 1 if facts["name"] else 0
-            new_days = float(expected_days_from_exceed(predict_exceed(self.models, k2), DAYS)[0])
+            new_days = self._days_with_bio(i, len(en.split()), 1 if facts["name"] else 0)
             item = {"pet_id": pid, **res, "fact_check": "pass" if not violations else "FAIL",
                     "violations": violations, "attempts": tries, "attempt_violations": attempt_log,
                     "predicted_days_before": _r(self.base_days[i]), "predicted_days_with_bio": _r(new_days),
@@ -185,6 +197,16 @@ class Shelter:
             self.queue.append({"type": "bio", "pet_id": it["pet_id"], "status": it["status"]})
         return [{k: v for k, v in it.items() if k not in ("bio_ms",)} | ({"bio_ms": it["bio_ms"][:300]} if it.get("bio_ms") else {})
                 for it in out]
+
+    def _days_with_bio(self, i, words, has_name):
+        if self._bio_days is not None:   # precomputed for a 60+ word bio
+            return float(self._bio_days[i]) if words >= A.BIO_MIN_WORDS else float(self.base_days[i])
+        from model import DAYS, expected_days_from_exceed
+        from simulate import predict_exceed
+        k2 = self.k0.iloc[[i]].copy()
+        k2["DescWords"] = words
+        k2["HasName"] = has_name
+        return float(expected_days_from_exceed(predict_exceed(self.models, k2), DAYS)[0])
 
     def get_prices(self, refresh=False):
         import price_agent as P
@@ -206,7 +228,14 @@ class Shelter:
 
     def _candidates(self):
         if self._cand is None:
-            self._k, self._cand = candidate_table(self.k0, self.models, self.costs)
+            if self._pre_cand is not None and self.costs_path == A.DEFAULT_COSTS:
+                cand = self._pre_cand.copy()
+                unit = {a: A.unit_cost(self.k0, a, self.costs) for a in A.PAID_ACTIONS}
+                cand["cost"] = [sum(unit[a][i] for a in acts) for i, acts in zip(cand.i, cand.actions)]  # current prices
+                self._k, self._cand = self.k0, cand
+            else:
+                from optimize import candidate_table
+                self._k, self._cand = candidate_table(self.k0, self.models, self.costs)
         return self._k, self._cand
 
     def simulate(self, pet_id):
@@ -266,9 +295,17 @@ class Shelter:
             prob += pulp.lpSum(x[r] for r in g.index) == 1
         prob += A.PHOTOS_PER_SESSION * s >= pulp.lpSum(x[r] for r in c.index[c.pro == 1])
         prob += pulp.lpSum(c.cost[r] * x[r] for r in c.index) + session * s <= avail
-        prob.solve(pulp.PULP_CBC_CMD(msg=0, timeLimit=60))
-        ch = c.loc[[r for r in c.index if x[r].value() > 0.5]].sort_values("i")
-        sessions = int(round(s.value() or 0)); spend = float(ch.cost.sum() + session * sessions)
+        try:
+            prob.solve(pulp.PULP_CBC_CMD(msg=0, timeLimit=60))
+            ok = pulp.LpStatus[prob.status] == "Optimal"
+        except Exception:
+            ok = False
+        if ok:
+            ch = c.loc[[r for r in c.index if x[r].value() > 0.5]].sort_values("i")
+            sessions = int(round(s.value() or 0))
+        else:   # no working solver on this machine: greedy upgrades by animal-days saved per ringgit
+            ch, sessions = self._greedy(c[c.pro == 0], avail), 0
+        spend = float(ch.cost.sum() + session * sessions)
         q = k.Quantity.values
         base_ad = float((self.base_days * q).sum())
         free_ad = float(cand[cand.actions == ()].set_index("i").loc[range(len(k))].animal_days.sum())
@@ -304,6 +341,25 @@ class Shelter:
         self.plan = plan
         self.queue.append({"type": "spending_plan", "status": "awaiting approval", "spend_rm": _r(spend, 0)})
         return self.plan
+
+    @staticmethod
+    def _greedy(c, budget):
+        pick = {i: g.loc[g.cost.idxmin()] for i, g in c.groupby("i")}
+        left = budget - sum(r.cost for r in pick.values())
+        while True:
+            best, gain = None, 0.0
+            for i, g in c.groupby("i"):
+                cur = pick[i]
+                for idx, r in g.iterrows():
+                    dc, dd = r.cost - cur.cost, cur.animal_days - r.animal_days
+                    if dd > 0 and dc <= left and (dd / max(dc, 1e-6)) > gain:
+                        best, gain = (i, idx), dd / max(dc, 1e-6)
+            if best is None:
+                break
+            i, idx = best
+            left -= c.loc[idx].cost - pick[i].cost
+            pick[i] = c.loc[idx]
+        return pd.DataFrame(list(pick.values())).sort_values("i")
 
     def draft_message(self, to, subject, body, purpose):
         self.outbox.append({"to": to, "subject": subject, "body": body, "purpose": purpose, "status": "DRAFT, not sent"})
