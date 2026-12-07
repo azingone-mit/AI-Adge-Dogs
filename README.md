@@ -1,7 +1,5 @@
 # Kennel Optimizer: predicting days to adoption and spending a shelter's budget where it matters
 
-**Team:** Andrew Zingone and Michael Naber
-
 **15.071 The AI Edge, Project 1 (Predictive AI).** Audience: a data scientist at a Malaysian animal shelter or rescue network.
 
 ## Problem

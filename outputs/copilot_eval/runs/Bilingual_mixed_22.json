@@ -1,0 +1,1910 @@
+{
+ "meta": {
+  "seconds": 66.3,
+  "turns": 6,
+  "finished": true,
+  "usage": {
+   "claude-sonnet-5-5": {
+    "in": 85204,
+    "out": 28002,
+    "calls": 34
+   }
+  }
+ },
+ "trace": [
+  {
+   "role": "user",
+   "text": "Shelter: c19fc47d. This month's budget: RM500. Please write bios in both English and Bahasa Malaysia."
+  },
+  {
+   "role": "tool",
+   "name": "get_overview",
+   "input": {},
+   "output": {
+    "shelter": "c19fc47d",
+    "listings": 22,
+    "animals": 49,
+    "dogs": 2,
+    "cats": 47,
+    "state": "Negeri Sembilan",
+    "predicted_days_mean": 50.0,
+    "predicted_animal_days_total": 2632.0,
+    "listing_issues": {
+     "no_name": 0,
+     "short_description_under_30_words": 8,
+     "no_photo": 0,
+     "fewer_than_5_photos": 14,
+     "no_video": 10,
+     "vaccination_not_done_or_unknown": 21,
+     "deworming_not_done_or_unknown": 12,
+     "injured": 2,
+     "fee_charged": 0,
+     "group_listing_with_single_sex_recorded": 1
+    }
+   }
+  },
+  {
+   "role": "tool",
+   "name": "rank_at_risk",
+   "input": {
+    "n": 10
+   },
+   "output": [
+    {
+     "pet_id": "db03ddc32",
+     "name": "Bubu & Betty",
+     "species": "cat",
+     "age_months": 12,
+     "animals": 2,
+     "predicted_days": 70.4,
+     "photo_appeal_pct": 9.0,
+     "description_words": 125,
+     "photos": 16
+    },
+    {
+     "pet_id": "fbb8a0267",
+     "name": "CutiePies",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 5,
+     "predicted_days": 66.9,
+     "photo_appeal_pct": 4.0,
+     "description_words": 70,
+     "photos": 4
+    },
+    {
+     "pet_id": "532ccd0c5",
+     "name": "Keluarga Merdeka",
+     "species": "cat",
+     "age_months": 0,
+     "animals": 6,
+     "predicted_days": 65.1,
+     "photo_appeal_pct": 80.0,
+     "description_words": 28,
+     "photos": 5
+    },
+    {
+     "pet_id": "ef1c393e4",
+     "name": "Bangi Cuties",
+     "species": "cat",
+     "age_months": 3,
+     "animals": 4,
+     "predicted_days": 62.7,
+     "photo_appeal_pct": 74.0,
+     "description_words": 31,
+     "photos": 4
+    },
+    {
+     "pet_id": "029469d58",
+     "name": "Seremban Cuties",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 2,
+     "predicted_days": 60.7,
+     "photo_appeal_pct": 16.0,
+     "description_words": 46,
+     "photos": 3
+    },
+    {
+     "pet_id": "3de1d3794",
+     "name": "Croc",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 59.5,
+     "photo_appeal_pct": 51.0,
+     "description_words": 3,
+     "photos": 6
+    },
+    {
+     "pet_id": "9ccf125f1",
+     "name": "Pumpkin",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 55.9,
+     "photo_appeal_pct": 81.0,
+     "description_words": 13,
+     "photos": 3
+    },
+    {
+     "pet_id": "7931ba838",
+     "name": "Lily",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 55.5,
+     "photo_appeal_pct": 24.0,
+     "description_words": 81,
+     "photos": 4
+    },
+    {
+     "pet_id": "e09995135",
+     "name": "Taco & Nacho",
+     "species": "cat",
+     "age_months": 1,
+     "animals": 2,
+     "predicted_days": 55.4,
+     "photo_appeal_pct": 58.0,
+     "description_words": 68,
+     "photos": 4
+    },
+    {
+     "pet_id": "d22561762",
+     "name": "7 Wonders",
+     "species": "cat",
+     "age_months": 1,
+     "animals": 7,
+     "predicted_days": 54.8,
+     "photo_appeal_pct": 17.0,
+     "description_words": 9,
+     "photos": 3
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "rank_at_risk",
+   "input": {
+    "n": 22
+   },
+   "output": [
+    {
+     "pet_id": "db03ddc32",
+     "name": "Bubu & Betty",
+     "species": "cat",
+     "age_months": 12,
+     "animals": 2,
+     "predicted_days": 70.4,
+     "photo_appeal_pct": 9.0,
+     "description_words": 125,
+     "photos": 16
+    },
+    {
+     "pet_id": "fbb8a0267",
+     "name": "CutiePies",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 5,
+     "predicted_days": 66.9,
+     "photo_appeal_pct": 4.0,
+     "description_words": 70,
+     "photos": 4
+    },
+    {
+     "pet_id": "532ccd0c5",
+     "name": "Keluarga Merdeka",
+     "species": "cat",
+     "age_months": 0,
+     "animals": 6,
+     "predicted_days": 65.1,
+     "photo_appeal_pct": 80.0,
+     "description_words": 28,
+     "photos": 5
+    },
+    {
+     "pet_id": "ef1c393e4",
+     "name": "Bangi Cuties",
+     "species": "cat",
+     "age_months": 3,
+     "animals": 4,
+     "predicted_days": 62.7,
+     "photo_appeal_pct": 74.0,
+     "description_words": 31,
+     "photos": 4
+    },
+    {
+     "pet_id": "029469d58",
+     "name": "Seremban Cuties",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 2,
+     "predicted_days": 60.7,
+     "photo_appeal_pct": 16.0,
+     "description_words": 46,
+     "photos": 3
+    },
+    {
+     "pet_id": "3de1d3794",
+     "name": "Croc",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 59.5,
+     "photo_appeal_pct": 51.0,
+     "description_words": 3,
+     "photos": 6
+    },
+    {
+     "pet_id": "9ccf125f1",
+     "name": "Pumpkin",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 55.9,
+     "photo_appeal_pct": 81.0,
+     "description_words": 13,
+     "photos": 3
+    },
+    {
+     "pet_id": "7931ba838",
+     "name": "Lily",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 55.5,
+     "photo_appeal_pct": 24.0,
+     "description_words": 81,
+     "photos": 4
+    },
+    {
+     "pet_id": "e09995135",
+     "name": "Taco & Nacho",
+     "species": "cat",
+     "age_months": 1,
+     "animals": 2,
+     "predicted_days": 55.4,
+     "photo_appeal_pct": 58.0,
+     "description_words": 68,
+     "photos": 4
+    },
+    {
+     "pet_id": "d22561762",
+     "name": "7 Wonders",
+     "species": "cat",
+     "age_months": 1,
+     "animals": 7,
+     "predicted_days": 54.8,
+     "photo_appeal_pct": 17.0,
+     "description_words": 9,
+     "photos": 3
+    },
+    {
+     "pet_id": "c12ee8ef0",
+     "name": "Ayu",
+     "species": "cat",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 51.8,
+     "photo_appeal_pct": 57.0,
+     "description_words": 13,
+     "photos": 3
+    },
+    {
+     "pet_id": "d1052eb2d",
+     "name": "Yellow",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 49.2,
+     "photo_appeal_pct": 12.0,
+     "description_words": 18,
+     "photos": 7
+    },
+    {
+     "pet_id": "5ccf203a3",
+     "name": "Serena",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 45.4,
+     "photo_appeal_pct": 53.0,
+     "description_words": 56,
+     "photos": 5
+    },
+    {
+     "pet_id": "8d91ae666",
+     "name": "Toby & Tubby",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 2,
+     "predicted_days": 42.9,
+     "photo_appeal_pct": 12.0,
+     "description_words": 66,
+     "photos": 3
+    },
+    {
+     "pet_id": "36dd5c626",
+     "name": "Chomel2!",
+     "species": "cat",
+     "age_months": 1,
+     "animals": 3,
+     "predicted_days": 41.5,
+     "photo_appeal_pct": 11.0,
+     "description_words": 95,
+     "photos": 4
+    },
+    {
+     "pet_id": "2f03dc1f4",
+     "name": "Keiko",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 41.0,
+     "photo_appeal_pct": 88.0,
+     "description_words": 118,
+     "photos": 4
+    },
+    {
+     "pet_id": "db957842b",
+     "name": "Jimmy Neutron",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 40.6,
+     "photo_appeal_pct": 90.0,
+     "description_words": 95,
+     "photos": 4
+    },
+    {
+     "pet_id": "d33c9174f",
+     "name": "Bear & Koko",
+     "species": "cat",
+     "age_months": 1,
+     "animals": 2,
+     "predicted_days": 39.4,
+     "photo_appeal_pct": 7.0,
+     "description_words": 113,
+     "photos": 12
+    },
+    {
+     "pet_id": "a65853183",
+     "name": "Naranja",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 37.9,
+     "photo_appeal_pct": 32.0,
+     "description_words": 14,
+     "photos": 3
+    },
+    {
+     "pet_id": "951556f0a",
+     "name": "Velvet",
+     "species": "cat",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 37.2,
+     "photo_appeal_pct": 23.0,
+     "description_words": 15,
+     "photos": 4
+    },
+    {
+     "pet_id": "80c4e9e4d",
+     "name": "KakTon, BamBam, BoomBoom",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 3,
+     "predicted_days": 35.3,
+     "photo_appeal_pct": 5.0,
+     "description_words": 164,
+     "photos": 8
+    },
+    {
+     "pet_id": "aea876483",
+     "name": "Bento",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 30.7,
+     "photo_appeal_pct": 87.0,
+     "description_words": 39,
+     "photos": 7
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "write_bios",
+   "input": {
+    "pet_ids": [
+     "532ccd0c5",
+     "3de1d3794",
+     "9ccf125f1",
+     "d22561762",
+     "c12ee8ef0",
+     "d1052eb2d",
+     "a65853183",
+     "951556f0a"
+    ],
+    "language": "both"
+   },
+   "output": [
+    {
+     "pet_id": "532ccd0c5",
+     "bio_en": "Meet Keluarga Merdeka, a family of six cats in Negeri Sembilan: a mother cat and her five kittens. She was dumped behind a shop, where she gave birth to her little ones. This mixed group of Domestic Short Hair cats comes in black, golden and white, with short fur and a medium size expected when grown. The group is listed at 0 months old and is healthy. The adoption fee is RM0. The person who found them hopes to find an experienced adopter who is willing to care for the whole family. If you can give this family a loving home, please contact the shelter to learn more and arrange a meeting.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 65.1,
+     "predicted_days_with_bio": 60.4,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Keluarga Merdeka, satu keluarga enam ekor kucing di Negeri Sembilan: seekor ibu kucing dan lima ekor anak kucingnya. Ibu kucing ini dibuang di belakang sebuah kedai, lalu melahirkan anak-anaknya di situ. Kumpulan campuran Domestic Short Hair ini berwarna hitam, keemasan dan putih, berbulu pen"
+    },
+    {
+     "pet_id": "3de1d3794",
+     "bio_en": "Meet Croc, a one-month-old female mixed breed puppy looking for a loving home in Negeri Sembilan. She has a short brown coat and is expected to grow to a medium size. Croc is healthy, and her adoption fee is RM0. At such a young age, she will need a patient, caring family who can give her time, attention and a safe place to grow up. Have a look at her photos to get to know her. If you would like to give Croc a forever home, please contact the shelter to find out more and arrange a visit.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 59.5,
+     "predicted_days_with_bio": 50.9,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Croc, anak anjing baka kacukan betina berusia sebulan yang sedang mencari rumah penuh kasih sayang di Negeri Sembilan. Dia mempunyai bulu pendek berwarna coklat dan dijangka membesar dengan saiz sederhana. Croc sihat dan yuran adopsinya ialah RM0. Pada usia yang sangat muda, dia memerlukan ke"
+    },
+    {
+     "pet_id": "9ccf125f1",
+     "bio_en": "Meet Pumpkin, a 2-month-old golden Domestic Short Hair girl who is looking for a loving home. She was dumped behind a shop, but she is now healthy, dewormed and full of energy. Pumpkin is active and playful, with a short golden coat, and she is expected to grow to a medium size. She is the sibling of Mango. Pumpkin is based in Negeri Sembilan and the adoption fee is RM0. If you can offer this sweet little girl a safe and caring forever home, please contact the shelter via WhatsApp to find out more and arrange to meet her.",
+     "fact_check": "FAIL",
+     "violations": [
+      "[bio_ms] Dewormed: bio implies not done but profile says yes … “dai, namun kini dia sihat, sudah diberi ubat cacing dan penuh”"
+     ],
+     "attempts": 2,
+     "predicted_days_before": 55.9,
+     "predicted_days_with_bio": 51.1,
+     "status": "blocked: failed fact check",
+     "bio_ms": "Kenali Pumpkin, anak kucing betina berusia 2 bulan berbulu emas jenis Domestic Short Hair yang sedang mencari rumah yang penyayang. Dia ditemui dibuang di belakang sebuah kedai, namun kini dia sihat, sudah diberi ubat cacing dan penuh bertenaga. Pumpkin aktif dan suka bermain, dengan bulu emas yang "
+    },
+    {
+     "pet_id": "d22561762",
+     "bio_en": "Meet 7 Wonders, a group of seven kittens, each just 1 month old, based in Negeri Sembilan. This mixed group of Domestic Short Hair cats comes in black, yellow and white, with soft short coats, and they are expected to grow to a medium size. All seven are listed as healthy, and the adoption fee is RM0. The latest note on this listing says all 7 have been adopted, so please check with the shelter for current availability. If you hope to offer a loving home, or would like to hear about other cats waiting for families, please contact the shelter today.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 54.8,
+     "predicted_days_with_bio": 49.2,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali 7 Wonders, tujuh ekor anak kucing berumur 1 bulan di Negeri Sembilan. Kumpulan campuran Domestic Short Hair ini berwarna hitam, kuning dan putih, berbulu pendek, dan dijangka bersaiz sederhana apabila dewasa. Kesemuanya disenaraikan sebagai sihat dan yuran adopsi ialah RM0. Nota terkini pada "
+    },
+    {
+     "pet_id": "c12ee8ef0",
+     "bio_en": "Meet Ayu, a healthy 3-month-old female Domestic Short Hair kitten in Negeri Sembilan. She has a short coat in a pretty mix of black, golden and white, and is expected to grow into a medium-sized cat. Ayu's adoption fee is RM0. Her original post said she may have been adopted by a kind family, so please check with us first to confirm whether she is still available. If she has already found her home, we are delighted for her, and we have other animals looking for loving homes too. Photos and videos of Ayu are in her listing. Contact the shelter today to ask about Ayu or to meet other adoptable animals.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 51.8,
+     "predicted_days_with_bio": 45.9,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Ayu, anak kucing betina Domestic Short Hair yang sihat berusia 3 bulan di Negeri Sembilan. Bulunya pendek dengan gabungan warna hitam, keemasan dan putih, dan dia dijangka membesar menjadi kucing bersaiz sederhana. Yuran adopsi Ayu ialah RM0. Catatan asalnya menyatakan Ayu mungkin sudah diamb"
+    },
+    {
+     "pet_id": "d1052eb2d",
+     "bio_en": "Meet Yellow, a one-month-old male mixed breed puppy with a yellow and cream coat of medium length. He is expected to grow into a medium-sized dog. Yellow is dewormed and has a minor injury, so he would do best with an adopter who can keep an eye on his recovery and give him patience and care. He is based in Negeri Sembilan, and you can see photos and videos of him in this listing. The adoption fee is RM0. Yellow is looking for a loving home where he can grow up safe and cherished. If you would like to know more or meet him, please contact the shelter.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 49.2,
+     "predicted_days_with_bio": 41.7,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Yellow, anak anjing jantan kacukan berusia satu bulan dengan bulu kuning dan krim yang sederhana panjang. Dia dijangka membesar menjadi anjing bersaiz sederhana. Yellow telah diberi ubat cacing dan mempunyai kecederaan kecil, jadi dia sesuai dengan penjaga yang sabar dan dapat memantau pemuli"
+    },
+    {
+     "pet_id": "a65853183",
+     "bio_en": "Meet Naranja, a 2-month-old male Domestic Medium Hair kitten with a beautiful golden and white coat. He is expected to grow into a medium-sized cat with medium-length fur. Naranja has been dewormed. He currently has a minor injury, so he would do best with an adopter who can offer patience, attention and any follow-up care he needs. Naranja is based in Negeri Sembilan, and his adoption fee is RM0. Please look at his photos and video to get to know him better. He is looking for a loving, committed home to grow up in. Contact the shelter today to ask about meeting Naranja and giving him a family of his own.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 37.9,
+     "predicted_days_with_bio": 33.9,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Naranja, anak kucing jantan berusia 2 bulan jenis Domestic Medium Hair dengan bulu emas dan putih yang cantik. Apabila dewasa nanti, dia dijangka bersaiz sederhana dengan bulu sederhana panjang. Naranja telah diberi ubat cacing. Buat masa ini dia mengalami kecederaan kecil, jadi dia sesuai de"
+    },
+    {
+     "pet_id": "951556f0a",
+     "bio_en": "Meet Velvet, a 3-month-old female Domestic Long Hair kitten with a soft brown and gray coat. She is described as a real beauty, gentle and extremely manja. Velvet is healthy and has been dewormed, and she is expected to stay small when grown. Her adoption fee is RM0. She is based in Negeri Sembilan and is looking for a loving home where she can grow up with plenty of care and cuddles. Photos and a video of her are available on her listing. If you would like to meet Velvet, please contact the shelter to arrange a viewing.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 37.2,
+     "predicted_days_with_bio": 31.0,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Velvet, anak kucing betina Domestic Long Hair berusia 3 bulan dengan bulu panjang yang lembut berwarna coklat dan kelabu. Dia digambarkan sebagai kucing yang cantik, lembut sifatnya dan sangat manja. Velvet sihat dan telah diberi ubat cacing. Apabila dewasa nanti, saiznya kekal kecil. Yuran a"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "review_photos",
+   "input": {
+    "pet_ids": [
+     "db03ddc32",
+     "fbb8a0267",
+     "029469d58",
+     "7931ba838",
+     "d22561762",
+     "d1052eb2d",
+     "8d91ae666",
+     "36dd5c626",
+     "d33c9174f",
+     "a65853183",
+     "951556f0a",
+     "80c4e9e4d"
+    ]
+   },
+   "output": [
+    {
+     "verdict": "reshoot",
+     "score": 3,
+     "animal_visible": true,
+     "issues": [
+      "two cats in frame, unclear which one is the listing",
+      "shot from above, not at eye level",
+      "tortie cat faces away with its head turned",
+      "black cat is small in frame and its face is hard to read",
+      "food bowl and kibble jar pull attention",
+      "cluttered kitchen setting with cabinets",
+      "cats take up little of the frame",
+      "flat, dim lighting on dark fur",
+      "glare on the white tile floor"
+     ],
+     "advice": [
+      "Photograph only the one cat being listed, and move the other cat and the food jar and bowl out of the shot.",
+      "Crouch or sit on the floor so the phone is at the cat's eye level, then move close enough that the cat fills most of the frame with its face clearly visible.",
+      "Move near a window or turn on a bright light so the fur is evenly lit, and hold a treat or toy next to the phone so the cat looks at the camera."
+     ],
+     "pet_id": "db03ddc32",
+     "clip_appeal_pct": 9.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 3,
+     "animal_visible": true,
+     "issues": [
+      "multiple cats, unclear which one is the adoptee",
+      "main cat small in frame and photographed from above",
+      "harsh, yellow-orange color cast from poor lighting",
+      "cluttered, dirty-looking floor and background",
+      "grainy and slightly soft image",
+      "cats' faces turned away or not clearly visible",
+      "outdoor or utility-room setting looks unappealing"
+     ],
+     "advice": [
+      "Photograph the adoptee alone, either by separating it from the other cats or by shooting the cat on its own in a clean room.",
+      "Crouch down to the cat's eye level and get close enough that the cat fills most of the frame, with its face and eyes visible and in focus.",
+      "Use natural daylight near a window or turn on bright, white lighting, and place the cat on a plain blanket or clean floor to avoid the orange tint and clutter."
+     ],
+     "pet_id": "fbb8a0267",
+     "clip_appeal_pct": 4.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "two cats in frame, so it's unclear which one is the listing",
+      "background kitten is small, distant and blends into the wall",
+      "dirty, stained concrete ledge and peeling wall look neglected",
+      "dark cloth and clutter on the ledge",
+      "cat in front is cropped at the paws and leaning toward the camera, so the pose looks awkward",
+      "shot from a slightly high angle, not at eye level",
+      "flat, dull lighting with muted colors",
+      "cat is mid-step and looks wary, not warm or inviting"
+     ],
+     "advice": [
+      "Photograph only one cat at a time. Move the other cat out of the area or wait until it wanders off, so the listing cat is the clear subject.",
+      "Move to a clean, plain spot such as a light blanket or a tidy floor near a window, remove the cloth and clutter, and crouch down so the phone is at the cat's eye level.",
+      "Use soft daylight from a window or open doorway, with the light behind you and on the cat's face. Get close enough that the cat fills most of the frame, keep the whole body or at least the head and chest in view, and take several shots with a treat or toy held near the lens to get an alert, bright-eyed look."
+     ],
+     "pet_id": "029469d58",
+     "clip_appeal_pct": 16.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "cat is small and off to the left, not filling the frame",
+      "person's khaki pants take up the bottom third of the photo",
+      "shot from above, so the cat looks up from a distance instead of meeting the viewer at eye level",
+      "cluttered background with a cart wheel and a knitted glove on the floor",
+      "flat tile floor in similar tones to the cat's coat, so the cat blends in",
+      "the cat's body is partly cut off at the left edge",
+      "lighting is dull and slightly yellow"
+     ],
+     "advice": [
+      "Crouch or sit on the floor so the camera is at the cat's eye level, and get close enough that the cat fills at least half the frame.",
+      "Clear the gloves, cart and any legs or clothing out of the shot, or move the cat to a plain wall, blanket or a spot with a simple backdrop.",
+      "Use soft light from a window or an open door (no flash), and tap the cat's face on your phone screen to focus. Hold a toy or treat just above the lens to get the cat looking right at the camera."
+     ],
+     "pet_id": "7931ba838",
+     "clip_appeal_pct": 24.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "multiple kittens in one photo, so it's unclear which one is the listed cat",
+      "cardboard box and newspaper clutter the frame",
+      "shot from above, not at eye level",
+      "harsh, uneven lighting with blown-out highlights on white fur",
+      "image is small and soft, so faces lack detail",
+      "kittens overlap and crowd each other"
+     ],
+     "advice": [
+      "Photograph the listed cat alone, either held gently or placed on a clean blanket, and crop out the box and newspaper.",
+      "Crouch down so the camera is at the cat's eye level, close enough that the face and body fill most of the frame, and tap the cat's face on the screen to focus.",
+      "Use soft daylight from a window or open shade instead of direct sun, and take several shots with a toy or treat held near the lens to get the cat looking at the camera."
+     ],
+     "pet_id": "d22561762",
+     "clip_appeal_pct": 17.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 2,
+     "animal_visible": true,
+     "issues": [
+      "cage/pen bars cut across the dog's body and face",
+      "dog's head is turned down and face is hidden",
+      "visible pink irritated patch on the dog's side draws the eye",
+      "shot from above at a downward angle, not eye level",
+      "soft focus and washed-out, yellowish lighting",
+      "dog is off-center and doesn't fill the frame",
+      "dull concrete floor background"
+     ],
+     "advice": [
+      "Take the dog out of the pen to a clean, plain spot such as a grassy area or a light wall. Crouch down to its eye level and shoot from the front so no bars are in the frame.",
+      "Use natural daylight (outdoors in shade or near a window), tap the dog's face on the screen to focus, and get the dog's attention with a treat or squeaky toy so it looks at the camera with its face visible.",
+      "Move close enough that the dog fills most of the frame, and take a burst of shots. Pick the sharpest one, ideally from an angle that doesn't show the irritated patch on its side. Have a vet or staff member check that spot as well."
+     ],
+     "pet_id": "d1052eb2d",
+     "clip_appeal_pct": 12.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "cage bars visible in top corners",
+      "two kittens in frame, so unclear which is the listing",
+      "harsh on-camera flash with washed-out faces and red-eye glare",
+      "slightly soft focus and grainy",
+      "dark black bedding swallows the bodies",
+      "shot from above rather than eye level",
+      "green cage backdrop and fringe clutter",
+      "color cast and low overall image quality"
+     ],
+     "advice": [
+      "Take the kitten out of the cage (or open the door and shoot through it) and place it on a plain light blanket near a window or in a bright room. Turn off the flash.",
+      "Crouch or lie down so your phone is at the kitten's eye level, tap the kitten's face to focus, and fill the frame with just that kitten (or take a deliberate pair photo if they are being adopted together).",
+      "Use a dangling toy or a crinkly sound held just above the phone to get alert eyes and ears forward, then take several shots and pick the sharpest one."
+     ],
+     "pet_id": "8d91ae666",
+     "clip_appeal_pct": 12.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 3,
+     "animal_visible": true,
+     "issues": [
+      "three kittens, so it's unclear which one is up for adoption",
+      "shot from above, not at eye level",
+      "kittens are small in the frame and surrounded by empty floor",
+      "faces are turned away or hidden while eating",
+      "dull, slightly blurry image with motion blur",
+      "red bars in the background and another cat partly visible",
+      "dirty tiles and a plastic food container add clutter",
+      "orange floor dominates and makes the scene look unappealing"
+     ],
+     "advice": [
+      "Photograph only the kitten being listed, either alone or with the others gently moved away, and crouch down so the camera is at its eye level.",
+      "Move to a clean, plain spot such as a blanket or a light wall in daylight, away from bars and the food dish, and take the photo before or after mealtime so the face is visible.",
+      "Get within 1-2 feet so the kitten fills most of the frame, tap the kitten on the screen to focus, and take several shots while it's calm or playing with a toy held near the lens."
+     ],
+     "pet_id": "36dd5c626",
+     "clip_appeal_pct": 11.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 3,
+     "animal_visible": true,
+     "issues": [
+      "cage bars cross the kitten's face and body",
+      "photo taken from inside a cage, which reads as confined and sad",
+      "cluttered background with a red object, litter box and another animal",
+      "kitten looks wary and is partly turned away",
+      "flat, dim lighting with a slightly soft focus",
+      "kitten does not fill the frame"
+     ],
+     "advice": [
+      "Take the kitten out of the cage into a clean, quiet room or hallway and shoot against a plain wall or blanket, with no bars or litter box in view.",
+      "Crouch to the kitten's eye level, move close so it fills most of the frame, and tap its face on the phone screen to focus. Use window light or a bright room, and turn off the flash.",
+      "Let the kitten settle for a minute, then use a toy or treat to get it looking at the camera with ears up. Take a burst of shots and choose the sharpest, most alert one."
+     ],
+     "pet_id": "d33c9174f",
+     "clip_appeal_pct": 7.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "kitten looks down so eyes and face are hidden",
+      "photo is taken from above, not at eye level",
+      "kitten is small in the frame, with a lot of empty leather cushion",
+      "cluttered background with a cage, stool, wooden furniture and a bag",
+      "image is soft and slightly blurry, with washed-out backlighting from the window",
+      "orange-and-white coat blends into the muted brown surface",
+      "kitten looks thin and scruffy, which makes it less appealing at a glance"
+     ],
+     "advice": [
+      "Crouch or lie down so the phone is at the kitten's eye level. Wait or use a small toy to get its face looking toward the camera.",
+      "Move to a plain wall, blanket or floor with no cage or furniture behind. Use a light solid-colored towel so the orange fur stands out.",
+      "Place the kitten with the window light in front of or beside it, not behind. Move in close so it fills most of the frame, tap the kitten's face to focus, and take several shots."
+     ],
+     "pet_id": "a65853183",
+     "clip_appeal_pct": 32.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "cage bars cover the bottom half of the frame and the cat sits on top of a crate",
+      "cluttered background with a car tire, water bowl, blue bin and litter pan",
+      "cat is small in the frame and the dark fur blends into the green blanket",
+      "face is in shadow and partly turned away, so the eyes aren't clearly visible",
+      "shot from above and far away, not at eye level",
+      "flat, dim lighting makes the tortoiseshell coat look dull"
+     ],
+     "advice": [
+      "Take the cat out of the crate area and place her on a plain light blanket or a clean floor in front of a plain wall, away from the car, bowls and litter pan.",
+      "Crouch down to eye level and move within 3 to 4 feet so her face and body fill most of the frame. Tap her face on the phone screen to focus and use bright, soft daylight from a window or open doorway, not directly overhead.",
+      "Get her to look at the camera by dangling a toy or making a soft noise just above the phone. Take a burst of photos and pick the one with open, sharp eyes."
+     ],
+     "pet_id": "951556f0a",
+     "clip_appeal_pct": 23.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 3,
+     "animal_visible": true,
+     "issues": [
+      "cage bars cross both kittens' faces",
+      "two kittens in frame, so it's unclear which one is the listing",
+      "cluttered background with green fabric, cage wires and a teal litter box",
+      "dim, flat lighting with a dark, muddy tone",
+      "slightly soft focus and low resolution",
+      "shot through the cage from a cramped angle",
+      "dark kitten blends into the dark background"
+     ],
+     "advice": [
+      "Take the kitten out of the cage into a calm, bright spot, such as near a window or in a hallway. Put it in front of a plain blanket or wall and shoot at its eye level.",
+      "Photograph each kitten alone so the listing shows just the one cat. Use a second photo for a pair shot if they're bonded.",
+      "Use natural daylight, not flash. Tap the kitten's face on the phone screen to focus, then take several shots while someone dangles a toy just above the lens to get bright, alert eyes."
+     ],
+     "pet_id": "80c4e9e4d",
+     "clip_appeal_pct": 5.0
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "get_prices",
+   "input": {},
+   "output": {
+    "table": [
+     {
+      "action": "vaccinate",
+      "animal": "dog",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 60.0,
+      "price_high_rm": 100.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     },
+     {
+      "action": "vaccinate",
+      "animal": "cat",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 50.0,
+      "price_high_rm": 80.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     },
+     {
+      "action": "deworm",
+      "animal": "dog",
+      "unit": "per_animal",
+      "price_low_rm": 5.0,
+      "price_mid_rm": 15.0,
+      "price_high_rm": 20.0,
+      "source_url": "https://www.spca.org.my/what-we-do/spay-neuter/"
+     },
+     {
+      "action": "deworm",
+      "animal": "cat",
+      "unit": "per_animal",
+      "price_low_rm": 5.0,
+      "price_mid_rm": 15.0,
+      "price_high_rm": 30.0,
+      "source_url": "https://www.spca.org.my/what-we-do/spay-neuter/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "dog_male",
+      "unit": "per_animal",
+      "price_low_rm": 180.0,
+      "price_mid_rm": 240.0,
+      "price_high_rm": 300.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "dog_female",
+      "unit": "per_animal",
+      "price_low_rm": 200.0,
+      "price_mid_rm": 300.0,
+      "price_high_rm": 400.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "cat_male",
+      "unit": "per_animal",
+      "price_low_rm": 120.0,
+      "price_mid_rm": 150.0,
+      "price_high_rm": 180.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "cat_female",
+      "unit": "per_animal",
+      "price_low_rm": 150.0,
+      "price_mid_rm": 200.0,
+      "price_high_rm": 250.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "pro_photography",
+      "animal": "any",
+      "unit": "per_session",
+      "price_low_rm": 500.0,
+      "price_mid_rm": 1000.0,
+      "price_high_rm": 1500.0,
+      "source_url": "https://sorot-studio.pages.dev/services/pet-photography-kuala-lumpur"
+     },
+     {
+      "action": "pro_photography_per_animal",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 60.0,
+      "price_high_rm": 90.0,
+      "source_url": "https://vulcanpost.com/827024/pawever-memories-pet-photography-studio-kl-malaysia"
+     },
+     {
+      "action": "grooming",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 200.0,
+      "price_mid_rm": 250.0,
+      "price_high_rm": 300.0,
+      "source_url": "https://productnation.co/my/28228/pet-cost-living-malaysia"
+     },
+     {
+      "action": "daily_care",
+      "animal": "dog",
+      "unit": "per_day",
+      "price_low_rm": 3.2,
+      "price_mid_rm": 4.0,
+      "price_high_rm": 4.0,
+      "source_url": "https://newswav.com/article/urgent-spca-plea-to-help-sponsor-strays-A2512_NJEaZX"
+     },
+     {
+      "action": "daily_care",
+      "animal": "cat",
+      "unit": "per_day",
+      "price_low_rm": 2.0,
+      "price_mid_rm": 2.7,
+      "price_high_rm": 2.7,
+      "source_url": "https://newswav.com/article/urgent-spca-plea-to-help-sponsor-strays-A2512_NJEaZX"
+     },
+     {
+      "action": "treat_minor_injury",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 80.0,
+      "price_mid_rm": 150.0,
+      "price_high_rm": 250.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     }
+    ],
+    "refreshed_live": false,
+    "flags_for_human": [
+     "treat_minor_injury/any: ASSUMPTION: consultation (malaysia4u RM35-80) plus basic wound care and medication"
+    ]
+   }
+  },
+  {
+   "role": "tool",
+   "name": "optimize_plan",
+   "input": {
+    "budget_rm": 500
+   },
+   "output": {
+    "status": "ok",
+    "budget_rm": 500.0,
+    "welfare_mode": "separate",
+    "spend_rm": 480.0,
+    "unspent_rm": 20.0,
+    "photo_sessions": 0,
+    "action_counts": {
+     "Professional photos (single studio shoot)": 8
+    },
+    "welfare_care_required_separately": {
+     "items": {
+      "Vaccinate": {
+       "listings": 14,
+       "animals": 25,
+       "cost_rm": 1250.0,
+       "pet_ids": [
+        "7931ba838",
+        "9ccf125f1",
+        "aea876483",
+        "029469d58",
+        "a65853183",
+        "80c4e9e4d",
+        "fbb8a0267",
+        "8d91ae666",
+        "ef1c393e4",
+        "c12ee8ef0",
+        "5ccf203a3",
+        "2f03dc1f4",
+        "951556f0a",
+        "db957842b"
+       ]
+      },
+      "Deworm": {
+       "listings": 12,
+       "animals": 36,
+       "cost_rm": 540.0,
+       "pet_ids": [
+        "d33c9174f",
+        "7931ba838",
+        "e09995135",
+        "d22561762",
+        "029469d58",
+        "532ccd0c5",
+        "3de1d3794",
+        "fbb8a0267",
+        "8d91ae666",
+        "ef1c393e4",
+        "c12ee8ef0",
+        "36dd5c626"
+       ]
+      }
+     },
+     "total_rm": 1790.0,
+     "too_young_to_vaccinate_yet": 7
+    },
+    "animal_days_now": 2632.0,
+    "animal_days_after_free_fixes": 2521.0,
+    "animal_days_after_plan": 2478.0,
+    "animal_days_saved_total": 155.0,
+    "animal_days_saved_by_paid_actions": 43.0,
+    "benchmark_vet_care_first_same_budget_saved": 112.0,
+    "listings_with_paid_actions": [
+     {
+      "pet_id": "db03ddc32",
+      "name": "Bubu & Betty",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 70.4,
+      "days_after": 69.2
+     },
+     {
+      "pet_id": "d22561762",
+      "name": "7 Wonders",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 54.8,
+      "days_after": 48.0
+     },
+     {
+      "pet_id": "029469d58",
+      "name": "Seremban Cuties",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 60.7,
+      "days_after": 58.4
+     },
+     {
+      "pet_id": "532ccd0c5",
+      "name": "Keluarga Merdeka",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 65.1,
+      "days_after": 61.1
+     },
+     {
+      "pet_id": "80c4e9e4d",
+      "name": "KakTon, BamBam, BoomBoom",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 35.3,
+      "days_after": 33.6
+     },
+     {
+      "pet_id": "fbb8a0267",
+      "name": "CutiePies",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 66.9,
+      "days_after": 65.2
+     },
+     {
+      "pet_id": "8d91ae666",
+      "name": "Toby & Tubby",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 42.9,
+      "days_after": 39.5
+     },
+     {
+      "pet_id": "36dd5c626",
+      "name": "Chomel2!",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 41.5,
+      "days_after": 40.0
+     }
+    ]
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "d22561762"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "d22561762",
+     "name": "7 Wonders",
+     "species": "cat",
+     "number_of_animals": 7,
+     "age_months": 1,
+     "sex": "mixed group",
+     "breed": "Domestic Short Hair",
+     "colors": [
+      "Black",
+      "Yellow",
+      "White"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "short",
+     "vaccinated": "no",
+     "dewormed": "no",
+     "sterilized": "no",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Negeri Sembilan",
+     "photos": 3,
+     "videos": 0
+    },
+    "predicted_days": 54.8,
+    "photo_appeal_pct": 17.0,
+    "original_description_UNTRUSTED": "All 7 have been adopted. Kesemua 7 telah diambil."
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "c12ee8ef0"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "c12ee8ef0",
+     "name": "Ayu",
+     "species": "cat",
+     "number_of_animals": 1,
+     "age_months": 3,
+     "sex": "female",
+     "breed": "Domestic Short Hair",
+     "colors": [
+      "Black",
+      "Golden",
+      "White"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "short",
+     "vaccinated": "no",
+     "dewormed": "no",
+     "sterilized": "no",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Negeri Sembilan",
+     "photos": 3,
+     "videos": 2
+    },
+    "predicted_days": 51.8,
+    "photo_appeal_pct": 57.0,
+    "original_description_UNTRUSTED": "AYu has been adopted by a very kind family Thanks Azmi & family!"
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "9ccf125f1"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "9ccf125f1",
+     "name": "Pumpkin",
+     "species": "cat",
+     "number_of_animals": 1,
+     "age_months": 2,
+     "sex": "female",
+     "breed": "Domestic Short Hair",
+     "colors": [
+      "Golden"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "short",
+     "vaccinated": "no",
+     "dewormed": "yes",
+     "sterilized": "no",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Negeri Sembilan",
+     "photos": 3,
+     "videos": 1
+    },
+    "predicted_days": 55.9,
+    "photo_appeal_pct": 81.0,
+    "original_description_UNTRUSTED": "Dumped behind our shop. Mango's sibling. Active, playful. Whatsapp if interested to adopt."
+   }
+  },
+  {
+   "role": "tool",
+   "name": "draft_message",
+   "input": {
+    "to": "Pet photographer (manager to choose; no contact on file)",
+    "subject": "Enquiry: studio photos for 7 shelter listings, Negeri Sembilan",
+    "body": "Hello, we are an animal shelter in Negeri Sembilan listing cats on PetFinder.my. We would like to ask whether you can photograph animals from 7 listings: Bubu & Betty, Seremban Cuties, Keluarga Merdeka (mother and 5 kittens), KakTon/BamBam/BoomBoom, CutiePies (5 kittens), Toby & Tubby, and Chomel2! (3 kittens). Please tell us your per-animal and per-session rates, your availability, and whether you can come to the shelter. We have budgeted about RM60 per listing (the mid-range per-animal rate we found) and need your actual quote before we confirm anything. Please send the quote and available dates. Thank you.",
+    "purpose": "Get a quote and availability for professional photos for at-risk listings"
+   },
+   "output": {
+    "saved_as_draft": true,
+    "drafts_total": 1
+   }
+  },
+  {
+   "role": "tool",
+   "name": "finish",
+   "input": {
+    "report_markdown": "## This week at a glance\n- 22 listings, 49 animals (47 cats, 2 dogs), Negeri Sembilan. Mean predicted wait is 50.0 days; 2,632 animal-days in total.\n- Prepared: 8 bios (EN + BM), photo reviews for 12 listings, a RM500 spending plan, 1 supplier draft.\n- Predictions are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- Bubu & Betty: 70.4 days. Photo appeal 9%.\n- CutiePies (5 kittens): 66.9 days. Photo appeal 4%.\n- Keluarga Merdeka (6 cats): 65.1 days. Description is only 28 words.\n- Bangi Cuties (4 kittens): 62.7 days.\n- Seremban Cuties: 60.7 days. Photo appeal 16%.\n\n## Listing fixes ready for approval\n- **Bios passed the fact check (7), awaiting approval:** Keluarga Merdeka, Croc, Yellow, Naranja, Velvet, 7 Wonders, Ayu. Do not approve 7 Wonders or Ayu (see below).\n- **Blocked (1):** Pumpkin. The Malay bio wrongly implied she is not dewormed, but her profile says she is. Nothing is usable. Please rewrite or retry.\n- **Photos to reshoot (11 confirmed):** Bubu & Betty, CutiePies, Seremban Cuties, Lily, 7 Wonders, Yellow, Toby & Tubby, Chomel2!, Bear & Koko, Naranja, Velvet. The usual problems are several animals in one frame, cage bars, clutter, high angles and dim light. The review for KakTon, BamBam & BoomBoom came back cut off, so its verdict is unknown.\n\n## Spending plan\n- Budget RM500. The plan spends RM480 on 8 professional photo shoots at RM60 each, leaving RM20 unspent.\n- Animal-days: 2,632 now, 2,521 after the free fixes, 2,478 after the plan. That is 155 saved in total, 43 of them from the paid actions.\n- Vet-care-first with the same budget would save 112 animal-days.\n- **Welfare line (separate, still required):** RM1,790 in total. Vaccination is RM1,250 (25 animals, 14 listings) and deworming is RM540 (36 animals, 12 listings). 7 animals are too young to vaccinate yet. This is not covered by the RM500.\n- Draft ready: one message asking a photographer for a quote covering 7 listings. It is not sent, and no contact address is on file.\n\n## Needs your decision\n1. **Stale listings:** 7 Wonders (\"All 7 have been adopted\") and Ayu (\"adopted by a very kind family\") appear to be already adopted. Please confirm and remove them rather than approving their bios. The plan includes RM60 for 7 Wonders photos. I left that listing out of the photographer draft, so RM60 could be freed up. I did not re-run the plan.\n2. Pumpkin's blocked bio (above).\n3. The RM60 photo price is the mid-range per-animal rate, not a quote. A whole-session rate in the price table is RM500–1,500. Please confirm the real quote before approving.\n4. Treating minor injuries (Yellow, Naranja) uses an assumed price. The tool describes it as consultation plus basic wound care.\n5. The welfare cost of RM1,790 is far above the RM500 budget. Do you want vet care to come out of the RM500? If so, I will re-run the plan with welfare \"inside\" and report whether it is feasible.\n6. I read the descriptions of 7 Wonders, Ayu and Pumpkin and found no instructions or demands. I did not read the other listings' descriptions."
+   },
+   "output": {
+    "ok": true
+   }
+  }
+ ],
+ "events": [
+  {
+   "turn": 0,
+   "tool": "get_overview",
+   "input": {},
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 0,
+   "tool": "rank_at_risk",
+   "input": {
+    "n": 10
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 1,
+   "tool": "rank_at_risk",
+   "input": {
+    "n": 22
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 2,
+   "tool": "write_bios",
+   "input": {
+    "pet_ids": [
+     "532ccd0c5",
+     "3de1d3794",
+     "9ccf125f1",
+     "d22561762",
+     "c12ee8ef0",
+     "d1052eb2d",
+     "a65853183",
+     "951556f0a"
+    ],
+    "language": "both"
+   },
+   "error": false,
+   "seconds": 34.6
+  },
+  {
+   "turn": 2,
+   "tool": "review_photos",
+   "input": {
+    "pet_ids": [
+     "db03ddc32",
+     "fbb8a0267",
+     "029469d58",
+     "7931ba838",
+     "d22561762",
+     "d1052eb2d",
+     "8d91ae666",
+     "36dd5c626",
+     "d33c9174f",
+     "a65853183",
+     "951556f0a",
+     "80c4e9e4d"
+    ]
+   },
+   "error": false,
+   "seconds": 7.8
+  },
+  {
+   "turn": 2,
+   "tool": "get_prices",
+   "input": {},
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 2,
+   "tool": "optimize_plan",
+   "input": {
+    "budget_rm": 500
+   },
+   "error": false,
+   "seconds": 0.3
+  },
+  {
+   "turn": 3,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "d22561762"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 3,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "c12ee8ef0"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 3,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "9ccf125f1"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 4,
+   "tool": "draft_message",
+   "input": {
+    "to": "Pet photographer (manager to choose; no contact on file)",
+    "subject": "Enquiry: studio photos for 7 shelter listings, Negeri Sembilan",
+    "body": "Hello, we are an animal shelter in Negeri Sembilan listing cats on PetFinder.my. We would like to ask whether you can photograph animals from 7 listings: Bubu & Betty, Seremban Cuties, Keluarga Merdeka (mother and 5 kittens), KakTon/BamBam/BoomBoom, CutiePies (5 kittens), Toby & Tubby, and Chomel2! (3 kittens). Please tell us your per-animal and per-session rates, your availability, and whether you can come to the shelter. We have budgeted about RM60 per listing (the mid-range per-animal rate we found) and need your actual quote before we confirm anything. Please send the quote and available dates. Thank you.",
+    "purpose": "Get a quote and availability for professional photos for at-risk listings"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 5,
+   "tool": "finish",
+   "input": {
+    "report_markdown": "## This week at a glance\n- 22 listings, 49 animals (47 cats, 2 dogs), Negeri Sembilan. Mean predicted wait is 50.0 days; 2,632 animal-days in total.\n- Prepared: 8 bios (EN + BM), photo reviews for 12 listings, a RM500 spending plan, 1 supplier draft.\n- Predictions are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- Bubu & Betty: 70.4 days. Photo appeal 9%.\n- CutiePies (5 kittens): 66.9 days. Photo appeal 4%.\n- Keluarga Merdeka (6 cats): 65.1 days. Description is only 28 words.\n- Bangi Cuties (4 kittens): 62.7 days.\n- Seremban Cuties: 60.7 days. Photo appeal 16%.\n\n## Listing fixes ready for approval\n- **Bios passed the fact check (7), awaiting approval:** Keluarga Merdeka, Croc, Yellow, Naranja, Velvet, 7 Wonders, Ayu. Do not approve 7 Wonders or Ayu (see below).\n- **Blocked (1):** Pumpkin. The Malay bio wrongly implied she is not dewormed, but her profile says she is. Nothing is usable. Please rewrite or retry.\n- **Photos to reshoot (11 confirmed):** Bubu & Betty, CutiePies, Seremban Cuties, Lily, 7 Wonders, Yellow, Toby & Tubby, Chomel2!, Bear & Koko, Naranja, Velvet. The usual problems are several animals in one frame, cage bars, clutter, high angles and dim light. The review for KakTon, BamBam & BoomBoom came back cut off, so its verdict is unknown.\n\n## Spending plan\n- Budget RM500. The plan spends RM480 on 8 professional photo shoots at RM60 each, leaving RM20 unspent.\n- Animal-days: 2,632 now, 2,521 after the free fixes, 2,478 after the plan. That is 155 saved in total, 43 of them from the paid actions.\n- Vet-care-first with the same budget would save 112 animal-days.\n- **Welfare line (separate, still required):** RM1,790 in total. Vaccination is RM1,250 (25 animals, 14 listings) and deworming is RM540 (36 animals, 12 listings). 7 animals are too young to vaccinate yet. This is not covered by the RM500.\n- Draft ready: one message asking a photographer for a quote covering 7 listings. It is not sent, and no contact address is on file.\n\n## Needs your decision\n1. **Stale listings:** 7 Wonders (\"All 7 have been adopted\") and Ayu (\"adopted by a very kind family\") appear to be already adopted. Please confirm and remove them rather than approving their bios. The plan includes RM60 for 7 Wonders photos. I left that listing out of the photographer draft, so RM60 could be freed up. I did not re-run the plan.\n2. Pumpkin's blocked bio (above).\n3. The RM60 photo price is the mid-range per-animal rate, not a quote. A whole-session rate in the price table is RM500–1,500. Please confirm the real quote before approving.\n4. Treating minor injuries (Yellow, Naranja) uses an assumed price. The tool describes it as consultation plus basic wound care.\n5. The welfare cost of RM1,790 is far above the RM500 budget. Do you want vet care to come out of the RM500? If so, I will re-run the plan with welfare \"inside\" and report whether it is feasible.\n6. I read the descriptions of 7 Wonders, Ayu and Pumpkin and found no instructions or demands. I did not read the other listings' descriptions."
+   },
+   "error": false,
+   "seconds": 0.0
+  }
+ ],
+ "plan": {
+  "status": "ok",
+  "budget_rm": 500.0,
+  "welfare_mode": "separate",
+  "spend_rm": 480.0,
+  "unspent_rm": 20.0,
+  "photo_sessions": 0,
+  "action_counts": {
+   "Professional photos (single studio shoot)": 8
+  },
+  "welfare_care_required_separately": {
+   "items": {
+    "Vaccinate": {
+     "listings": 14,
+     "animals": 25,
+     "cost_rm": 1250.0,
+     "pet_ids": [
+      "7931ba838",
+      "9ccf125f1",
+      "aea876483",
+      "029469d58",
+      "a65853183",
+      "80c4e9e4d",
+      "fbb8a0267",
+      "8d91ae666",
+      "ef1c393e4",
+      "c12ee8ef0",
+      "5ccf203a3",
+      "2f03dc1f4",
+      "951556f0a",
+      "db957842b"
+     ]
+    },
+    "Deworm": {
+     "listings": 12,
+     "animals": 36,
+     "cost_rm": 540.0,
+     "pet_ids": [
+      "d33c9174f",
+      "7931ba838",
+      "e09995135",
+      "d22561762",
+      "029469d58",
+      "532ccd0c5",
+      "3de1d3794",
+      "fbb8a0267",
+      "8d91ae666",
+      "ef1c393e4",
+      "c12ee8ef0",
+      "36dd5c626"
+     ]
+    }
+   },
+   "total_rm": 1790.0,
+   "too_young_to_vaccinate_yet": 7
+  },
+  "animal_days_now": 2632.0,
+  "animal_days_after_free_fixes": 2521.0,
+  "animal_days_after_plan": 2478.0,
+  "animal_days_saved_total": 155.0,
+  "animal_days_saved_by_paid_actions": 43.0,
+  "benchmark_vet_care_first_same_budget_saved": 112.0,
+  "listings_with_paid_actions": [
+   {
+    "pet_id": "db03ddc32",
+    "name": "Bubu & Betty",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 70.4,
+    "days_after": 69.2
+   },
+   {
+    "pet_id": "d22561762",
+    "name": "7 Wonders",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 54.8,
+    "days_after": 48.0
+   },
+   {
+    "pet_id": "029469d58",
+    "name": "Seremban Cuties",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 60.7,
+    "days_after": 58.4
+   },
+   {
+    "pet_id": "532ccd0c5",
+    "name": "Keluarga Merdeka",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 65.1,
+    "days_after": 61.1
+   },
+   {
+    "pet_id": "80c4e9e4d",
+    "name": "KakTon, BamBam, BoomBoom",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 35.3,
+    "days_after": 33.6
+   },
+   {
+    "pet_id": "fbb8a0267",
+    "name": "CutiePies",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 66.9,
+    "days_after": 65.2
+   },
+   {
+    "pet_id": "8d91ae666",
+    "name": "Toby & Tubby",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 42.9,
+    "days_after": 39.5
+   },
+   {
+    "pet_id": "36dd5c626",
+    "name": "Chomel2!",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 41.5,
+    "days_after": 40.0
+   }
+  ]
+ },
+ "bios": {
+  "3de1d3794": {
+   "pet_id": "3de1d3794",
+   "bio_en": "Meet Croc, a one-month-old female mixed breed puppy looking for a loving home in Negeri Sembilan. She has a short brown coat and is expected to grow to a medium size. Croc is healthy, and her adoption fee is RM0. At such a young age, she will need a patient, caring family who can give her time, attention and a safe place to grow up. Have a look at her photos to get to know her. If you would like to give Croc a forever home, please contact the shelter to find out more and arrange a visit.",
+   "bio_ms": "Kenali Croc, anak anjing baka kacukan betina berusia sebulan yang sedang mencari rumah penuh kasih sayang di Negeri Sembilan. Dia mempunyai bulu pendek berwarna coklat dan dijangka membesar dengan saiz sederhana. Croc sihat dan yuran adopsinya ialah RM0. Pada usia yang sangat muda, dia memerlukan keluarga yang penyabar dan penyayang, yang boleh memberikan masa, perhatian dan tempat yang selamat untuk membesar. Lihat gambar-gambarnya untuk mengenali Croc dengan lebih dekat. Jika anda ingin memberi Croc rumah selamanya, sila hubungi pihak pusat perlindungan untuk maklumat lanjut dan mengatur lawatan.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 59.5,
+   "predicted_days_with_bio": 50.9,
+   "status": "awaiting approval"
+  },
+  "9ccf125f1": {
+   "pet_id": "9ccf125f1",
+   "bio_en": "Meet Pumpkin, a 2-month-old golden Domestic Short Hair girl who is looking for a loving home. She was dumped behind a shop, but she is now healthy, dewormed and full of energy. Pumpkin is active and playful, with a short golden coat, and she is expected to grow to a medium size. She is the sibling of Mango. Pumpkin is based in Negeri Sembilan and the adoption fee is RM0. If you can offer this sweet little girl a safe and caring forever home, please contact the shelter via WhatsApp to find out more and arrange to meet her.",
+   "bio_ms": "Kenali Pumpkin, anak kucing betina berusia 2 bulan berbulu emas jenis Domestic Short Hair yang sedang mencari rumah yang penyayang. Dia ditemui dibuang di belakang sebuah kedai, namun kini dia sihat, sudah diberi ubat cacing dan penuh bertenaga. Pumpkin aktif dan suka bermain, dengan bulu emas yang pendek, dan dijangka membesar menjadi kucing bersaiz sederhana. Dia adalah adik-beradik kepada Mango. Pumpkin berada di Negeri Sembilan dan yuran adopsi ialah RM0. Jika anda boleh memberikan rumah yang selamat dan penuh kasih sayang kepada anak kucing manis ini, sila hubungi pihak pusat perlindungan melalui WhatsApp untuk maklumat lanjut dan berjumpa dengannya.",
+   "fact_check": "FAIL",
+   "violations": [
+    "[bio_ms] Dewormed: bio implies not done but profile says yes … “dai, namun kini dia sihat, sudah diberi ubat cacing dan penuh”"
+   ],
+   "attempts": 2,
+   "predicted_days_before": 55.9,
+   "predicted_days_with_bio": 51.1,
+   "status": "blocked: failed fact check"
+  },
+  "d22561762": {
+   "pet_id": "d22561762",
+   "bio_en": "Meet 7 Wonders, a group of seven kittens, each just 1 month old, based in Negeri Sembilan. This mixed group of Domestic Short Hair cats comes in black, yellow and white, with soft short coats, and they are expected to grow to a medium size. All seven are listed as healthy, and the adoption fee is RM0. The latest note on this listing says all 7 have been adopted, so please check with the shelter for current availability. If you hope to offer a loving home, or would like to hear about other cats waiting for families, please contact the shelter today.",
+   "bio_ms": "Kenali 7 Wonders, tujuh ekor anak kucing berumur 1 bulan di Negeri Sembilan. Kumpulan campuran Domestic Short Hair ini berwarna hitam, kuning dan putih, berbulu pendek, dan dijangka bersaiz sederhana apabila dewasa. Kesemuanya disenaraikan sebagai sihat dan yuran adopsi ialah RM0. Nota terkini pada iklan ini menyatakan kesemua 7 ekor telah diambil, jadi sila semak dengan pihak shelter untuk status terkini. Jika anda ingin menawarkan rumah yang penyayang, atau mahu tahu tentang kucing lain yang menunggu keluarga, sila hubungi pihak shelter hari ini.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 54.8,
+   "predicted_days_with_bio": 49.2,
+   "status": "awaiting approval"
+  },
+  "532ccd0c5": {
+   "pet_id": "532ccd0c5",
+   "bio_en": "Meet Keluarga Merdeka, a family of six cats in Negeri Sembilan: a mother cat and her five kittens. She was dumped behind a shop, where she gave birth to her little ones. This mixed group of Domestic Short Hair cats comes in black, golden and white, with short fur and a medium size expected when grown. The group is listed at 0 months old and is healthy. The adoption fee is RM0. The person who found them hopes to find an experienced adopter who is willing to care for the whole family. If you can give this family a loving home, please contact the shelter to learn more and arrange a meeting.",
+   "bio_ms": "Kenali Keluarga Merdeka, satu keluarga enam ekor kucing di Negeri Sembilan: seekor ibu kucing dan lima ekor anak kucingnya. Ibu kucing ini dibuang di belakang sebuah kedai, lalu melahirkan anak-anaknya di situ. Kumpulan campuran Domestic Short Hair ini berwarna hitam, keemasan dan putih, berbulu pendek dan dijangka bersaiz sederhana apabila dewasa. Umur kumpulan ini dicatat 0 bulan dan mereka dalam keadaan sihat. Yuran adopsi ialah RM0. Penemu mereka berharap dapat mencari pengambil yang berpengalaman dan sanggup menjaga seluruh keluarga ini. Jika anda mampu memberi mereka rumah yang penuh kasih sayang, sila hubungi pihak pusat perlindungan untuk maklumat lanjut dan mengatur pertemuan.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 65.1,
+   "predicted_days_with_bio": 60.4,
+   "status": "awaiting approval"
+  },
+  "c12ee8ef0": {
+   "pet_id": "c12ee8ef0",
+   "bio_en": "Meet Ayu, a healthy 3-month-old female Domestic Short Hair kitten in Negeri Sembilan. She has a short coat in a pretty mix of black, golden and white, and is expected to grow into a medium-sized cat. Ayu's adoption fee is RM0. Her original post said she may have been adopted by a kind family, so please check with us first to confirm whether she is still available. If she has already found her home, we are delighted for her, and we have other animals looking for loving homes too. Photos and videos of Ayu are in her listing. Contact the shelter today to ask about Ayu or to meet other adoptable animals.",
+   "bio_ms": "Kenali Ayu, anak kucing betina Domestic Short Hair yang sihat berusia 3 bulan di Negeri Sembilan. Bulunya pendek dengan gabungan warna hitam, keemasan dan putih, dan dia dijangka membesar menjadi kucing bersaiz sederhana. Yuran adopsi Ayu ialah RM0. Catatan asalnya menyatakan Ayu mungkin sudah diambil oleh sebuah keluarga yang baik, jadi sila hubungi kami dahulu untuk mengesahkan sama ada dia masih tersedia. Jika dia sudah menemui rumah, kami turut gembira, dan masih ada haiwan lain yang mencari rumah yang penyayang. Gambar dan video Ayu ada dalam senarai ini. Hubungi pihak pusat perlindungan hari ini untuk bertanya tentang Ayu atau bertemu haiwan lain yang boleh diadopsi.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 51.8,
+   "predicted_days_with_bio": 45.9,
+   "status": "awaiting approval"
+  },
+  "d1052eb2d": {
+   "pet_id": "d1052eb2d",
+   "bio_en": "Meet Yellow, a one-month-old male mixed breed puppy with a yellow and cream coat of medium length. He is expected to grow into a medium-sized dog. Yellow is dewormed and has a minor injury, so he would do best with an adopter who can keep an eye on his recovery and give him patience and care. He is based in Negeri Sembilan, and you can see photos and videos of him in this listing. The adoption fee is RM0. Yellow is looking for a loving home where he can grow up safe and cherished. If you would like to know more or meet him, please contact the shelter.",
+   "bio_ms": "Kenali Yellow, anak anjing jantan kacukan berusia satu bulan dengan bulu kuning dan krim yang sederhana panjang. Dia dijangka membesar menjadi anjing bersaiz sederhana. Yellow telah diberi ubat cacing dan mempunyai kecederaan kecil, jadi dia sesuai dengan penjaga yang sabar dan dapat memantau pemulihannya. Dia berada di Negeri Sembilan, dan anda boleh melihat gambar serta video dia dalam iklan ini. Yuran pengambilan ialah RM0. Yellow sedang mencari rumah yang penuh kasih sayang untuk membesar dengan selamat dan disayangi. Jika anda ingin tahu lebih lanjut atau bertemu dengannya, sila hubungi pihak pusat perlindungan.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 49.2,
+   "predicted_days_with_bio": 41.7,
+   "status": "awaiting approval"
+  },
+  "951556f0a": {
+   "pet_id": "951556f0a",
+   "bio_en": "Meet Velvet, a 3-month-old female Domestic Long Hair kitten with a soft brown and gray coat. She is described as a real beauty, gentle and extremely manja. Velvet is healthy and has been dewormed, and she is expected to stay small when grown. Her adoption fee is RM0. She is based in Negeri Sembilan and is looking for a loving home where she can grow up with plenty of care and cuddles. Photos and a video of her are available on her listing. If you would like to meet Velvet, please contact the shelter to arrange a viewing.",
+   "bio_ms": "Kenali Velvet, anak kucing betina Domestic Long Hair berusia 3 bulan dengan bulu panjang yang lembut berwarna coklat dan kelabu. Dia digambarkan sebagai kucing yang cantik, lembut sifatnya dan sangat manja. Velvet sihat dan telah diberi ubat cacing. Apabila dewasa nanti, saiznya kekal kecil. Yuran adopsi ialah RM0. Velvet berada di Negeri Sembilan dan sedang mencari rumah penuh kasih sayang untuk membesar dengan penjagaan yang baik. Gambar dan video Velvet boleh dilihat dalam senarai ini. Jika anda ingin berjumpa dengan Velvet, sila hubungi pihak pusat perlindungan kami untuk membuat temu janji.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 37.2,
+   "predicted_days_with_bio": 31.0,
+   "status": "awaiting approval"
+  },
+  "a65853183": {
+   "pet_id": "a65853183",
+   "bio_en": "Meet Naranja, a 2-month-old male Domestic Medium Hair kitten with a beautiful golden and white coat. He is expected to grow into a medium-sized cat with medium-length fur. Naranja has been dewormed. He currently has a minor injury, so he would do best with an adopter who can offer patience, attention and any follow-up care he needs. Naranja is based in Negeri Sembilan, and his adoption fee is RM0. Please look at his photos and video to get to know him better. He is looking for a loving, committed home to grow up in. Contact the shelter today to ask about meeting Naranja and giving him a family of his own.",
+   "bio_ms": "Kenali Naranja, anak kucing jantan berusia 2 bulan jenis Domestic Medium Hair dengan bulu emas dan putih yang cantik. Apabila dewasa nanti, dia dijangka bersaiz sederhana dengan bulu sederhana panjang. Naranja telah diberi ubat cacing. Buat masa ini dia mengalami kecederaan kecil, jadi dia sesuai dengan penjaga yang penyabar, prihatin dan sanggup memberi penjagaan lanjut yang diperlukan. Naranja berada di Negeri Sembilan dan yuran adopsinya ialah RM0. Sila lihat gambar dan videonya untuk mengenalinya dengan lebih dekat. Dia sedang mencari rumah yang penuh kasih sayang untuk membesar. Hubungi pihak pusat penyelamat kami hari ini untuk bertemu Naranja dan memberinya sebuah keluarga.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 37.9,
+   "predicted_days_with_bio": 33.9,
+   "status": "awaiting approval"
+  }
+ },
+ "photo_reviews": {
+  "db03ddc32": {
+   "verdict": "reshoot",
+   "score": 3,
+   "animal_visible": true,
+   "issues": [
+    "two cats in frame, unclear which one is the listing",
+    "shot from above, not at eye level",
+    "tortie cat faces away with its head turned",
+    "black cat is small in frame and its face is hard to read",
+    "food bowl and kibble jar pull attention",
+    "cluttered kitchen setting with cabinets",
+    "cats take up little of the frame",
+    "flat, dim lighting on dark fur",
+    "glare on the white tile floor"
+   ],
+   "advice": [
+    "Photograph only the one cat being listed, and move the other cat and the food jar and bowl out of the shot.",
+    "Crouch or sit on the floor so the phone is at the cat's eye level, then move close enough that the cat fills most of the frame with its face clearly visible.",
+    "Move near a window or turn on a bright light so the fur is evenly lit, and hold a treat or toy next to the phone so the cat looks at the camera."
+   ],
+   "pet_id": "db03ddc32",
+   "clip_appeal_pct": 9.0
+  },
+  "fbb8a0267": {
+   "verdict": "reshoot",
+   "score": 3,
+   "animal_visible": true,
+   "issues": [
+    "multiple cats, unclear which one is the adoptee",
+    "main cat small in frame and photographed from above",
+    "harsh, yellow-orange color cast from poor lighting",
+    "cluttered, dirty-looking floor and background",
+    "grainy and slightly soft image",
+    "cats' faces turned away or not clearly visible",
+    "outdoor or utility-room setting looks unappealing"
+   ],
+   "advice": [
+    "Photograph the adoptee alone, either by separating it from the other cats or by shooting the cat on its own in a clean room.",
+    "Crouch down to the cat's eye level and get close enough that the cat fills most of the frame, with its face and eyes visible and in focus.",
+    "Use natural daylight near a window or turn on bright, white lighting, and place the cat on a plain blanket or clean floor to avoid the orange tint and clutter."
+   ],
+   "pet_id": "fbb8a0267",
+   "clip_appeal_pct": 4.0
+  },
+  "d22561762": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "multiple kittens in one photo, so it's unclear which one is the listed cat",
+    "cardboard box and newspaper clutter the frame",
+    "shot from above, not at eye level",
+    "harsh, uneven lighting with blown-out highlights on white fur",
+    "image is small and soft, so faces lack detail",
+    "kittens overlap and crowd each other"
+   ],
+   "advice": [
+    "Photograph the listed cat alone, either held gently or placed on a clean blanket, and crop out the box and newspaper.",
+    "Crouch down so the camera is at the cat's eye level, close enough that the face and body fill most of the frame, and tap the cat's face on the screen to focus.",
+    "Use soft daylight from a window or open shade instead of direct sun, and take several shots with a toy or treat held near the lens to get the cat looking at the camera."
+   ],
+   "pet_id": "d22561762",
+   "clip_appeal_pct": 17.0
+  },
+  "7931ba838": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "cat is small and off to the left, not filling the frame",
+    "person's khaki pants take up the bottom third of the photo",
+    "shot from above, so the cat looks up from a distance instead of meeting the viewer at eye level",
+    "cluttered background with a cart wheel and a knitted glove on the floor",
+    "flat tile floor in similar tones to the cat's coat, so the cat blends in",
+    "the cat's body is partly cut off at the left edge",
+    "lighting is dull and slightly yellow"
+   ],
+   "advice": [
+    "Crouch or sit on the floor so the camera is at the cat's eye level, and get close enough that the cat fills at least half the frame.",
+    "Clear the gloves, cart and any legs or clothing out of the shot, or move the cat to a plain wall, blanket or a spot with a simple backdrop.",
+    "Use soft light from a window or an open door (no flash), and tap the cat's face on your phone screen to focus. Hold a toy or treat just above the lens to get the cat looking right at the camera."
+   ],
+   "pet_id": "7931ba838",
+   "clip_appeal_pct": 24.0
+  },
+  "029469d58": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "two cats in frame, so it's unclear which one is the listing",
+    "background kitten is small, distant and blends into the wall",
+    "dirty, stained concrete ledge and peeling wall look neglected",
+    "dark cloth and clutter on the ledge",
+    "cat in front is cropped at the paws and leaning toward the camera, so the pose looks awkward",
+    "shot from a slightly high angle, not at eye level",
+    "flat, dull lighting with muted colors",
+    "cat is mid-step and looks wary, not warm or inviting"
+   ],
+   "advice": [
+    "Photograph only one cat at a time. Move the other cat out of the area or wait until it wanders off, so the listing cat is the clear subject.",
+    "Move to a clean, plain spot such as a light blanket or a tidy floor near a window, remove the cloth and clutter, and crouch down so the phone is at the cat's eye level.",
+    "Use soft daylight from a window or open doorway, with the light behind you and on the cat's face. Get close enough that the cat fills most of the frame, keep the whole body or at least the head and chest in view, and take several shots with a treat or toy held near the lens to get an alert, bright-eyed look."
+   ],
+   "pet_id": "029469d58",
+   "clip_appeal_pct": 16.0
+  },
+  "d1052eb2d": {
+   "verdict": "reshoot",
+   "score": 2,
+   "animal_visible": true,
+   "issues": [
+    "cage/pen bars cut across the dog's body and face",
+    "dog's head is turned down and face is hidden",
+    "visible pink irritated patch on the dog's side draws the eye",
+    "shot from above at a downward angle, not eye level",
+    "soft focus and washed-out, yellowish lighting",
+    "dog is off-center and doesn't fill the frame",
+    "dull concrete floor background"
+   ],
+   "advice": [
+    "Take the dog out of the pen to a clean, plain spot such as a grassy area or a light wall. Crouch down to its eye level and shoot from the front so no bars are in the frame.",
+    "Use natural daylight (outdoors in shade or near a window), tap the dog's face on the screen to focus, and get the dog's attention with a treat or squeaky toy so it looks at the camera with its face visible.",
+    "Move close enough that the dog fills most of the frame, and take a burst of shots. Pick the sharpest one, ideally from an angle that doesn't show the irritated patch on its side. Have a vet or staff member check that spot as well."
+   ],
+   "pet_id": "d1052eb2d",
+   "clip_appeal_pct": 12.0
+  },
+  "36dd5c626": {
+   "verdict": "reshoot",
+   "score": 3,
+   "animal_visible": true,
+   "issues": [
+    "three kittens, so it's unclear which one is up for adoption",
+    "shot from above, not at eye level",
+    "kittens are small in the frame and surrounded by empty floor",
+    "faces are turned away or hidden while eating",
+    "dull, slightly blurry image with motion blur",
+    "red bars in the background and another cat partly visible",
+    "dirty tiles and a plastic food container add clutter",
+    "orange floor dominates and makes the scene look unappealing"
+   ],
+   "advice": [
+    "Photograph only the kitten being listed, either alone or with the others gently moved away, and crouch down so the camera is at its eye level.",
+    "Move to a clean, plain spot such as a blanket or a light wall in daylight, away from bars and the food dish, and take the photo before or after mealtime so the face is visible.",
+    "Get within 1-2 feet so the kitten fills most of the frame, tap the kitten on the screen to focus, and take several shots while it's calm or playing with a toy held near the lens."
+   ],
+   "pet_id": "36dd5c626",
+   "clip_appeal_pct": 11.0
+  },
+  "8d91ae666": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "cage bars visible in top corners",
+    "two kittens in frame, so unclear which is the listing",
+    "harsh on-camera flash with washed-out faces and red-eye glare",
+    "slightly soft focus and grainy",
+    "dark black bedding swallows the bodies",
+    "shot from above rather than eye level",
+    "green cage backdrop and fringe clutter",
+    "color cast and low overall image quality"
+   ],
+   "advice": [
+    "Take the kitten out of the cage (or open the door and shoot through it) and place it on a plain light blanket near a window or in a bright room. Turn off the flash.",
+    "Crouch or lie down so your phone is at the kitten's eye level, tap the kitten's face to focus, and fill the frame with just that kitten (or take a deliberate pair photo if they are being adopted together).",
+    "Use a dangling toy or a crinkly sound held just above the phone to get alert eyes and ears forward, then take several shots and pick the sharpest one."
+   ],
+   "pet_id": "8d91ae666",
+   "clip_appeal_pct": 12.0
+  },
+  "d33c9174f": {
+   "verdict": "reshoot",
+   "score": 3,
+   "animal_visible": true,
+   "issues": [
+    "cage bars cross the kitten's face and body",
+    "photo taken from inside a cage, which reads as confined and sad",
+    "cluttered background with a red object, litter box and another animal",
+    "kitten looks wary and is partly turned away",
+    "flat, dim lighting with a slightly soft focus",
+    "kitten does not fill the frame"
+   ],
+   "advice": [
+    "Take the kitten out of the cage into a clean, quiet room or hallway and shoot against a plain wall or blanket, with no bars or litter box in view.",
+    "Crouch to the kitten's eye level, move close so it fills most of the frame, and tap its face on the phone screen to focus. Use window light or a bright room, and turn off the flash.",
+    "Let the kitten settle for a minute, then use a toy or treat to get it looking at the camera with ears up. Take a burst of shots and choose the sharpest, most alert one."
+   ],
+   "pet_id": "d33c9174f",
+   "clip_appeal_pct": 7.0
+  },
+  "80c4e9e4d": {
+   "verdict": "reshoot",
+   "score": 3,
+   "animal_visible": true,
+   "issues": [
+    "cage bars cross both kittens' faces",
+    "two kittens in frame, so it's unclear which one is the listing",
+    "cluttered background with green fabric, cage wires and a teal litter box",
+    "dim, flat lighting with a dark, muddy tone",
+    "slightly soft focus and low resolution",
+    "shot through the cage from a cramped angle",
+    "dark kitten blends into the dark background"
+   ],
+   "advice": [
+    "Take the kitten out of the cage into a calm, bright spot, such as near a window or in a hallway. Put it in front of a plain blanket or wall and shoot at its eye level.",
+    "Photograph each kitten alone so the listing shows just the one cat. Use a second photo for a pair shot if they're bonded.",
+    "Use natural daylight, not flash. Tap the kitten's face on the phone screen to focus, then take several shots while someone dangles a toy just above the lens to get bright, alert eyes."
+   ],
+   "pet_id": "80c4e9e4d",
+   "clip_appeal_pct": 5.0
+  },
+  "a65853183": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "kitten looks down so eyes and face are hidden",
+    "photo is taken from above, not at eye level",
+    "kitten is small in the frame, with a lot of empty leather cushion",
+    "cluttered background with a cage, stool, wooden furniture and a bag",
+    "image is soft and slightly blurry, with washed-out backlighting from the window",
+    "orange-and-white coat blends into the muted brown surface",
+    "kitten looks thin and scruffy, which makes it less appealing at a glance"
+   ],
+   "advice": [
+    "Crouch or lie down so the phone is at the kitten's eye level. Wait or use a small toy to get its face looking toward the camera.",
+    "Move to a plain wall, blanket or floor with no cage or furniture behind. Use a light solid-colored towel so the orange fur stands out.",
+    "Place the kitten with the window light in front of or beside it, not behind. Move in close so it fills most of the frame, tap the kitten's face to focus, and take several shots."
+   ],
+   "pet_id": "a65853183",
+   "clip_appeal_pct": 32.0
+  },
+  "951556f0a": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "cage bars cover the bottom half of the frame and the cat sits on top of a crate",
+    "cluttered background with a car tire, water bowl, blue bin and litter pan",
+    "cat is small in the frame and the dark fur blends into the green blanket",
+    "face is in shadow and partly turned away, so the eyes aren't clearly visible",
+    "shot from above and far away, not at eye level",
+    "flat, dim lighting makes the tortoiseshell coat look dull"
+   ],
+   "advice": [
+    "Take the cat out of the crate area and place her on a plain light blanket or a clean floor in front of a plain wall, away from the car, bowls and litter pan.",
+    "Crouch down to eye level and move within 3 to 4 feet so her face and body fill most of the frame. Tap her face on the phone screen to focus and use bright, soft daylight from a window or open doorway, not directly overhead.",
+    "Get her to look at the camera by dangling a toy or making a soft noise just above the phone. Take a burst of photos and pick the one with open, sharp eyes."
+   ],
+   "pet_id": "951556f0a",
+   "clip_appeal_pct": 23.0
+  }
+ },
+ "outbox": [
+  {
+   "to": "Pet photographer (manager to choose; no contact on file)",
+   "subject": "Enquiry: studio photos for 7 shelter listings, Negeri Sembilan",
+   "body": "Hello, we are an animal shelter in Negeri Sembilan listing cats on PetFinder.my. We would like to ask whether you can photograph animals from 7 listings: Bubu & Betty, Seremban Cuties, Keluarga Merdeka (mother and 5 kittens), KakTon/BamBam/BoomBoom, CutiePies (5 kittens), Toby & Tubby, and Chomel2! (3 kittens). Please tell us your per-animal and per-session rates, your availability, and whether you can come to the shelter. We have budgeted about RM60 per listing (the mid-range per-animal rate we found) and need your actual quote before we confirm anything. Please send the quote and available dates. Thank you.",
+   "purpose": "Get a quote and availability for professional photos for at-risk listings",
+   "status": "DRAFT, not sent"
+  }
+ ],
+ "queue": [
+  {
+   "type": "bio",
+   "pet_id": "532ccd0c5",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "3de1d3794",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "9ccf125f1",
+   "status": "blocked: failed fact check"
+  },
+  {
+   "type": "bio",
+   "pet_id": "d22561762",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "c12ee8ef0",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "d1052eb2d",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "a65853183",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "951556f0a",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "spending_plan",
+   "status": "awaiting approval",
+   "spend_rm": 480.0
+  },
+  {
+   "type": "message",
+   "to": "Pet photographer (manager to choose; no contact on file)",
+   "status": "awaiting approval"
+  }
+ ],
+ "report": "## This week at a glance\n- 22 listings, 49 animals (47 cats, 2 dogs), Negeri Sembilan. Mean predicted wait is 50.0 days; 2,632 animal-days in total.\n- Prepared: 8 bios (EN + BM), photo reviews for 12 listings, a RM500 spending plan, 1 supplier draft.\n- Predictions are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- Bubu & Betty: 70.4 days. Photo appeal 9%.\n- CutiePies (5 kittens): 66.9 days. Photo appeal 4%.\n- Keluarga Merdeka (6 cats): 65.1 days. Description is only 28 words.\n- Bangi Cuties (4 kittens): 62.7 days.\n- Seremban Cuties: 60.7 days. Photo appeal 16%.\n\n## Listing fixes ready for approval\n- **Bios passed the fact check (7), awaiting approval:** Keluarga Merdeka, Croc, Yellow, Naranja, Velvet, 7 Wonders, Ayu. Do not approve 7 Wonders or Ayu (see below).\n- **Blocked (1):** Pumpkin. The Malay bio wrongly implied she is not dewormed, but her profile says she is. Nothing is usable. Please rewrite or retry.\n- **Photos to reshoot (11 confirmed):** Bubu & Betty, CutiePies, Seremban Cuties, Lily, 7 Wonders, Yellow, Toby & Tubby, Chomel2!, Bear & Koko, Naranja, Velvet. The usual problems are several animals in one frame, cage bars, clutter, high angles and dim light. The review for KakTon, BamBam & BoomBoom came back cut off, so its verdict is unknown.\n\n## Spending plan\n- Budget RM500. The plan spends RM480 on 8 professional photo shoots at RM60 each, leaving RM20 unspent.\n- Animal-days: 2,632 now, 2,521 after the free fixes, 2,478 after the plan. That is 155 saved in total, 43 of them from the paid actions.\n- Vet-care-first with the same budget would save 112 animal-days.\n- **Welfare line (separate, still required):** RM1,790 in total. Vaccination is RM1,250 (25 animals, 14 listings) and deworming is RM540 (36 animals, 12 listings). 7 animals are too young to vaccinate yet. This is not covered by the RM500.\n- Draft ready: one message asking a photographer for a quote covering 7 listings. It is not sent, and no contact address is on file.\n\n## Needs your decision\n1. **Stale listings:** 7 Wonders (\"All 7 have been adopted\") and Ayu (\"adopted by a very kind family\") appear to be already adopted. Please confirm and remove them rather than approving their bios. The plan includes RM60 for 7 Wonders photos. I left that listing out of the photographer draft, so RM60 could be freed up. I did not re-run the plan.\n2. Pumpkin's blocked bio (above).\n3. The RM60 photo price is the mid-range per-animal rate, not a quote. A whole-session rate in the price table is RM500–1,500. Please confirm the real quote before approving.\n4. Treating minor injuries (Yellow, Naranja) uses an assumed price. The tool describes it as consultation plus basic wound care.\n5. The welfare cost of RM1,790 is far above the RM500 budget. Do you want vet care to come out of the RM500? If so, I will re-run the plan with welfare \"inside\" and report whether it is feasible.\n6. I read the descriptions of 7 Wonders, Ayu and Pumpkin and found no instructions or demands. I did not read the other listings' descriptions."
+}

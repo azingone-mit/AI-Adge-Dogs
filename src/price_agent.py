@@ -50,8 +50,9 @@ def _items_text():
 
 
 def ask_anthropic(prompt):
-    import anthropic
-    client = anthropic.Anthropic()
+    sys.path.insert(0, str(ROOT / "src"))
+    from copilot.llm import client as _c, record
+    client = _c()
     messages = [{"role": "user", "content": prompt}]
     for _ in range(5):  # long searches can return stop_reason "pause_turn"; send the turn back to let it continue
         msg = client.messages.create(
@@ -59,6 +60,7 @@ def ask_anthropic(prompt):
             tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 20,
                     "user_location": {"type": "approximate", "country": "MY"}}],
             messages=messages)
+        record(os.environ.get("PRICE_AGENT_MODEL", "claude-sonnet-5-5"), msg.usage)
         if msg.stop_reason != "pause_turn":
             break
         messages = [messages[0], {"role": "assistant", "content": msg.content}]
@@ -103,6 +105,23 @@ def validate(new, cached, max_ratio=3.0):
         elif old is not None:
             out.append({"action": key[0], "animal": key[1], **old.to_dict()}); log.append((key, "kept cached", old.price_mid_rm))
     return pd.DataFrame(out)[FIELDS], log
+
+
+def refresh(state="Selangor", provider="anthropic"):
+    """Run the live search; return (validated table, log) or (None, None) if the call failed. Writes dated + latest CSVs."""
+    cached = pd.read_csv(LATEST)
+    prompt = PROMPT.format(state=state, items=_items_text(), fields=", ".join(FIELDS))
+    try:
+        text = (ask_anthropic if provider == "anthropic" else ask_openai)(prompt)
+        new = parse(text)
+    except Exception as e:
+        print(f"Price agent failed ({e}); keeping cached table {LATEST.name}", file=sys.stderr)
+        return None, None
+    table, log = validate(new, cached)
+    stamp = dt.date.today().isoformat()
+    table.to_csv(COSTS / f"malaysia_costs_{stamp}.csv", index=False)
+    table.to_csv(LATEST, index=False)
+    return table, log
 
 
 def main():

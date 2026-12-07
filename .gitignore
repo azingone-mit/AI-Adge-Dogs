@@ -1,9 +1,12 @@
 # raw Kaggle files are not redistributed; run src/extract_photos.py on your own download
+*.zip
+.anthropic_key
+__pycache__/
+anthropic_key.txt
+artifacts/fold_models.pkl
+data/
+deck/
+evaldata/
 train_images/
 train_metadata/
 train_sentiment/
-*.zip
-artifacts/fold_models.pkl
-deck/
-__pycache__/
-data/

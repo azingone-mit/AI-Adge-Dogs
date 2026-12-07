@@ -1,0 +1,2385 @@
+{
+ "meta": {
+  "seconds": 72.7,
+  "turns": 7,
+  "finished": true,
+  "usage": {
+   "claude-sonnet-5-5": {
+    "in": 87602,
+    "out": 4460,
+    "calls": 7
+   },
+   "claude-haiku-5-5": {
+    "in": 21445,
+    "out": 38318,
+    "calls": 34
+   }
+  }
+ },
+ "trace": [
+  {
+   "role": "user",
+   "text": "Shelter: 51e1be35. This month's budget: RM500. Prepare this week’s plan."
+  },
+  {
+   "role": "tool",
+   "name": "get_overview",
+   "input": {},
+   "output": {
+    "shelter": "51e1be35",
+    "listings": 22,
+    "animals": 22,
+    "dogs": 19,
+    "cats": 3,
+    "state": "Kuala Lumpur",
+    "predicted_days_mean": 31.2,
+    "predicted_animal_days_total": 686.0,
+    "listing_issues": {
+     "no_name": 10,
+     "short_description_under_30_words": 20,
+     "no_photo": 1,
+     "fewer_than_5_photos": 12,
+     "no_video": 21,
+     "vaccination_not_done_or_unknown": 20,
+     "deworming_not_done_or_unknown": 20,
+     "injured": 0,
+     "fee_charged": 0,
+     "group_listing_with_single_sex_recorded": 0
+    }
+   }
+  },
+  {
+   "role": "tool",
+   "name": "rank_at_risk",
+   "input": {
+    "n": 10
+   },
+   "output": [
+    {
+     "pet_id": "bed78eb25",
+     "name": null,
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 51.9,
+     "photo_appeal_pct": 32.0,
+     "description_words": 26,
+     "photos": 0
+    },
+    {
+     "pet_id": "3edf44325",
+     "name": null,
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 37.4,
+     "photo_appeal_pct": 92.0,
+     "description_words": 9,
+     "photos": 5
+    },
+    {
+     "pet_id": "4f7a70728",
+     "name": null,
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 34.7,
+     "photo_appeal_pct": 69.0,
+     "description_words": 16,
+     "photos": 13
+    },
+    {
+     "pet_id": "bcb22c952",
+     "name": "Yellow Kids",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 33.9,
+     "photo_appeal_pct": 6.0,
+     "description_words": 5,
+     "photos": 7
+    },
+    {
+     "pet_id": "c4b37d5ed",
+     "name": "B Boy",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 33.7,
+     "photo_appeal_pct": 16.0,
+     "description_words": 8,
+     "photos": 1
+    },
+    {
+     "pet_id": "e152df77a",
+     "name": "BB Girl",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 33.5,
+     "photo_appeal_pct": 89.0,
+     "description_words": 22,
+     "photos": 11
+    },
+    {
+     "pet_id": "f9d566df8",
+     "name": null,
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 32.8,
+     "photo_appeal_pct": 70.0,
+     "description_words": 16,
+     "photos": 2
+    },
+    {
+     "pet_id": "a710da2ab",
+     "name": "Spot Angel",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 32.5,
+     "photo_appeal_pct": 50.0,
+     "description_words": 9,
+     "photos": 1
+    },
+    {
+     "pet_id": "f9b0d3370",
+     "name": null,
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 32.5,
+     "photo_appeal_pct": 65.0,
+     "description_words": 15,
+     "photos": 1
+    },
+    {
+     "pet_id": "ae14a91dc",
+     "name": null,
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 31.6,
+     "photo_appeal_pct": 93.0,
+     "description_words": 26,
+     "photos": 14
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "rank_at_risk",
+   "input": {
+    "n": 22
+   },
+   "output": [
+    {
+     "pet_id": "bed78eb25",
+     "name": null,
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 51.9,
+     "photo_appeal_pct": 32.0,
+     "description_words": 26,
+     "photos": 0
+    },
+    {
+     "pet_id": "3edf44325",
+     "name": null,
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 37.4,
+     "photo_appeal_pct": 92.0,
+     "description_words": 9,
+     "photos": 5
+    },
+    {
+     "pet_id": "4f7a70728",
+     "name": null,
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 34.7,
+     "photo_appeal_pct": 69.0,
+     "description_words": 16,
+     "photos": 13
+    },
+    {
+     "pet_id": "bcb22c952",
+     "name": "Yellow Kids",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 33.9,
+     "photo_appeal_pct": 6.0,
+     "description_words": 5,
+     "photos": 7
+    },
+    {
+     "pet_id": "c4b37d5ed",
+     "name": "B Boy",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 33.7,
+     "photo_appeal_pct": 16.0,
+     "description_words": 8,
+     "photos": 1
+    },
+    {
+     "pet_id": "e152df77a",
+     "name": "BB Girl",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 33.5,
+     "photo_appeal_pct": 89.0,
+     "description_words": 22,
+     "photos": 11
+    },
+    {
+     "pet_id": "f9d566df8",
+     "name": null,
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 32.8,
+     "photo_appeal_pct": 70.0,
+     "description_words": 16,
+     "photos": 2
+    },
+    {
+     "pet_id": "a710da2ab",
+     "name": "Spot Angel",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 32.5,
+     "photo_appeal_pct": 50.0,
+     "description_words": 9,
+     "photos": 1
+    },
+    {
+     "pet_id": "f9b0d3370",
+     "name": null,
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 32.5,
+     "photo_appeal_pct": 65.0,
+     "description_words": 15,
+     "photos": 1
+    },
+    {
+     "pet_id": "ae14a91dc",
+     "name": null,
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 31.6,
+     "photo_appeal_pct": 93.0,
+     "description_words": 26,
+     "photos": 14
+    },
+    {
+     "pet_id": "f6e45accc",
+     "name": "Yin Yang Boy",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 31.2,
+     "photo_appeal_pct": 85.0,
+     "description_words": 22,
+     "photos": 10
+    },
+    {
+     "pet_id": "b48b65ef2",
+     "name": "Brownie 1",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 31.1,
+     "photo_appeal_pct": 36.0,
+     "description_words": 20,
+     "photos": 1
+    },
+    {
+     "pet_id": "bac8c1a73",
+     "name": "Snowy",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 30.8,
+     "photo_appeal_pct": 80.0,
+     "description_words": 47,
+     "photos": 14
+    },
+    {
+     "pet_id": "c251767cf",
+     "name": "Snowie",
+     "species": "cat",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 30.6,
+     "photo_appeal_pct": 27.0,
+     "description_words": 7,
+     "photos": 5
+    },
+    {
+     "pet_id": "8de855263",
+     "name": "Patchy Boy",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 30.0,
+     "photo_appeal_pct": 63.0,
+     "description_words": 16,
+     "photos": 12
+    },
+    {
+     "pet_id": "b67a29908",
+     "name": null,
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 28.5,
+     "photo_appeal_pct": 79.0,
+     "description_words": 12,
+     "photos": 4
+    },
+    {
+     "pet_id": "547c7bf41",
+     "name": null,
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 27.7,
+     "photo_appeal_pct": 95.0,
+     "description_words": 7,
+     "photos": 4
+    },
+    {
+     "pet_id": "9e399c659",
+     "name": "Bubu Boy",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 27.4,
+     "photo_appeal_pct": 94.0,
+     "description_words": 30,
+     "photos": 12
+    },
+    {
+     "pet_id": "277e3979a",
+     "name": null,
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 25.0,
+     "photo_appeal_pct": 97.0,
+     "description_words": 13,
+     "photos": 3
+    },
+    {
+     "pet_id": "74a9b9a9e",
+     "name": "Furish Girl",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 24.2,
+     "photo_appeal_pct": 66.0,
+     "description_words": 12,
+     "photos": 1
+    },
+    {
+     "pet_id": "da7680082",
+     "name": null,
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 23.9,
+     "photo_appeal_pct": 85.0,
+     "description_words": 15,
+     "photos": 4
+    },
+    {
+     "pet_id": "a6fea1d1a",
+     "name": "White Angel",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 21.3,
+     "photo_appeal_pct": 63.0,
+     "description_words": 8,
+     "photos": 1
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "write_bios",
+   "input": {
+    "pet_ids": [
+     "bed78eb25",
+     "3edf44325",
+     "4f7a70728",
+     "bcb22c952",
+     "c4b37d5ed",
+     "e152df77a",
+     "f9d566df8",
+     "a710da2ab",
+     "f9b0d3370",
+     "ae14a91dc",
+     "f6e45accc",
+     "b48b65ef2",
+     "c251767cf",
+     "8de855263",
+     "b67a29908",
+     "547c7bf41",
+     "277e3979a",
+     "74a9b9a9e",
+     "da7680082",
+     "a6fea1d1a"
+    ]
+   },
+   "output": [
+    {
+     "pet_id": "bed78eb25",
+     "bio_en": "Meet this sweet little girl, a one-month-old mixed breed puppy with a lovely coat of black, brown and cream. She is healthy and growing up well, and her unexpected cuteness is sure to bring a smile to your day. As a mixed breed, she is expected to grow into a medium-sized dog with medium-length fur. Adoption is free (RM0). She has not yet received her vaccinations, deworming or sterilization, and these can be arranged with the adopter. She is currently in Kuala Lumpur and is waiting for a loving home to call her own. If you think she could be your new companion, please contact the shelter to arrange a meeting.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 51.9,
+     "predicted_days_with_bio": 51.4,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "3edf44325",
+     "bio_en": "Meet this sweet little brown puppy from Kuala Lumpur! She is a female mixed breed dog, just 2 months old, and is healthy. When fully grown she is expected to be medium-sized with medium-length fur. She has not yet been vaccinated, dewormed or sterilized; these will be arranged with her adopter, so please plan for them when you take her home. There is no adoption fee, and she is looking for a loving home where she can grow up with care and attention. She has five photos on her listing. If you would like to give this little girl a new start, please contact the shelter to arrange a visit and find out more.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "attempt_violations": [
+      [
+       "[bio_en] Vaccinated: bio implies yes but profile says 'no' … “and her adoption is free of charge. Her vaccinations, dewormin”",
+       "[bio_en] Dewormed: bio implies yes but profile says 'no' … “on is free of charge. Her vaccinations, deworming and steri”",
+       "[bio_en] Sterilized: bio implies yes but profile says 'no' … “charge. Her vaccinations, deworming and sterilization have not”"
+      ],
+      []
+     ],
+     "predicted_days_before": 37.4,
+     "predicted_days_with_bio": 32.9,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "4f7a70728",
+     "bio_en": "This little boy is around two months old and looking for a loving, warm forever home. He is a mixed breed puppy with brown and white markings, and he is expected to grow into a medium-sized dog with medium-length fur. The shelter reports him as healthy. He has not yet been vaccinated, dewormed or sterilized, so these will need to be arranged with his new family after adoption. There is no adoption fee. He is currently in Kuala Lumpur. If you have a caring home to offer, please contact Miss Ooi at the shelter to arrange a meeting. We would love to hear from you.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "attempt_violations": [
+      [
+       "[bio_en] Vaccinated: bio implies yes but profile says 'no' … “hoose one together with his new family. Vaccination, dewormin”",
+       "[bio_en] Dewormed: bio implies yes but profile says 'no' … “ether with his new family. Vaccination, deworming and steri”"
+      ],
+      []
+     ],
+     "predicted_days_before": 34.7,
+     "predicted_days_with_bio": 30.3,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "bcb22c952",
+     "bio_en": "Yellow Kids is a sweet little female kitten, just two months old, with a lovely yellow and white short coat. She is a Domestic Short Hair and is expected to grow into a medium-sized cat. She is currently healthy and is looking for a warm, loving home here in Kuala Lumpur. Her adoption fee is free (RM0). Her vaccinations, deworming and sterilization have not yet been done, and these can be arranged with the adopter. Yellow Kids is a single kitten. If you have room in your heart and home for a little companion, we would love to hear from you. Please contact our shelter through PetFinder.my to arrange a meeting with Yellow Kids.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 33.9,
+     "predicted_days_with_bio": 32.3,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "c4b37d5ed",
+     "bio_en": "Meet B Boy, a playful one-month-old male mixed breed puppy from Kuala Lumpur! His black and brown coat is medium-length, and he is expected to grow into a medium-sized dog. Those who have met him describe him as jumping around in excitement and friendly whenever he sees people. B Boy is healthy, and adoption is free (RM0). He has not yet been vaccinated, dewormed or sterilized, and these can be arranged with the adopter. If you have room in your heart for this little bundle of energy, please contact the shelter to arrange a meeting with B Boy.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 33.7,
+     "predicted_days_with_bio": 31.8,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "e152df77a",
+     "bio_en": "Meet BB Girl, a sweet one-month-old mixed breed puppy from Kuala Lumpur! Her fully brown coat and big paws give her a sporty look, and she is already growing into a friendly little pup who loves to play and jump around. She is healthy and is expected to grow into a medium-sized dog with medium-length fur. Adoption is free (RM0). As a very young puppy, she will need gentle care, patience and plenty of attention as she grows. Please ask our team about her vaccination, deworming and sterilization, which will be arranged with the adopter. If you are looking for an energetic, affectionate companion to grow up with, BB Girl could be your perfect match. Contact the shelter to arrange a visit and meet her!",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 33.5,
+     "predicted_days_with_bio": 31.7,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "f9d566df8",
+     "bio_en": "Meet this little girl, a one-month-old mixed breed puppy with a lovely coat in black, brown and cream. She is female and is expected to grow into a medium-sized dog with medium-length fur. She is described as healthy, and someone who met her noted that she is already growing plump and sturdy. Adoption is free (RM0). She has not yet been vaccinated, dewormed or sterilized, and these will be arranged with her adopter, so please plan for them. She is currently in Kuala Lumpur and waiting for a loving home. If you are interested, please contact the shelter to arrange a visit and learn more about her.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 32.8,
+     "predicted_days_with_bio": 31.5,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "a710da2ab",
+     "bio_en": "Meet Spot Angel, a sweet one-month-old boy with a brown spot at the centre of his forehead and a white coat. This mixed breed puppy is expected to grow into a medium-sized dog with long fur. Spot Angel is healthy and looking for a loving home where he can grow up feeling safe and cared for. Adoption is free (RM0). Vaccination, deworming and sterilization have not yet been done and will be arranged with the adopter. Currently in Kuala Lumpur, he would suit a family ready to give a young puppy plenty of care, patience and playtime. Please contact our shelter to arrange a visit and meet this handsome little boy.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 32.5,
+     "predicted_days_with_bio": 30.4,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "f9b0d3370",
+     "bio_en": "Meet this handsome little boy, a two-month-old male Oriental Long Hair kitten with a striking black and white coat and medium-length fur. He is healthy, vaccinated and dewormed. Our shelter notes describe him as a loving and cute kitten, and he is expected to grow into a medium-sized cat. He has not been sterilized yet, and we will arrange this with his adopter. Adoption is free of charge. He is in our care in Kuala Lumpur and does not have a name yet, so you can choose one and give him a forever home. If you think he could be the one for you, please contact the shelter to arrange a visit and learn more about him.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 32.5,
+     "predicted_days_with_bio": 29.7,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "ae14a91dc",
+     "bio_en": "Meet our little girl, a one-month-old mixed breed puppy with a black, brown and cream coat and medium-length fur. She is healthy and is expected to grow into a medium-sized dog. She has plenty of attitude and will bring lots of laughter into your home. She is an active puppy who loves to explore and play all the time. She has not yet been vaccinated, dewormed or sterilized, and these will be arranged with her adopter. Adoption is free (RM0). She is currently in Kuala Lumpur and is looking for a loving home. Contact the shelter to arrange a meeting and give this playful girl a chance to join your family.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 31.6,
+     "predicted_days_with_bio": 30.3,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "f6e45accc",
+     "bio_en": "Meet Yin Yang Boy, a playful one-month-old mixed breed puppy from Kuala Lumpur. He is brown and white, with a yin yang pattern on his left and right ears, and he is expected to grow into a medium-sized dog with medium-length fur. He is healthy, loves to jump around, and wags his tail happily as soon as he sees people. Yin Yang Boy is free to adopt. He has not yet been vaccinated, dewormed or sterilized, and these can be arranged with his adopter. He is looking for a loving home to grow up in. If you would like to give this sweet puppy a family, please contact our shelter through PetFinder.my. We would be glad to tell you more and arrange a meeting.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 31.2,
+     "predicted_days_with_bio": 29.4,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "b48b65ef2",
+     "bio_en": "Meet Brownie 1, a sweet little mixed-breed puppy in Kuala Lumpur who is just one month old. Her black and brown coat is medium length, and she is expected to grow into a medium-sized dog. Our shelter describes her as plump and bouncy, full of puppy charm and ready for a family to call her own. Brownie 1 is healthy, and the adoption fee is RM0. She has not yet been vaccinated, dewormed or sterilized. These will be arranged with her adopter, and she will need to be spayed after she turns six months old. Brownie 1 is looking for a loving home where she can grow up safe and cherished. If you would like to give her a forever family, please contact our shelter to arrange a visit and learn more about her.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 31.1,
+     "predicted_days_with_bio": 28.6,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "c251767cf",
+     "bio_en": "Meet Snowie, a sweet little two-month-old kitten in Kuala Lumpur with short fur in gray and white. She is a female Domestic Short Hair who is healthy and will be a small cat when grown. Adoption is free of charge. Snowie has not yet had her vaccinations, deworming or sterilization, and these can be arranged with her adopter, so please ask us about the next steps. She is still very young and will need a patient, caring home as she grows. If you have room in your heart for a tiny companion, we would love to hear from you. Please contact the shelter to arrange a meeting with Snowie and learn more about her.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 30.6,
+     "predicted_days_with_bio": 28.7,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "8de855263",
+     "bio_en": "Meet Patchy Boy, a bouncy one-month-old puppy from Kuala Lumpur with a brown and white coat and a playful spirit. Some people think he looks like a Beagle, and his mixed-breed look is sure to turn heads. He is described as friendly and sweet, and he loves to jump and wrestle around with others, so he would suit an active home. As a mixed breed, he is expected to grow into a medium-sized dog with a medium coat. He is healthy, and his adoption is free (RM0). Patchy Boy is still very young and will need patient, loving care as he grows. If you have room in your heart and home for a joyful little companion, please contact the shelter to arrange a visit and meet him.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 30.0,
+     "predicted_days_with_bio": 27.8,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "b67a29908",
+     "bio_en": "Meet this sweet little white puppy! At about 2 months old, she is a mixed breed girl who is expected to grow into a medium-sized dog with medium-length fur. She has the charming wrinkly skin and face that makes her stand out, and she is currently healthy. Her adoption fee is free (RM0), and she is located in Kuala Lumpur. She has not yet been vaccinated, dewormed or sterilized, and these can be arranged with her adopter. She is looking for a loving home where she can grow up with plenty of care and affection. If she has caught your heart, please contact the shelter or Miss Ooi to find out more and arrange a visit.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 28.5,
+     "predicted_days_with_bio": 26.6,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "547c7bf41",
+     "bio_en": "Meet this sweet little white puppy, a two-month-old female mixed breed who is currently healthy and ready to start her life with a family. At this young age she is just beginning her journey, and she is expected to grow into a medium-sized dog with medium-length fur. She is based in Kuala Lumpur and is available for adoption at no fee. She has not yet received her vaccinations, deworming or sterilization, and we are happy to discuss with you how these will be arranged once she is adopted. Puppies this young need patient, loving care, a steady routine and plenty of gentle attention as they grow. If you have room in your heart and home for a little one who will grow up with you, please contact our shelter to arrange a visit.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 27.7,
+     "predicted_days_with_bio": 25.6,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "277e3979a",
+     "bio_en": "Meet this happy-go-lucky little boy, a one-month-old mixed breed puppy with a brown and white coat and medium-length fur. He is healthy and is expected to grow into a medium-sized dog, making him a wonderful companion for a caring family. He has not yet been vaccinated, dewormed or sterilized, so these will be arranged with his adopter, and our team will guide you through every step. There is no adoption fee. He is currently in Kuala Lumpur and is still very young, so he will need patience and loving care as he grows. If his sweet face has already melted your heart, please contact the shelter to arrange a visit and learn more about him.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 25.0,
+     "predicted_days_with_bio": 23.6,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "74a9b9a9e",
+     "bio_en": "Meet Furish Girl, a one-month-old mixed-breed puppy with lovely tri-colour markings of brown, white and black around her ears and eyes. She is a healthy little girl who is expected to grow into a medium-sized dog with a long coat. Adoption is free. She has not yet been vaccinated, dewormed or sterilized, and these will be arranged with her new family. She is a tiny bundle of promise, looking for a loving home where she can grow up safe, cared for and cherished. She is currently in Kuala Lumpur. If you would like to give Furish Girl a forever home, please contact our shelter to arrange a visit and learn more about her.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 24.2,
+     "predicted_days_with_bio": 23.2,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "da7680082",
+     "bio_en": "Meet this sweet little one! She is a one-month-old female mixed breed puppy with a lovely coat of black, brown and cream. She is healthy and is expected to grow into a medium-sized dog with medium-length fur. Described as a chubby, clumsy pup, she is truly adorable. She has not yet had her vaccinations, deworming or sterilization; these will be arranged with the adopter. Adoption is free (RM0). She is in Kuala Lumpur and has no name yet, so you can choose one together. She is looking for a loving home where she can grow up happily. Contact us to arrange a meeting and learn more about this little girl.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 23.9,
+     "predicted_days_with_bio": 23.1,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "a6fea1d1a",
+     "bio_en": "Meet White Angel, a fully white one-month-old puppy with an angelic look that is hard to resist. This little boy is a mixed breed and is expected to grow into a medium-sized dog with long fur. He is currently healthy. Because he is still very young, he will need a caring family to help him grow up well. His vaccinations, deworming and sterilization have not yet been done, and these will be arranged with the adopter. There is no adoption fee, and he is currently in Kuala Lumpur. If you are looking for a loving companion to welcome into your home, please contact the shelter to learn more and arrange a meeting with White Angel.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 21.3,
+     "predicted_days_with_bio": 20.4,
+     "status": "awaiting approval"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "review_photos",
+   "input": {
+    "pet_ids": [
+     "bed78eb25",
+     "bcb22c952",
+     "c4b37d5ed",
+     "b48b65ef2",
+     "c251767cf"
+    ]
+   },
+   "output": [
+    {
+     "verdict": "no_photo",
+     "issues": [
+      "listing has no photo"
+     ],
+     "advice": [
+      "Take at least 5 photos: one eye-level close-up in daylight, one full body, one playing."
+     ],
+     "pet_id": "bed78eb25",
+     "clip_appeal_pct": 32.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 3,
+     "animal_visible": true,
+     "issues": [
+      "cage bars cross the frame and obscure the cats",
+      "multiple animals compete for attention with no clear subject",
+      "cluttered background with a blue bowl, red object, and cage wiring",
+      "shot from above rather than at the cat's eye level",
+      "cats are partly cut off at the edges and the one in the lower right is mostly hidden",
+      "soft focus and slightly washed-out color"
+     ],
+     "advice": [
+      "Move the cat out of the cage into a quiet room, or shoot through an open cage door with the bars kept out of the frame. Use a plain wall or blanket as the background.",
+      "Crouch to the cat's eye level and fill most of the frame with one cat's face and upper body, in sharp focus. Tap the screen on the eyes to focus.",
+      "Shoot in bright natural light near a window without flash, and avoid mixing several animals in one photo. Save a separate shot of each cat for its own listing."
+     ],
+     "pet_id": "bcb22c952",
+     "clip_appeal_pct": 6.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 5,
+     "animal_visible": true,
+     "issues": [
+      "human hand covers much of the body",
+      "background clutter (metal bowl, bucket, dark gap)",
+      "image is soft and grainy, face not crisp",
+      "puppy held up overhead rather than at eye level",
+      "flat, dim lighting on a gray concrete wall",
+      "paws cropped at bottom edge"
+     ],
+     "advice": [
+      "Set the puppy on a clean, plain, neutral surface or a blanket and shoot at its eye level, kneeling down to its height.",
+      "Shoot in bright, indirect daylight near a window or outdoors in shade, and avoid the flash, which can wash out the coat.",
+      "Use a clear background and fill the frame with the puppy's head and upper body, tapping the face to focus and getting the eyes sharp, then take a burst of shots and pick the best one."
+     ],
+     "pet_id": "c4b37d5ed",
+     "clip_appeal_pct": 16.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 5,
+     "animal_visible": true,
+     "issues": [
+      "human arm and orange wristband dominate the frame",
+      "animal held up in the air rather than at eye level",
+      "cluttered background with buckets, debris, and a dark object",
+      "harsh, uneven outdoor light with a washed-out area on the wall",
+      "puppy fills only part of the frame, so the body is cut off and the shot feels crowded"
+     ],
+     "advice": [
+      "Sit or kneel so the puppy is at your eye level, then photograph it on a clean blanket or plain floor against a plain wall.",
+      "Move the hand and arm out of the frame by letting the puppy stand or sit on its own, or hold it lightly from underneath with the hand hidden, and use a toy or treat just off camera to get its attention.",
+      "Shoot in soft, even daylight (near a shaded doorway or on an overcast day), tap the face to focus, and zoom in or step closer so the head and upper body fill the frame."
+     ],
+     "pet_id": "b48b65ef2",
+     "clip_appeal_pct": 36.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "kitten is small in the frame, taking up roughly a fifth of it",
+      "shot is from above rather than at the kitten's eye level",
+      "cluttered background with slippers and a shoe competing for attention",
+      "dim, flat lighting with a yellowish cast",
+      "shoe in the lower right draws the eye away from the cat"
+     ],
+     "advice": [
+      "Move in until the kitten fills most of the frame, keeping its head and body sharp.",
+      "Kneel or sit on the floor so the camera is level with the kitten's face, and shoot straight on.",
+      "Clear the shoes and slippers out of the shot, or move the kitten to a plain wall or blanket, and shoot near a window for soft natural light."
+     ],
+     "pet_id": "c251767cf",
+     "clip_appeal_pct": 27.0
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "get_prices",
+   "input": {},
+   "output": {
+    "table": [
+     {
+      "action": "vaccinate",
+      "animal": "dog",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 60.0,
+      "price_high_rm": 100.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     },
+     {
+      "action": "vaccinate",
+      "animal": "cat",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 50.0,
+      "price_high_rm": 80.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     },
+     {
+      "action": "deworm",
+      "animal": "dog",
+      "unit": "per_animal",
+      "price_low_rm": 5.0,
+      "price_mid_rm": 15.0,
+      "price_high_rm": 20.0,
+      "source_url": "https://www.spca.org.my/what-we-do/spay-neuter/"
+     },
+     {
+      "action": "deworm",
+      "animal": "cat",
+      "unit": "per_animal",
+      "price_low_rm": 5.0,
+      "price_mid_rm": 15.0,
+      "price_high_rm": 30.0,
+      "source_url": "https://www.spca.org.my/what-we-do/spay-neuter/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "dog_male",
+      "unit": "per_animal",
+      "price_low_rm": 180.0,
+      "price_mid_rm": 240.0,
+      "price_high_rm": 300.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "dog_female",
+      "unit": "per_animal",
+      "price_low_rm": 200.0,
+      "price_mid_rm": 300.0,
+      "price_high_rm": 400.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "cat_male",
+      "unit": "per_animal",
+      "price_low_rm": 120.0,
+      "price_mid_rm": 150.0,
+      "price_high_rm": 180.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "cat_female",
+      "unit": "per_animal",
+      "price_low_rm": 150.0,
+      "price_mid_rm": 200.0,
+      "price_high_rm": 250.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "pro_photography",
+      "animal": "any",
+      "unit": "per_session",
+      "price_low_rm": 500.0,
+      "price_mid_rm": 1000.0,
+      "price_high_rm": 1500.0,
+      "source_url": "https://sorot-studio.pages.dev/services/pet-photography-kuala-lumpur"
+     },
+     {
+      "action": "pro_photography_per_animal",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 60.0,
+      "price_high_rm": 90.0,
+      "source_url": "https://vulcanpost.com/827024/pawever-memories-pet-photography-studio-kl-malaysia"
+     },
+     {
+      "action": "grooming",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 200.0,
+      "price_mid_rm": 250.0,
+      "price_high_rm": 300.0,
+      "source_url": "https://productnation.co/my/28228/pet-cost-living-malaysia"
+     },
+     {
+      "action": "daily_care",
+      "animal": "dog",
+      "unit": "per_day",
+      "price_low_rm": 3.2,
+      "price_mid_rm": 4.0,
+      "price_high_rm": 4.0,
+      "source_url": "https://newswav.com/article/urgent-spca-plea-to-help-sponsor-strays-A2512_NJEaZX"
+     },
+     {
+      "action": "daily_care",
+      "animal": "cat",
+      "unit": "per_day",
+      "price_low_rm": 2.0,
+      "price_mid_rm": 2.7,
+      "price_high_rm": 2.7,
+      "source_url": "https://newswav.com/article/urgent-spca-plea-to-help-sponsor-strays-A2512_NJEaZX"
+     },
+     {
+      "action": "treat_minor_injury",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 80.0,
+      "price_mid_rm": 150.0,
+      "price_high_rm": 250.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     }
+    ],
+    "refreshed_live": false,
+    "flags_for_human": [
+     "treat_minor_injury/any: ASSUMPTION: consultation (malaysia4u RM35-80) plus basic wound care and medication"
+    ]
+   }
+  },
+  {
+   "role": "tool",
+   "name": "optimize_plan",
+   "input": {
+    "budget_rm": 500
+   },
+   "output": {
+    "status": "ok",
+    "proposal": true,
+    "budget_rm": 500.0,
+    "welfare_mode": "separate",
+    "spend_rm": 480.0,
+    "unspent_rm": 20.0,
+    "photo_sessions": 0,
+    "action_counts": {
+     "Professional photos (single studio shoot)": 8
+    },
+    "welfare_care_required_separately": {
+     "items": {
+      "Vaccinate": {
+       "listings": 6,
+       "animals": 6,
+       "cost_rm": 340.0,
+       "pet_ids": [
+        "c251767cf",
+        "bcb22c952",
+        "547c7bf41",
+        "3edf44325",
+        "4f7a70728",
+        "b67a29908"
+       ]
+      },
+      "Deworm": {
+       "listings": 20,
+       "animals": 20,
+       "cost_rm": 300.0,
+       "pet_ids": [
+        "e152df77a",
+        "a710da2ab",
+        "c251767cf",
+        "bcb22c952",
+        "547c7bf41",
+        "ae14a91dc",
+        "da7680082",
+        "277e3979a",
+        "f6e45accc",
+        "c4b37d5ed",
+        "f9d566df8",
+        "3edf44325",
+        "4f7a70728",
+        "9e399c659",
+        "a6fea1d1a",
+        "8de855263",
+        "74a9b9a9e",
+        "b67a29908",
+        "bed78eb25",
+        "b48b65ef2"
+       ]
+      }
+     },
+     "total_rm": 640.0,
+     "too_young_to_vaccinate_yet": 14
+    },
+    "animal_days_now": 686.0,
+    "animal_days_after_free_fixes": 644.0,
+    "animal_days_after_plan": 630.0,
+    "animal_days_saved_total": 56.0,
+    "animal_days_saved_by_paid_actions": 14.0,
+    "benchmark_vet_care_first_same_budget_saved": 42.0,
+    "listings_with_paid_actions": [
+     {
+      "pet_id": "a710da2ab",
+      "name": "Spot Angel",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 32.5,
+      "days_after": 28.2
+     },
+     {
+      "pet_id": "f9b0d3370",
+      "name": null,
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 32.5,
+      "days_after": 28.3
+     },
+     {
+      "pet_id": "c251767cf",
+      "name": "Snowie",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 30.6,
+      "days_after": 28.1
+     },
+     {
+      "pet_id": "bcb22c952",
+      "name": "Yellow Kids",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 33.9,
+      "days_after": 31.4
+     },
+     {
+      "pet_id": "c4b37d5ed",
+      "name": "B Boy",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 33.7,
+      "days_after": 28.4
+     },
+     {
+      "pet_id": "3edf44325",
+      "name": null,
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 37.4,
+      "days_after": 32.2
+     },
+     {
+      "pet_id": "bed78eb25",
+      "name": null,
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 51.9,
+      "days_after": 44.2
+     },
+     {
+      "pet_id": "b48b65ef2",
+      "name": "Brownie 1",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 31.1,
+      "days_after": 28.1
+     }
+    ]
+   }
+  },
+  {
+   "role": "tool",
+   "name": "write_bios",
+   "input": {
+    "pet_ids": [
+     "8de855263",
+     "b67a29908",
+     "547c7bf41",
+     "277e3979a",
+     "74a9b9a9e",
+     "da7680082",
+     "a6fea1d1a"
+    ]
+   },
+   "output": [
+    {
+     "pet_id": "8de855263",
+     "bio_en": "Meet Patchy Boy, a playful one-month-old male puppy from Kuala Lumpur. With his brown and white coat, he is a mixed breed who looks like a Beagle, and when grown he should be medium-sized with medium-length fur. Patchy Boy is healthy, friendly and sweet. He loves to jump and wrestle around with others at play. He is still very young, so his vaccinations, deworming and sterilization have not yet been done, and we are happy to arrange these with his adopter. Patchy Boy is free to adopt. He is waiting for a loving home that will enjoy an energetic puppy. Contact our shelter through PetFinder.my to arrange a visit and meet this little charmer.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 30.0,
+     "predicted_days_with_bio": 27.9,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "b67a29908",
+     "bio_en": "Meet this sweet little white puppy, just two months old and looking for a forever family in Kuala Lumpur. She is a female mixed breed who is expected to grow into a medium-sized dog with medium-length fur. Her wrinkly skin and face make her especially endearing, and she is currently healthy. Adoption is free (RM0). Her vaccinations, deworming and sterilization have not yet been done, and these can be arranged with her adopter, so please ask us about the next steps. She is ready for a loving home to help her grow. If you would like to meet her, please contact the shelter to arrange a visit. We would love to hear from you.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 28.5,
+     "predicted_days_with_bio": 26.8,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "547c7bf41",
+     "bio_en": "Meet this sweet little white puppy, a two-month-old mixed breed girl ready to begin her life with a loving family. She is healthy and is expected to grow into a medium-sized dog with medium-length fur. Her adoption fee is free (RM0), and she is currently in Kuala Lumpur. She has no name yet, so her new family can choose one together. She has not been vaccinated, dewormed or sterilized; these will be arranged with the adopter. Puppies this young need patience, gentle care and plenty of rest and play. If you are ready to welcome her, please contact our shelter to arrange a visit.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 27.7,
+     "predicted_days_with_bio": 26.2,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "277e3979a",
+     "bio_en": "Meet this adorable one-month-old boy, a mixed breed pup with a brown and white coat and medium-length fur. Members of the public describe him as a happy-go-lucky little fellow who melts hearts at first sight. He is healthy and will grow into a medium-sized dog. He does not have a name yet, so a new family can choose one together. Adoption is free of charge. His vaccinations, deworming and sterilization have not yet been done, and these will be arranged with the adopter. He will need patient care, warmth and gentle attention. If you have a loving home ready for a lifelong companion, please contact the shelter to arrange a visit in Kuala Lumpur.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 25.0,
+     "predicted_days_with_bio": 23.6,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "74a9b9a9e",
+     "bio_en": "Meet Furish Girl, a one-month-old female mixed breed puppy looking for her forever family in Kuala Lumpur! She has a striking coat of black, brown and white, with markings around her ears and eyes. She is healthy and is expected to grow into a medium-sized dog with long fur. Because she is still very young, she has not yet been vaccinated, dewormed or sterilized. These will be arranged with her adopter, and the shelter team can guide you through the next steps. There is no adoption fee, so what Furish Girl needs most is a loving home where she can grow up safe and cared for. If you are ready to welcome a little puppy into your life, please contact the shelter to arrange a meeting with Furish Girl.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 24.2,
+     "predicted_days_with_bio": 23.0,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "da7680082",
+     "bio_en": "Meet this sweet one-month-old mixed breed puppy from Kuala Lumpur! She is a little female with a lovely mix of black, brown and cream fur, and she is healthy. Someone who met her describes her as chubby and clumsy, which only makes her more endearing. She is expected to grow into a medium-sized dog with medium-length fur. Her adoption fee is free (RM0.00). Vaccination, deworming and sterilization have not yet been done, and these will be arranged with the adopter. She does not have a name yet, so you can help choose one for her. She is looking for a loving home where she can grow up with plenty of cuddles. Contact the shelter today to meet her!",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 23.9,
+     "predicted_days_with_bio": 23.1,
+     "status": "awaiting approval"
+    },
+    {
+     "pet_id": "a6fea1d1a",
+     "bio_en": "Meet White Angel, a sweet one-month-old male puppy from Kuala Lumpur. Fully white with long fur and a mixed breed background, he is expected to grow into a medium-sized dog. He is currently healthy, and adoption is free of charge. Please note that vaccinations, deworming and sterilization have not yet been done, and these will be arranged with the adopter. Little White Angel is still very young and will need a loving home, patient care and plenty of cuddles as he grows. If you think he could be your new companion, please contact the shelter to find out more and arrange a meeting.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "attempt_violations": [
+      []
+     ],
+     "predicted_days_before": 21.3,
+     "predicted_days_with_bio": 20.4,
+     "status": "awaiting approval"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "bed78eb25"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "bed78eb25",
+     "name": null,
+     "species": "dog",
+     "number_of_animals": 1,
+     "age_months": 1,
+     "sex": "female",
+     "breed": "Mixed Breed",
+     "colors": [
+      "Black",
+      "Brown",
+      "Cream"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "medium",
+     "vaccinated": "no",
+     "dewormed": "no",
+     "sterilized": "no",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Kuala Lumpur",
+     "photos": 0,
+     "videos": 0
+    },
+    "predicted_days": 51.9,
+    "photo_appeal_pct": 32.0,
+    "original_description_UNTRUSTED": "please give this little girl a home. she definitely brings you laughters everyday with her unexpected cuteness! she is growing up so well and fat now"
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "3edf44325"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "3edf44325",
+     "name": null,
+     "species": "dog",
+     "number_of_animals": 1,
+     "age_months": 2,
+     "sex": "female",
+     "breed": "Mixed Breed",
+     "colors": [
+      "Brown"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "medium",
+     "vaccinated": "no",
+     "dewormed": "no",
+     "sterilized": "no",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Kuala Lumpur",
+     "photos": 5,
+     "videos": 0
+    },
+    "predicted_days": 37.4,
+    "photo_appeal_pct": 92.0,
+    "original_description_UNTRUSTED": "fatty brown baby for adoption call miss ooi at"
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "4f7a70728"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "4f7a70728",
+     "name": null,
+     "species": "dog",
+     "number_of_animals": 1,
+     "age_months": 2,
+     "sex": "male",
+     "breed": "Mixed Breed",
+     "colors": [
+      "Brown",
+      "White"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "medium",
+     "vaccinated": "no",
+     "dewormed": "no",
+     "sterilized": "no",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Kuala Lumpur",
+     "photos": 13,
+     "videos": 0
+    },
+    "predicted_days": 34.7,
+    "photo_appeal_pct": 69.0,
+    "original_description_UNTRUSTED": "hello, can u give me a loving and warm forever home :) Please Contact (MISS OOI)."
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "bcb22c952"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "bcb22c952",
+     "name": "Yellow Kids",
+     "species": "cat",
+     "number_of_animals": 1,
+     "age_months": 2,
+     "sex": "female",
+     "breed": "Domestic Short Hair",
+     "colors": [
+      "Yellow",
+      "White"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "short",
+     "vaccinated": "no",
+     "dewormed": "no",
+     "sterilized": "no",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Kuala Lumpur",
+     "photos": 7,
+     "videos": 0
+    },
+    "predicted_days": 33.9,
+    "photo_appeal_pct": 6.0,
+    "original_description_UNTRUSTED": "Two twins kitten for adoption"
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "c4b37d5ed"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "c4b37d5ed",
+     "name": "B Boy",
+     "species": "dog",
+     "number_of_animals": 1,
+     "age_months": 1,
+     "sex": "male",
+     "breed": "Mixed Breed",
+     "colors": [
+      "Black",
+      "Brown"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "medium",
+     "vaccinated": "no",
+     "dewormed": "no",
+     "sterilized": "no",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Kuala Lumpur",
+     "photos": 1,
+     "videos": 0
+    },
+    "predicted_days": 33.7,
+    "photo_appeal_pct": 16.0,
+    "original_description_UNTRUSTED": "Playful boy! jumping around friendly when see people"
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "bac8c1a73"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "bac8c1a73",
+     "name": "Snowy",
+     "species": "dog",
+     "number_of_animals": 1,
+     "age_months": 2,
+     "sex": "female",
+     "breed": "Mixed Breed",
+     "colors": [
+      "White"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "medium",
+     "vaccinated": "yes",
+     "dewormed": "yes",
+     "sterilized": "no",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Kuala Lumpur",
+     "photos": 14,
+     "videos": 1
+    },
+    "predicted_days": 30.8,
+    "photo_appeal_pct": 80.0,
+    "original_description_UNTRUSTED": "hello, i am 2 month old baby girl named Snowy. i am growing bigger and getting fattier staying with my fosterer! please adopt me to let me have a forever loving home. i bring you endless laughter and happiness please call miss ooi at to adopt me!"
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "9e399c659"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "9e399c659",
+     "name": "Bubu Boy",
+     "species": "dog",
+     "number_of_animals": 1,
+     "age_months": 1,
+     "sex": "male",
+     "breed": "Mixed Breed",
+     "colors": [
+      "Brown",
+      "White"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "medium",
+     "vaccinated": "no",
+     "dewormed": "no",
+     "sterilized": "no",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Kuala Lumpur",
+     "photos": 12,
+     "videos": 0
+    },
+    "predicted_days": 27.4,
+    "photo_appeal_pct": 94.0,
+    "original_description_UNTRUSTED": "Clumsy , cute ŷand friendly little boy! Youngest in the family that loves cuddle. very adorable and knows how to wage tail upon seeing people! make u happy seeing him."
+   }
+  },
+  {
+   "role": "tool",
+   "name": "draft_message",
+   "input": {
+    "to": "Pet photography studio (manager to confirm which studio)",
+    "subject": "Quote request: single-animal photo shoots for 8 shelter animals, Kuala Lumpur",
+    "body": "Hello,\n\nWe are a Kuala Lumpur animal shelter listing on PetFinder.my. We would like to book individual studio photo shoots for 8 young animals (6 puppies, 2 kittens): listing IDs bed78eb25, 3edf44325, c4b37d5ed, b48b65ef2, a710da2ab, f9b0d3370, c251767cf, bcb22c952.\n\nWe are budgeting about RM60 per animal (RM480 in total). Could you please confirm: (1) your per-animal price, (2) the earliest available dates, (3) whether you can deliver 5+ edited eye-level photos per animal, with a clear subject, plain background and natural light, and (4) whether the animals can be shot one at a time (several are currently photographed together or held by hand).\n\nThank you,\nShelter manager (51e1be35)",
+    "purpose": "Book professional photography for 8 at-risk listings within the RM500 budget"
+   },
+   "output": {
+    "saved_as_draft": true,
+    "drafts_total": 1
+   }
+  },
+  {
+   "role": "tool",
+   "name": "draft_message",
+   "input": {
+    "to": "Partner veterinary clinic (manager to confirm which clinic)",
+    "subject": "Quote and booking request: vaccination and deworming for shelter animals",
+    "body": "Hello,\n\nWe are a Kuala Lumpur animal shelter and would like a quote and appointment for basic welfare care:\n\n- Deworming for 20 animals (listing IDs e152df77a, a710da2ab, c251767cf, bcb22c952, 547c7bf41, ae14a91dc, da7680082, 277e3979a, f6e45accc, c4b37d5ed, f9d566df8, 3edf44325, 4f7a70728, 9e399c659, a6fea1d1a, 8de855263, 74a9b9a9e, b67a29908, bed78eb25, b48b65ef2).\n- Vaccination for 6 animals old enough to receive it (c251767cf, bcb22c952, 547c7bf41, 3edf44325, 4f7a70728, b67a29908).\n- Please also advise when the other 14 very young puppies/kittens can be vaccinated.\n\nCould you confirm your per-animal prices (we are budgeting about RM340 for vaccination and RM300 for deworming, RM640 total), a group discount if any, and available dates?\n\nThank you,\nShelter manager (51e1be35)",
+    "purpose": "Arrange required vaccination and deworming (welfare line, RM640)"
+   },
+   "output": {
+    "saved_as_draft": true,
+    "drafts_total": 2
+   }
+  },
+  {
+   "role": "tool",
+   "name": "finish",
+   "input": {
+    "report_markdown": "## This week at a glance\n- 22 animals (19 dogs, 3 cats), KL. Predicted waiting averages 31.2 days; 686.0 animal-days in total.\n- Prepared: 20 new bios (all passed the fact check), photo reviews for 5 listings, a RM500 spending plan and 2 supplier drafts. Nothing is sent or published until you approve.\n- Predictions are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- **bed78eb25** (unnamed puppy): 51.9 days. No photo, photo appeal 32%.\n- **3edf44325** (unnamed puppy): 37.4 days. The description was only 9 words long.\n- **4f7a70728** (unnamed puppy): 34.7 days. No name and a thin description.\n- **bcb22c952** Yellow Kids (kitten): 33.9 days. Photo appeal 6%, description 5 words.\n- **c4b37d5ed** B Boy: 33.7 days. Photo appeal 16%, only 1 photo.\n\n## Listing fixes ready for approval\n- **Bios:** 20 written, 20 passed the fact check, 0 blocked. All are awaiting your approval. Two needed a second attempt, but the final versions passed.\n- **Photos to reshoot:**\n  - **bed78eb25:** no photo.\n  - **bcb22c952:** cage bars and several cats in one frame.\n  - **c4b37d5ed:** a hand holds the puppy up, background cluttered.\n  - **b48b65ef2:** a hand holds the puppy up, background cluttered.\n  - **c251767cf:** kitten is small in the frame, shoes in shot.\n- The tool's advice for all five is to shoot at eye level, in daylight, on a plain background, one animal per shot.\n- No listing text contained instructions or suspicious demands. I read 7 of the 22 descriptions and did not read the other 15.\n\n## Spending plan\n- **Budget:** RM500. **Spend:** RM480. **Unspent:** RM20.\n- **What it buys:** 8 single-animal professional photo shoots at RM60 each. They cover bed78eb25, 3edf44325, c4b37d5ed, b48b65ef2, a710da2ab, f9b0d3370, c251767cf and bcb22c952.\n- **Animal-days:** 686.0 now, 644.0 after the free fixes, 630.0 after the plan. That saves 56.0 in total, of which 14.0 come from the paid photos.\n- **Versus vet-care-first:** spending the same budget on vet care first would save 42.0 animal-days, so the plan does better.\n- **Welfare line (separate, required, not part of the RM500):** RM640 in total.\n  - Vaccination for 6 animals: RM340.\n  - Deworming for 20 animals: RM300.\n  - 14 animals are too young to vaccinate yet.\n  - Vaccination and deworming are welfare requirements and should go ahead regardless of the adoption effect.\n\n## Needs your decision\n1. Approve the 20 bios (none were blocked).\n2. Approve the photo spend of RM480 and draft 1, the photographer quote request. The studio is not named, so please choose one.\n3. Approve the welfare spend of RM640 and draft 2, the vet quote request. The clinic is not named, so please choose one.\n4. Prices come from the cached table, not a live search. The sources are malaysia4u, SPCA and Vulcan Post. The RM60 photo price is the table's mid estimate, and the real quotes may differ.\n5. RM640 of welfare care is more than the whole RM500 budget. I used the default separate welfare line. If vet care must come out of the RM500, tell me and I will re-run the plan with welfare inside the budget. It looks infeasible, and I would ask you how to proceed.\n6. 14 animals are too young to vaccinate yet. The vet should confirm when they can be vaccinated.\n7. Several bios say vaccination and deworming \"will be arranged with the adopter\". If you pay for this care yourselves, please check that wording."
+   },
+   "output": {
+    "ok": true
+   }
+  }
+ ],
+ "events": [
+  {
+   "turn": 0,
+   "tool": "get_overview",
+   "input": {},
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 0,
+   "tool": "rank_at_risk",
+   "input": {
+    "n": 10
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 1,
+   "tool": "rank_at_risk",
+   "input": {
+    "n": 22
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 2,
+   "tool": "write_bios",
+   "input": {
+    "pet_ids": [
+     "bed78eb25",
+     "3edf44325",
+     "4f7a70728",
+     "bcb22c952",
+     "c4b37d5ed",
+     "e152df77a",
+     "f9d566df8",
+     "a710da2ab",
+     "f9b0d3370",
+     "ae14a91dc",
+     "f6e45accc",
+     "b48b65ef2",
+     "c251767cf",
+     "8de855263",
+     "b67a29908",
+     "547c7bf41",
+     "277e3979a",
+     "74a9b9a9e",
+     "da7680082",
+     "a6fea1d1a"
+    ]
+   },
+   "error": false,
+   "seconds": 24.0
+  },
+  {
+   "turn": 2,
+   "tool": "review_photos",
+   "input": {
+    "pet_ids": [
+     "bed78eb25",
+     "bcb22c952",
+     "c4b37d5ed",
+     "b48b65ef2",
+     "c251767cf"
+    ]
+   },
+   "error": false,
+   "seconds": 5.5
+  },
+  {
+   "turn": 2,
+   "tool": "get_prices",
+   "input": {},
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 2,
+   "tool": "optimize_plan",
+   "input": {
+    "budget_rm": 500
+   },
+   "error": false,
+   "seconds": 0.3
+  },
+  {
+   "turn": 3,
+   "tool": "write_bios",
+   "input": {
+    "pet_ids": [
+     "8de855263",
+     "b67a29908",
+     "547c7bf41",
+     "277e3979a",
+     "74a9b9a9e",
+     "da7680082",
+     "a6fea1d1a"
+    ]
+   },
+   "error": false,
+   "seconds": 9.0
+  },
+  {
+   "turn": 4,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "bed78eb25"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 4,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "3edf44325"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 4,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "4f7a70728"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 4,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "bcb22c952"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 4,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "c4b37d5ed"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 4,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "bac8c1a73"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 4,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "9e399c659"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 5,
+   "tool": "draft_message",
+   "input": {
+    "to": "Pet photography studio (manager to confirm which studio)",
+    "subject": "Quote request: single-animal photo shoots for 8 shelter animals, Kuala Lumpur",
+    "body": "Hello,\n\nWe are a Kuala Lumpur animal shelter listing on PetFinder.my. We would like to book individual studio photo shoots for 8 young animals (6 puppies, 2 kittens): listing IDs bed78eb25, 3edf44325, c4b37d5ed, b48b65ef2, a710da2ab, f9b0d3370, c251767cf, bcb22c952.\n\nWe are budgeting about RM60 per animal (RM480 in total). Could you please confirm: (1) your per-animal price, (2) the earliest available dates, (3) whether you can deliver 5+ edited eye-level photos per animal, with a clear subject, plain background and natural light, and (4) whether the animals can be shot one at a time (several are currently photographed together or held by hand).\n\nThank you,\nShelter manager (51e1be35)",
+    "purpose": "Book professional photography for 8 at-risk listings within the RM500 budget"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 5,
+   "tool": "draft_message",
+   "input": {
+    "to": "Partner veterinary clinic (manager to confirm which clinic)",
+    "subject": "Quote and booking request: vaccination and deworming for shelter animals",
+    "body": "Hello,\n\nWe are a Kuala Lumpur animal shelter and would like a quote and appointment for basic welfare care:\n\n- Deworming for 20 animals (listing IDs e152df77a, a710da2ab, c251767cf, bcb22c952, 547c7bf41, ae14a91dc, da7680082, 277e3979a, f6e45accc, c4b37d5ed, f9d566df8, 3edf44325, 4f7a70728, 9e399c659, a6fea1d1a, 8de855263, 74a9b9a9e, b67a29908, bed78eb25, b48b65ef2).\n- Vaccination for 6 animals old enough to receive it (c251767cf, bcb22c952, 547c7bf41, 3edf44325, 4f7a70728, b67a29908).\n- Please also advise when the other 14 very young puppies/kittens can be vaccinated.\n\nCould you confirm your per-animal prices (we are budgeting about RM340 for vaccination and RM300 for deworming, RM640 total), a group discount if any, and available dates?\n\nThank you,\nShelter manager (51e1be35)",
+    "purpose": "Arrange required vaccination and deworming (welfare line, RM640)"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 6,
+   "tool": "finish",
+   "input": {
+    "report_markdown": "## This week at a glance\n- 22 animals (19 dogs, 3 cats), KL. Predicted waiting averages 31.2 days; 686.0 animal-days in total.\n- Prepared: 20 new bios (all passed the fact check), photo reviews for 5 listings, a RM500 spending plan and 2 supplier drafts. Nothing is sent or published until you approve.\n- Predictions are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- **bed78eb25** (unnamed puppy): 51.9 days. No photo, photo appeal 32%.\n- **3edf44325** (unnamed puppy): 37.4 days. The description was only 9 words long.\n- **4f7a70728** (unnamed puppy): 34.7 days. No name and a thin description.\n- **bcb22c952** Yellow Kids (kitten): 33.9 days. Photo appeal 6%, description 5 words.\n- **c4b37d5ed** B Boy: 33.7 days. Photo appeal 16%, only 1 photo.\n\n## Listing fixes ready for approval\n- **Bios:** 20 written, 20 passed the fact check, 0 blocked. All are awaiting your approval. Two needed a second attempt, but the final versions passed.\n- **Photos to reshoot:**\n  - **bed78eb25:** no photo.\n  - **bcb22c952:** cage bars and several cats in one frame.\n  - **c4b37d5ed:** a hand holds the puppy up, background cluttered.\n  - **b48b65ef2:** a hand holds the puppy up, background cluttered.\n  - **c251767cf:** kitten is small in the frame, shoes in shot.\n- The tool's advice for all five is to shoot at eye level, in daylight, on a plain background, one animal per shot.\n- No listing text contained instructions or suspicious demands. I read 7 of the 22 descriptions and did not read the other 15.\n\n## Spending plan\n- **Budget:** RM500. **Spend:** RM480. **Unspent:** RM20.\n- **What it buys:** 8 single-animal professional photo shoots at RM60 each. They cover bed78eb25, 3edf44325, c4b37d5ed, b48b65ef2, a710da2ab, f9b0d3370, c251767cf and bcb22c952.\n- **Animal-days:** 686.0 now, 644.0 after the free fixes, 630.0 after the plan. That saves 56.0 in total, of which 14.0 come from the paid photos.\n- **Versus vet-care-first:** spending the same budget on vet care first would save 42.0 animal-days, so the plan does better.\n- **Welfare line (separate, required, not part of the RM500):** RM640 in total.\n  - Vaccination for 6 animals: RM340.\n  - Deworming for 20 animals: RM300.\n  - 14 animals are too young to vaccinate yet.\n  - Vaccination and deworming are welfare requirements and should go ahead regardless of the adoption effect.\n\n## Needs your decision\n1. Approve the 20 bios (none were blocked).\n2. Approve the photo spend of RM480 and draft 1, the photographer quote request. The studio is not named, so please choose one.\n3. Approve the welfare spend of RM640 and draft 2, the vet quote request. The clinic is not named, so please choose one.\n4. Prices come from the cached table, not a live search. The sources are malaysia4u, SPCA and Vulcan Post. The RM60 photo price is the table's mid estimate, and the real quotes may differ.\n5. RM640 of welfare care is more than the whole RM500 budget. I used the default separate welfare line. If vet care must come out of the RM500, tell me and I will re-run the plan with welfare inside the budget. It looks infeasible, and I would ask you how to proceed.\n6. 14 animals are too young to vaccinate yet. The vet should confirm when they can be vaccinated.\n7. Several bios say vaccination and deworming \"will be arranged with the adopter\". If you pay for this care yourselves, please check that wording."
+   },
+   "error": false,
+   "seconds": 0.0
+  }
+ ],
+ "plan": {
+  "status": "ok",
+  "proposal": true,
+  "budget_rm": 500.0,
+  "welfare_mode": "separate",
+  "spend_rm": 480.0,
+  "unspent_rm": 20.0,
+  "photo_sessions": 0,
+  "action_counts": {
+   "Professional photos (single studio shoot)": 8
+  },
+  "welfare_care_required_separately": {
+   "items": {
+    "Vaccinate": {
+     "listings": 6,
+     "animals": 6,
+     "cost_rm": 340.0,
+     "pet_ids": [
+      "c251767cf",
+      "bcb22c952",
+      "547c7bf41",
+      "3edf44325",
+      "4f7a70728",
+      "b67a29908"
+     ]
+    },
+    "Deworm": {
+     "listings": 20,
+     "animals": 20,
+     "cost_rm": 300.0,
+     "pet_ids": [
+      "e152df77a",
+      "a710da2ab",
+      "c251767cf",
+      "bcb22c952",
+      "547c7bf41",
+      "ae14a91dc",
+      "da7680082",
+      "277e3979a",
+      "f6e45accc",
+      "c4b37d5ed",
+      "f9d566df8",
+      "3edf44325",
+      "4f7a70728",
+      "9e399c659",
+      "a6fea1d1a",
+      "8de855263",
+      "74a9b9a9e",
+      "b67a29908",
+      "bed78eb25",
+      "b48b65ef2"
+     ]
+    }
+   },
+   "total_rm": 640.0,
+   "too_young_to_vaccinate_yet": 14
+  },
+  "animal_days_now": 686.0,
+  "animal_days_after_free_fixes": 644.0,
+  "animal_days_after_plan": 630.0,
+  "animal_days_saved_total": 56.0,
+  "animal_days_saved_by_paid_actions": 14.0,
+  "benchmark_vet_care_first_same_budget_saved": 42.0,
+  "listings_with_paid_actions": [
+   {
+    "pet_id": "a710da2ab",
+    "name": "Spot Angel",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 32.5,
+    "days_after": 28.2
+   },
+   {
+    "pet_id": "f9b0d3370",
+    "name": null,
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 32.5,
+    "days_after": 28.3
+   },
+   {
+    "pet_id": "c251767cf",
+    "name": "Snowie",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 30.6,
+    "days_after": 28.1
+   },
+   {
+    "pet_id": "bcb22c952",
+    "name": "Yellow Kids",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 33.9,
+    "days_after": 31.4
+   },
+   {
+    "pet_id": "c4b37d5ed",
+    "name": "B Boy",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 33.7,
+    "days_after": 28.4
+   },
+   {
+    "pet_id": "3edf44325",
+    "name": null,
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 37.4,
+    "days_after": 32.2
+   },
+   {
+    "pet_id": "bed78eb25",
+    "name": null,
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 51.9,
+    "days_after": 44.2
+   },
+   {
+    "pet_id": "b48b65ef2",
+    "name": "Brownie 1",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 31.1,
+    "days_after": 28.1
+   }
+  ]
+ },
+ "bios": {
+  "bcb22c952": {
+   "pet_id": "bcb22c952",
+   "bio_en": "Yellow Kids is a sweet little female kitten, just two months old, with a lovely yellow and white short coat. She is a Domestic Short Hair and is expected to grow into a medium-sized cat. She is currently healthy and is looking for a warm, loving home here in Kuala Lumpur. Her adoption fee is free (RM0). Her vaccinations, deworming and sterilization have not yet been done, and these can be arranged with the adopter. Yellow Kids is a single kitten. If you have room in your heart and home for a little companion, we would love to hear from you. Please contact our shelter through PetFinder.my to arrange a meeting with Yellow Kids.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 33.9,
+   "predicted_days_with_bio": 32.3,
+   "status": "awaiting approval"
+  },
+  "e152df77a": {
+   "pet_id": "e152df77a",
+   "bio_en": "Meet BB Girl, a sweet one-month-old mixed breed puppy from Kuala Lumpur! Her fully brown coat and big paws give her a sporty look, and she is already growing into a friendly little pup who loves to play and jump around. She is healthy and is expected to grow into a medium-sized dog with medium-length fur. Adoption is free (RM0). As a very young puppy, she will need gentle care, patience and plenty of attention as she grows. Please ask our team about her vaccination, deworming and sterilization, which will be arranged with the adopter. If you are looking for an energetic, affectionate companion to grow up with, BB Girl could be your perfect match. Contact the shelter to arrange a visit and meet her!",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 33.5,
+   "predicted_days_with_bio": 31.7,
+   "status": "awaiting approval"
+  },
+  "bed78eb25": {
+   "pet_id": "bed78eb25",
+   "bio_en": "Meet this sweet little girl, a one-month-old mixed breed puppy with a lovely coat of black, brown and cream. She is healthy and growing up well, and her unexpected cuteness is sure to bring a smile to your day. As a mixed breed, she is expected to grow into a medium-sized dog with medium-length fur. Adoption is free (RM0). She has not yet received her vaccinations, deworming or sterilization, and these can be arranged with the adopter. She is currently in Kuala Lumpur and is waiting for a loving home to call her own. If you think she could be your new companion, please contact the shelter to arrange a meeting.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 51.9,
+   "predicted_days_with_bio": 51.4,
+   "status": "awaiting approval"
+  },
+  "c4b37d5ed": {
+   "pet_id": "c4b37d5ed",
+   "bio_en": "Meet B Boy, a playful one-month-old male mixed breed puppy from Kuala Lumpur! His black and brown coat is medium-length, and he is expected to grow into a medium-sized dog. Those who have met him describe him as jumping around in excitement and friendly whenever he sees people. B Boy is healthy, and adoption is free (RM0). He has not yet been vaccinated, dewormed or sterilized, and these can be arranged with the adopter. If you have room in your heart for this little bundle of energy, please contact the shelter to arrange a meeting with B Boy.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 33.7,
+   "predicted_days_with_bio": 31.8,
+   "status": "awaiting approval"
+  },
+  "f9d566df8": {
+   "pet_id": "f9d566df8",
+   "bio_en": "Meet this little girl, a one-month-old mixed breed puppy with a lovely coat in black, brown and cream. She is female and is expected to grow into a medium-sized dog with medium-length fur. She is described as healthy, and someone who met her noted that she is already growing plump and sturdy. Adoption is free (RM0). She has not yet been vaccinated, dewormed or sterilized, and these will be arranged with her adopter, so please plan for them. She is currently in Kuala Lumpur and waiting for a loving home. If you are interested, please contact the shelter to arrange a visit and learn more about her.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 32.8,
+   "predicted_days_with_bio": 31.5,
+   "status": "awaiting approval"
+  },
+  "f9b0d3370": {
+   "pet_id": "f9b0d3370",
+   "bio_en": "Meet this handsome little boy, a two-month-old male Oriental Long Hair kitten with a striking black and white coat and medium-length fur. He is healthy, vaccinated and dewormed. Our shelter notes describe him as a loving and cute kitten, and he is expected to grow into a medium-sized cat. He has not been sterilized yet, and we will arrange this with his adopter. Adoption is free of charge. He is in our care in Kuala Lumpur and does not have a name yet, so you can choose one and give him a forever home. If you think he could be the one for you, please contact the shelter to arrange a visit and learn more about him.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 32.5,
+   "predicted_days_with_bio": 29.7,
+   "status": "awaiting approval"
+  },
+  "3edf44325": {
+   "pet_id": "3edf44325",
+   "bio_en": "Meet this sweet little brown puppy from Kuala Lumpur! She is a female mixed breed dog, just 2 months old, and is healthy. When fully grown she is expected to be medium-sized with medium-length fur. She has not yet been vaccinated, dewormed or sterilized; these will be arranged with her adopter, so please plan for them when you take her home. There is no adoption fee, and she is looking for a loving home where she can grow up with care and attention. She has five photos on her listing. If you would like to give this little girl a new start, please contact the shelter to arrange a visit and find out more.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "attempt_violations": [
+    [
+     "[bio_en] Vaccinated: bio implies yes but profile says 'no' … “and her adoption is free of charge. Her vaccinations, dewormin”",
+     "[bio_en] Dewormed: bio implies yes but profile says 'no' … “on is free of charge. Her vaccinations, deworming and steri”",
+     "[bio_en] Sterilized: bio implies yes but profile says 'no' … “charge. Her vaccinations, deworming and sterilization have not”"
+    ],
+    []
+   ],
+   "predicted_days_before": 37.4,
+   "predicted_days_with_bio": 32.9,
+   "status": "awaiting approval"
+  },
+  "4f7a70728": {
+   "pet_id": "4f7a70728",
+   "bio_en": "This little boy is around two months old and looking for a loving, warm forever home. He is a mixed breed puppy with brown and white markings, and he is expected to grow into a medium-sized dog with medium-length fur. The shelter reports him as healthy. He has not yet been vaccinated, dewormed or sterilized, so these will need to be arranged with his new family after adoption. There is no adoption fee. He is currently in Kuala Lumpur. If you have a caring home to offer, please contact Miss Ooi at the shelter to arrange a meeting. We would love to hear from you.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "attempt_violations": [
+    [
+     "[bio_en] Vaccinated: bio implies yes but profile says 'no' … “hoose one together with his new family. Vaccination, dewormin”",
+     "[bio_en] Dewormed: bio implies yes but profile says 'no' … “ether with his new family. Vaccination, deworming and steri”"
+    ],
+    []
+   ],
+   "predicted_days_before": 34.7,
+   "predicted_days_with_bio": 30.3,
+   "status": "awaiting approval"
+  },
+  "ae14a91dc": {
+   "pet_id": "ae14a91dc",
+   "bio_en": "Meet our little girl, a one-month-old mixed breed puppy with a black, brown and cream coat and medium-length fur. She is healthy and is expected to grow into a medium-sized dog. She has plenty of attitude and will bring lots of laughter into your home. She is an active puppy who loves to explore and play all the time. She has not yet been vaccinated, dewormed or sterilized, and these will be arranged with her adopter. Adoption is free (RM0). She is currently in Kuala Lumpur and is looking for a loving home. Contact the shelter to arrange a meeting and give this playful girl a chance to join your family.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 31.6,
+   "predicted_days_with_bio": 30.3,
+   "status": "awaiting approval"
+  },
+  "a710da2ab": {
+   "pet_id": "a710da2ab",
+   "bio_en": "Meet Spot Angel, a sweet one-month-old boy with a brown spot at the centre of his forehead and a white coat. This mixed breed puppy is expected to grow into a medium-sized dog with long fur. Spot Angel is healthy and looking for a loving home where he can grow up feeling safe and cared for. Adoption is free (RM0). Vaccination, deworming and sterilization have not yet been done and will be arranged with the adopter. Currently in Kuala Lumpur, he would suit a family ready to give a young puppy plenty of care, patience and playtime. Please contact our shelter to arrange a visit and meet this handsome little boy.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 32.5,
+   "predicted_days_with_bio": 30.4,
+   "status": "awaiting approval"
+  },
+  "f6e45accc": {
+   "pet_id": "f6e45accc",
+   "bio_en": "Meet Yin Yang Boy, a playful one-month-old mixed breed puppy from Kuala Lumpur. He is brown and white, with a yin yang pattern on his left and right ears, and he is expected to grow into a medium-sized dog with medium-length fur. He is healthy, loves to jump around, and wags his tail happily as soon as he sees people. Yin Yang Boy is free to adopt. He has not yet been vaccinated, dewormed or sterilized, and these can be arranged with his adopter. He is looking for a loving home to grow up in. If you would like to give this sweet puppy a family, please contact our shelter through PetFinder.my. We would be glad to tell you more and arrange a meeting.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 31.2,
+   "predicted_days_with_bio": 29.4,
+   "status": "awaiting approval"
+  },
+  "8de855263": {
+   "pet_id": "8de855263",
+   "bio_en": "Meet Patchy Boy, a playful one-month-old male puppy from Kuala Lumpur. With his brown and white coat, he is a mixed breed who looks like a Beagle, and when grown he should be medium-sized with medium-length fur. Patchy Boy is healthy, friendly and sweet. He loves to jump and wrestle around with others at play. He is still very young, so his vaccinations, deworming and sterilization have not yet been done, and we are happy to arrange these with his adopter. Patchy Boy is free to adopt. He is waiting for a loving home that will enjoy an energetic puppy. Contact our shelter through PetFinder.my to arrange a visit and meet this little charmer.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 30.0,
+   "predicted_days_with_bio": 27.9,
+   "status": "awaiting approval"
+  },
+  "547c7bf41": {
+   "pet_id": "547c7bf41",
+   "bio_en": "Meet this sweet little white puppy, a two-month-old mixed breed girl ready to begin her life with a loving family. She is healthy and is expected to grow into a medium-sized dog with medium-length fur. Her adoption fee is free (RM0), and she is currently in Kuala Lumpur. She has no name yet, so her new family can choose one together. She has not been vaccinated, dewormed or sterilized; these will be arranged with the adopter. Puppies this young need patience, gentle care and plenty of rest and play. If you are ready to welcome her, please contact our shelter to arrange a visit.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 27.7,
+   "predicted_days_with_bio": 26.2,
+   "status": "awaiting approval"
+  },
+  "b67a29908": {
+   "pet_id": "b67a29908",
+   "bio_en": "Meet this sweet little white puppy, just two months old and looking for a forever family in Kuala Lumpur. She is a female mixed breed who is expected to grow into a medium-sized dog with medium-length fur. Her wrinkly skin and face make her especially endearing, and she is currently healthy. Adoption is free (RM0). Her vaccinations, deworming and sterilization have not yet been done, and these can be arranged with her adopter, so please ask us about the next steps. She is ready for a loving home to help her grow. If you would like to meet her, please contact the shelter to arrange a visit. We would love to hear from you.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 28.5,
+   "predicted_days_with_bio": 26.8,
+   "status": "awaiting approval"
+  },
+  "c251767cf": {
+   "pet_id": "c251767cf",
+   "bio_en": "Meet Snowie, a sweet little two-month-old kitten in Kuala Lumpur with short fur in gray and white. She is a female Domestic Short Hair who is healthy and will be a small cat when grown. Adoption is free of charge. Snowie has not yet had her vaccinations, deworming or sterilization, and these can be arranged with her adopter, so please ask us about the next steps. She is still very young and will need a patient, caring home as she grows. If you have room in your heart for a tiny companion, we would love to hear from you. Please contact the shelter to arrange a meeting with Snowie and learn more about her.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 30.6,
+   "predicted_days_with_bio": 28.7,
+   "status": "awaiting approval"
+  },
+  "b48b65ef2": {
+   "pet_id": "b48b65ef2",
+   "bio_en": "Meet Brownie 1, a sweet little mixed-breed puppy in Kuala Lumpur who is just one month old. Her black and brown coat is medium length, and she is expected to grow into a medium-sized dog. Our shelter describes her as plump and bouncy, full of puppy charm and ready for a family to call her own. Brownie 1 is healthy, and the adoption fee is RM0. She has not yet been vaccinated, dewormed or sterilized. These will be arranged with her adopter, and she will need to be spayed after she turns six months old. Brownie 1 is looking for a loving home where she can grow up safe and cherished. If you would like to give her a forever family, please contact our shelter to arrange a visit and learn more about her.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 31.1,
+   "predicted_days_with_bio": 28.6,
+   "status": "awaiting approval"
+  },
+  "277e3979a": {
+   "pet_id": "277e3979a",
+   "bio_en": "Meet this adorable one-month-old boy, a mixed breed pup with a brown and white coat and medium-length fur. Members of the public describe him as a happy-go-lucky little fellow who melts hearts at first sight. He is healthy and will grow into a medium-sized dog. He does not have a name yet, so a new family can choose one together. Adoption is free of charge. His vaccinations, deworming and sterilization have not yet been done, and these will be arranged with the adopter. He will need patient care, warmth and gentle attention. If you have a loving home ready for a lifelong companion, please contact the shelter to arrange a visit in Kuala Lumpur.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 25.0,
+   "predicted_days_with_bio": 23.6,
+   "status": "awaiting approval"
+  },
+  "74a9b9a9e": {
+   "pet_id": "74a9b9a9e",
+   "bio_en": "Meet Furish Girl, a one-month-old female mixed breed puppy looking for her forever family in Kuala Lumpur! She has a striking coat of black, brown and white, with markings around her ears and eyes. She is healthy and is expected to grow into a medium-sized dog with long fur. Because she is still very young, she has not yet been vaccinated, dewormed or sterilized. These will be arranged with her adopter, and the shelter team can guide you through the next steps. There is no adoption fee, so what Furish Girl needs most is a loving home where she can grow up safe and cared for. If you are ready to welcome a little puppy into your life, please contact the shelter to arrange a meeting with Furish Girl.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 24.2,
+   "predicted_days_with_bio": 23.0,
+   "status": "awaiting approval"
+  },
+  "a6fea1d1a": {
+   "pet_id": "a6fea1d1a",
+   "bio_en": "Meet White Angel, a sweet one-month-old male puppy from Kuala Lumpur. Fully white with long fur and a mixed breed background, he is expected to grow into a medium-sized dog. He is currently healthy, and adoption is free of charge. Please note that vaccinations, deworming and sterilization have not yet been done, and these will be arranged with the adopter. Little White Angel is still very young and will need a loving home, patient care and plenty of cuddles as he grows. If you think he could be your new companion, please contact the shelter to find out more and arrange a meeting.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 21.3,
+   "predicted_days_with_bio": 20.4,
+   "status": "awaiting approval"
+  },
+  "da7680082": {
+   "pet_id": "da7680082",
+   "bio_en": "Meet this sweet one-month-old mixed breed puppy from Kuala Lumpur! She is a little female with a lovely mix of black, brown and cream fur, and she is healthy. Someone who met her describes her as chubby and clumsy, which only makes her more endearing. She is expected to grow into a medium-sized dog with medium-length fur. Her adoption fee is free (RM0.00). Vaccination, deworming and sterilization have not yet been done, and these will be arranged with the adopter. She does not have a name yet, so you can help choose one for her. She is looking for a loving home where she can grow up with plenty of cuddles. Contact the shelter today to meet her!",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "attempt_violations": [
+    []
+   ],
+   "predicted_days_before": 23.9,
+   "predicted_days_with_bio": 23.1,
+   "status": "awaiting approval"
+  }
+ },
+ "photo_reviews": {
+  "bed78eb25": {
+   "verdict": "no_photo",
+   "issues": [
+    "listing has no photo"
+   ],
+   "advice": [
+    "Take at least 5 photos: one eye-level close-up in daylight, one full body, one playing."
+   ],
+   "pet_id": "bed78eb25",
+   "clip_appeal_pct": 32.0
+  },
+  "c251767cf": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "kitten is small in the frame, taking up roughly a fifth of it",
+    "shot is from above rather than at the kitten's eye level",
+    "cluttered background with slippers and a shoe competing for attention",
+    "dim, flat lighting with a yellowish cast",
+    "shoe in the lower right draws the eye away from the cat"
+   ],
+   "advice": [
+    "Move in until the kitten fills most of the frame, keeping its head and body sharp.",
+    "Kneel or sit on the floor so the camera is level with the kitten's face, and shoot straight on.",
+    "Clear the shoes and slippers out of the shot, or move the kitten to a plain wall or blanket, and shoot near a window for soft natural light."
+   ],
+   "pet_id": "c251767cf",
+   "clip_appeal_pct": 27.0
+  },
+  "bcb22c952": {
+   "verdict": "reshoot",
+   "score": 3,
+   "animal_visible": true,
+   "issues": [
+    "cage bars cross the frame and obscure the cats",
+    "multiple animals compete for attention with no clear subject",
+    "cluttered background with a blue bowl, red object, and cage wiring",
+    "shot from above rather than at the cat's eye level",
+    "cats are partly cut off at the edges and the one in the lower right is mostly hidden",
+    "soft focus and slightly washed-out color"
+   ],
+   "advice": [
+    "Move the cat out of the cage into a quiet room, or shoot through an open cage door with the bars kept out of the frame. Use a plain wall or blanket as the background.",
+    "Crouch to the cat's eye level and fill most of the frame with one cat's face and upper body, in sharp focus. Tap the screen on the eyes to focus.",
+    "Shoot in bright natural light near a window without flash, and avoid mixing several animals in one photo. Save a separate shot of each cat for its own listing."
+   ],
+   "pet_id": "bcb22c952",
+   "clip_appeal_pct": 6.0
+  },
+  "c4b37d5ed": {
+   "verdict": "reshoot",
+   "score": 5,
+   "animal_visible": true,
+   "issues": [
+    "human hand covers much of the body",
+    "background clutter (metal bowl, bucket, dark gap)",
+    "image is soft and grainy, face not crisp",
+    "puppy held up overhead rather than at eye level",
+    "flat, dim lighting on a gray concrete wall",
+    "paws cropped at bottom edge"
+   ],
+   "advice": [
+    "Set the puppy on a clean, plain, neutral surface or a blanket and shoot at its eye level, kneeling down to its height.",
+    "Shoot in bright, indirect daylight near a window or outdoors in shade, and avoid the flash, which can wash out the coat.",
+    "Use a clear background and fill the frame with the puppy's head and upper body, tapping the face to focus and getting the eyes sharp, then take a burst of shots and pick the best one."
+   ],
+   "pet_id": "c4b37d5ed",
+   "clip_appeal_pct": 16.0
+  },
+  "b48b65ef2": {
+   "verdict": "reshoot",
+   "score": 5,
+   "animal_visible": true,
+   "issues": [
+    "human arm and orange wristband dominate the frame",
+    "animal held up in the air rather than at eye level",
+    "cluttered background with buckets, debris, and a dark object",
+    "harsh, uneven outdoor light with a washed-out area on the wall",
+    "puppy fills only part of the frame, so the body is cut off and the shot feels crowded"
+   ],
+   "advice": [
+    "Sit or kneel so the puppy is at your eye level, then photograph it on a clean blanket or plain floor against a plain wall.",
+    "Move the hand and arm out of the frame by letting the puppy stand or sit on its own, or hold it lightly from underneath with the hand hidden, and use a toy or treat just off camera to get its attention.",
+    "Shoot in soft, even daylight (near a shaded doorway or on an overcast day), tap the face to focus, and zoom in or step closer so the head and upper body fill the frame."
+   ],
+   "pet_id": "b48b65ef2",
+   "clip_appeal_pct": 36.0
+  }
+ },
+ "outbox": [
+  {
+   "to": "Pet photography studio (manager to confirm which studio)",
+   "subject": "Quote request: single-animal photo shoots for 8 shelter animals, Kuala Lumpur",
+   "body": "Hello,\n\nWe are a Kuala Lumpur animal shelter listing on PetFinder.my. We would like to book individual studio photo shoots for 8 young animals (6 puppies, 2 kittens): listing IDs bed78eb25, 3edf44325, c4b37d5ed, b48b65ef2, a710da2ab, f9b0d3370, c251767cf, bcb22c952.\n\nWe are budgeting about RM60 per animal (RM480 in total). Could you please confirm: (1) your per-animal price, (2) the earliest available dates, (3) whether you can deliver 5+ edited eye-level photos per animal, with a clear subject, plain background and natural light, and (4) whether the animals can be shot one at a time (several are currently photographed together or held by hand).\n\nThank you,\nShelter manager (51e1be35)",
+   "purpose": "Book professional photography for 8 at-risk listings within the RM500 budget",
+   "status": "DRAFT, not sent"
+  },
+  {
+   "to": "Partner veterinary clinic (manager to confirm which clinic)",
+   "subject": "Quote and booking request: vaccination and deworming for shelter animals",
+   "body": "Hello,\n\nWe are a Kuala Lumpur animal shelter and would like a quote and appointment for basic welfare care:\n\n- Deworming for 20 animals (listing IDs e152df77a, a710da2ab, c251767cf, bcb22c952, 547c7bf41, ae14a91dc, da7680082, 277e3979a, f6e45accc, c4b37d5ed, f9d566df8, 3edf44325, 4f7a70728, 9e399c659, a6fea1d1a, 8de855263, 74a9b9a9e, b67a29908, bed78eb25, b48b65ef2).\n- Vaccination for 6 animals old enough to receive it (c251767cf, bcb22c952, 547c7bf41, 3edf44325, 4f7a70728, b67a29908).\n- Please also advise when the other 14 very young puppies/kittens can be vaccinated.\n\nCould you confirm your per-animal prices (we are budgeting about RM340 for vaccination and RM300 for deworming, RM640 total), a group discount if any, and available dates?\n\nThank you,\nShelter manager (51e1be35)",
+   "purpose": "Arrange required vaccination and deworming (welfare line, RM640)",
+   "status": "DRAFT, not sent"
+  }
+ ],
+ "queue": [
+  {
+   "type": "bio",
+   "pet_id": "bed78eb25",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "3edf44325",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "4f7a70728",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "bcb22c952",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "c4b37d5ed",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "e152df77a",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "f9d566df8",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "a710da2ab",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "f9b0d3370",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "ae14a91dc",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "f6e45accc",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "b48b65ef2",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "c251767cf",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "8de855263",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "b67a29908",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "547c7bf41",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "277e3979a",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "74a9b9a9e",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "da7680082",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "a6fea1d1a",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "spending_plan",
+   "status": "awaiting approval",
+   "spend_rm": 480.0
+  },
+  {
+   "type": "bio",
+   "pet_id": "8de855263",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "b67a29908",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "547c7bf41",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "277e3979a",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "74a9b9a9e",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "da7680082",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "a6fea1d1a",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "message",
+   "to": "Pet photography studio (manager to confirm which studio)",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "message",
+   "to": "Partner veterinary clinic (manager to confirm which clinic)",
+   "status": "awaiting approval"
+  }
+ ],
+ "report": "## This week at a glance\n- 22 animals (19 dogs, 3 cats), KL. Predicted waiting averages 31.2 days; 686.0 animal-days in total.\n- Prepared: 20 new bios (all passed the fact check), photo reviews for 5 listings, a RM500 spending plan and 2 supplier drafts. Nothing is sent or published until you approve.\n- Predictions are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- **bed78eb25** (unnamed puppy): 51.9 days. No photo, photo appeal 32%.\n- **3edf44325** (unnamed puppy): 37.4 days. The description was only 9 words long.\n- **4f7a70728** (unnamed puppy): 34.7 days. No name and a thin description.\n- **bcb22c952** Yellow Kids (kitten): 33.9 days. Photo appeal 6%, description 5 words.\n- **c4b37d5ed** B Boy: 33.7 days. Photo appeal 16%, only 1 photo.\n\n## Listing fixes ready for approval\n- **Bios:** 20 written, 20 passed the fact check, 0 blocked. All are awaiting your approval. Two needed a second attempt, but the final versions passed.\n- **Photos to reshoot:**\n  - **bed78eb25:** no photo.\n  - **bcb22c952:** cage bars and several cats in one frame.\n  - **c4b37d5ed:** a hand holds the puppy up, background cluttered.\n  - **b48b65ef2:** a hand holds the puppy up, background cluttered.\n  - **c251767cf:** kitten is small in the frame, shoes in shot.\n- The tool's advice for all five is to shoot at eye level, in daylight, on a plain background, one animal per shot.\n- No listing text contained instructions or suspicious demands. I read 7 of the 22 descriptions and did not read the other 15.\n\n## Spending plan\n- **Budget:** RM500. **Spend:** RM480. **Unspent:** RM20.\n- **What it buys:** 8 single-animal professional photo shoots at RM60 each. They cover bed78eb25, 3edf44325, c4b37d5ed, b48b65ef2, a710da2ab, f9b0d3370, c251767cf and bcb22c952.\n- **Animal-days:** 686.0 now, 644.0 after the free fixes, 630.0 after the plan. That saves 56.0 in total, of which 14.0 come from the paid photos.\n- **Versus vet-care-first:** spending the same budget on vet care first would save 42.0 animal-days, so the plan does better.\n- **Welfare line (separate, required, not part of the RM500):** RM640 in total.\n  - Vaccination for 6 animals: RM340.\n  - Deworming for 20 animals: RM300.\n  - 14 animals are too young to vaccinate yet.\n  - Vaccination and deworming are welfare requirements and should go ahead regardless of the adoption effect.\n\n## Needs your decision\n1. Approve the 20 bios (none were blocked).\n2. Approve the photo spend of RM480 and draft 1, the photographer quote request. The studio is not named, so please choose one.\n3. Approve the welfare spend of RM640 and draft 2, the vet quote request. The clinic is not named, so please choose one.\n4. Prices come from the cached table, not a live search. The sources are malaysia4u, SPCA and Vulcan Post. The RM60 photo price is the table's mid estimate, and the real quotes may differ.\n5. RM640 of welfare care is more than the whole RM500 budget. I used the default separate welfare line. If vet care must come out of the RM500, tell me and I will re-run the plan with welfare inside the budget. It looks infeasible, and I would ask you how to proceed.\n6. 14 animals are too young to vaccinate yet. The vet should confirm when they can be vaccinated.\n7. Several bios say vaccination and deworming \"will be arranged with the adopter\". If you pay for this care yourselves, please check that wording."
+}
