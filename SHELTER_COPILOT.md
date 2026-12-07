@@ -2,7 +2,7 @@
 
 **15.071 The AI Edge · Andrew Zingone and Michael Naber**
 
-An agent that does a Malaysian animal shelter's weekly listing work. It finds the animals at risk of waiting longest, rewrites thin listings, reviews main photos, prices actions and plans the month's spend, then puts everything in an approval queue. Nothing is published, sent or paid without the manager's approval. Project 1's model and optimizer (see `README.md`) are its tools.
+An agent that does any animal shelter's weekly listing work. It was built and tested on one data source, Kaggle's PetFinder.my Adoption Prediction (14,993 Malaysian listings), so prices are in RM and bios can be written in English and Bahasa Malaysia; a new shelter brings its own listings, local prices and languages, and should recalibrate the model on its own adoption history. It finds the animals at risk of waiting longest, rewrites thin listings, reviews main photos, prices actions and plans the month's spend, then puts everything in an approval queue. Nothing is published, sent or paid without the manager's approval. Project 1's model and optimizer (see `README.md`) are its tools.
 
 ## Architecture (`src/copilot/`)
 | File | Role |
