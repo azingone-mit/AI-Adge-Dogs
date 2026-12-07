@@ -5,7 +5,6 @@
 import argparse, json, time
 from pathlib import Path
 from copilot.llm import create, text_of, ORCHESTRATOR_MODEL, USAGE
-from copilot.shelter import Shelter, ROOT
 
 SYSTEM = """You are Shelter Copilot, an assistant for the manager of an animal shelter in Malaysia that lists animals on PetFinder.my.
 Your job each week: find the animals at risk of waiting longest, fix their listings, and propose how to spend this month's
@@ -72,7 +71,7 @@ TOOLS = [
 ]
 
 
-def _dispatch(sh: Shelter, name, args):
+def _dispatch(sh, name, args):
     if name == "get_overview":
         return sh.overview()
     if name == "rank_at_risk":
@@ -96,7 +95,7 @@ def _dispatch(sh: Shelter, name, args):
     raise KeyError(name)
 
 
-def run(sh: Shelter, budget_rm, manager_note="", max_turns=24, log_path=None, verbose=True, on_event=None):
+def run(sh, budget_rm, manager_note="", max_turns=24, log_path=None, verbose=True, on_event=None):
     task = (f"Shelter: {sh.name}. This month's budget: RM{budget_rm:.0f}. "
             f"{manager_note or 'Prepare this week’s plan.'}")
     messages = [{"role": "user", "content": task}]
@@ -148,6 +147,7 @@ def run(sh: Shelter, budget_rm, manager_note="", max_turns=24, log_path=None, ve
 
 
 if __name__ == "__main__":
+    from copilot.shelter import Shelter, ROOT
     ap = argparse.ArgumentParser()
     ap.add_argument("--rescuer", required=True); ap.add_argument("--budget", type=float, default=500)
     ap.add_argument("--photos", default=str(ROOT / "evaldata" / "evalphotos")); ap.add_argument("--note", default="")

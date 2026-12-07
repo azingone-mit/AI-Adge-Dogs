@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shelter Copilot</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 28 28%27%3E%3Crect x=%273%27 y=%277%27 width=%2722%27 height=%2718%27 rx=%274%27 fill=%27%230E7C66%27/%3E%3Cpath d=%27M14 2v7%27 stroke=%27%23F4C430%27 stroke-width=%273%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Design plan
+   Idea: the kennel card. Each animal is a card clipped to its kennel door: name, how long it is likely to wait, what it needs.
+   Colour: evergreen ink and shelter-signage green on a cool off-white; collar-tag yellow is reserved for "needs you".
+   Type: Schibsted Grotesk for headings and numbers, Atkinson Hyperlegible for reading (built for legibility; volunteers skim).
+   Bold moment: the budget plan, where dragging the slider re-plans the month instantly. Everything else stays quiet. */
+:root{
+  --bg:#F3F5F2;--surface:#FFFFFF;--sunk:#E9EEEA;--ink:#15302B;--soft:#4F625C;--faint:#7C8D87;--line:#DCE3DE;
+  --green:#0E7C66;--green-soft:#DDEFE9;--tag:#F4C430;--tag-ink:#3B2F00;--alert:#B23B0B;--alert-soft:#FBE6DC;--blue:#2563A8;
+  --r:14px;--shadow:0 1px 0 rgba(21,48,43,.06),0 6px 20px -12px rgba(21,48,43,.25);
+  --head:'Schibsted Grotesk',ui-sans-serif,system-ui,sans-serif;--body:'Atkinson Hyperlegible',ui-sans-serif,system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1A18;--surface:#16231F;--sunk:#1C2B27;--ink:#E6EEEA;--soft:#A9BAB3;--faint:#7E918A;--line:#2A3B36;
+  --green:#3CC2A0;--green-soft:#173A31;--tag:#F4C430;--tag-ink:#2B2200;--alert:#FF8A5C;--alert-soft:#3A2218;--blue:#7DB3F2;color-scheme:dark}}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.15;letter-spacing:-.01em}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
+.num{font-family:var(--head);font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* frame */
+.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
+.rail{background:var(--ink);color:#E6EEEA;padding:22px 14px;display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh}
+@media (prefers-color-scheme:dark){.rail{background:#0A1412}}
+.brand{display:flex;align-items:center;gap:10px;margin:0 8px 22px;font:700 19px var(--head)}
+.brand svg{flex:none}
+.nav{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;border:0;background:none;color:#B9CCC5;text-align:left;width:100%;min-height:44px}
+.nav:hover{background:rgba(255,255,255,.06);color:#fff}
+.nav[aria-current=page]{background:rgba(255,255,255,.1);color:#fff;font-weight:700}
+.nav .badge{margin-left:auto;background:var(--tag);color:var(--tag-ink);font:700 13px var(--head);border-radius:99px;padding:1px 9px}
+.rail .foot{margin-top:auto;font-size:13px;color:#8FA59D;padding:0 8px;line-height:1.45}
+main{padding:0 clamp(16px,3vw,40px) 60px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid var(--line);margin-bottom:28px;position:sticky;top:0;background:var(--bg);z-index:5}
+.field{display:flex;flex-direction:column;gap:2px}
+.field label{font-size:12px;color:var(--faint)}
+select{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 34px 9px 12px;min-height:44px;appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,var(--soft) 50%),linear-gradient(135deg,var(--soft) 50%,transparent 50%);
+  background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.spacer{flex:1}
+.cost{font-size:14px;color:var(--soft)}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 16px;min-height:44px;font-weight:700}
+.btn:hover{border-color:var(--soft)}
+.btn.primary{background:var(--green);border-color:var(--green);color:#fff}
+@media (prefers-color-scheme:dark){.btn.primary{color:#06211B}}
+.btn.primary:hover{filter:brightness(1.07)}
+.btn.ghost{background:none;border-color:transparent}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+/* shared */
+.lede{text-wrap:balance;font-size:clamp(26px,3.2vw,38px);font-family:var(--head);font-weight:600;max-width:24ch;line-height:1.12;margin:0 0 8px}
+.sub{color:var(--soft);margin:0 0 26px;max-width:70ch}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;border-radius:99px;padding:3px 10px;background:var(--sunk);color:var(--soft);white-space:nowrap}
+.chip.ok{background:var(--green-soft);color:var(--green)}
+.chip.bad{background:var(--alert-soft);color:var(--alert)}
+.chip.need{background:var(--tag);color:var(--tag-ink)}
+.empty{padding:40px;text-align:center;color:var(--soft)}
+.muted{color:var(--faint);font-size:14px}
+</style>
+</head>
+<body>
+<div class="app">
+<nav class="rail" aria-label="Sections">
+  <div class="brand"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="3" y="7" width="22" height="18" rx="4" fill="#0E7C66"/><circle cx="14" cy="11" r="2.2" fill="#15302B"/><path d="M14 2v7" stroke="#F4C430" stroke-width="2.4" stroke-linecap="round"/><rect x="7" y="15" width="14" height="2.4" rx="1.2" fill="#E6EEEA"/><rect x="7" y="19.5" width="9" height="2.4" rx="1.2" fill="#E6EEEA" opacity=".7"/></svg>Shelter Copilot</div>
+  <button class="nav" data-v="week">This week</button>
+  <button class="nav" data-v="review">Review drafts <span class="badge" id="badge" hidden></span></button>
+  <button class="nav" data-v="photos">Photos</button>
+  <button class="nav" data-v="plan">Budget plan</button>
+  <button class="nav" data-v="activity">What the agent did</button>
+  <p class="foot">Runs on this computer. Nothing is published, sent or paid from here. Predictions are model estimates from PetFinder.my data.</p>
+</nav>
+<main>
+  <header class="top">
+    <div class="field"><label for="shelter">Shelter</label><select id="shelter"></select></div>
+    <div class="field"><label for="source">Drafts from</label><select id="source"></select></div>
+    <div class="spacer"></div>
+    <span class="cost" id="costline"></span>
+    <button class="btn primary" id="runBtn">Run Copilot</button>
+  </header>
+  <section id="view" aria-live="polite"></section>
+</main>
+</div>
+
+<dialog id="runDlg"></dialog>
+
+<style>
+/* this week */
+.week{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin:0 0 26px}
+.stat .num{font-size:34px;font-weight:700;display:block;line-height:1}
+.stat span{font-size:14px;color:var(--soft)}
+.kennel{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 18px;border-top:1px solid var(--line)}
+.kennel:first-child{border-top:0}
+.kennel img,.kennel .ph{width:56px;height:56px;border-radius:12px;object-fit:cover;background:var(--sunk);display:block}
+.kennel h3{font-size:17px}
+.kennel p{margin:2px 0 0;font-size:14px;color:var(--soft)}
+.kennel .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+/* the waiting tag: a kennel tag with a punched hole, its length shows predicted days */
+.wait{display:flex;flex-direction:column;align-items:flex-end;gap:5px;width:132px}
+.wait .num{font-size:22px;font-weight:700;line-height:1}
+.wait small{font-size:12px;color:var(--faint)}
+.bar{height:8px;width:100%;background:var(--sunk);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink);border-radius:99px}
+.brief{padding:24px 26px}
+.brief h2{font-size:18px;margin:18px 0 6px}.brief h2:first-child{margin-top:0}
+.brief ul{padding-left:20px;margin:6px 0}.brief li{margin:4px 0;font-size:15px}.brief p{font-size:15px;margin:6px 0}
+.needs{background:var(--tag);color:var(--tag-ink);border-radius:var(--r);padding:20px 22px;margin-bottom:22px;display:flex;align-items:center;gap:16px}
+.needs h2{font-size:21px}.needs p{margin:2px 0 0;font-size:15px}
+.needs .btn{margin-left:auto;background:var(--tag-ink);color:var(--tag);border:0;flex:none}
+
+/* review */
+.review{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:start}
+.queue{position:sticky;top:110px;max-height:calc(100vh - 140px);overflow:auto;padding:8px}
+.qi{display:flex;align-items:center;gap:10px;width:100%;border:0;background:none;text-align:left;padding:10px;border-radius:10px;min-height:44px}
+.qi:hover{background:var(--sunk)}.qi[aria-current=true]{background:var(--green-soft)}
+.qi .dot{width:10px;height:10px;border-radius:99px;flex:none;background:var(--tag)}
+.qi .dot.approved{background:var(--green)}.qi .dot.rejected{background:var(--faint)}.qi .dot.blocked{background:var(--alert)}.qi .dot.skipped{background:var(--line)}
+.qi span{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card{padding:26px 28px}
+.cardhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:6px}
+.cardhead h2{font-size:26px;margin-right:6px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 20px}
+.pair{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:22px}
+.pair h3{font-size:14px;color:var(--faint);font-weight:600;margin-bottom:8px}
+.old{font-size:15px;color:var(--soft);white-space:pre-wrap;background:var(--sunk);border-radius:12px;padding:14px 16px;margin:0}
+textarea{width:100%;min-height:230px;resize:vertical;border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surface);font-size:16px;line-height:1.55}
+.checks{margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.checks .c{font-size:14px;border-radius:10px;padding:8px 12px}
+.checks .c.ok{background:var(--green-soft);color:var(--green)}.checks .c.bad{background:var(--alert-soft);color:var(--alert)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+kbd{font:600 12px var(--head);border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 6px;color:var(--soft);background:var(--surface)}
+.progress{height:6px;background:var(--sunk);border-radius:99px;overflow:hidden;margin:6px 0 16px}.progress i{display:block;height:100%;background:var(--green)}
+
+/* photos */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.ph-card{overflow:hidden}
+.ph-card img,.ph-card .ph{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--sunk)}
+.ph-card .ph{display:grid;place-items:center;color:var(--faint);font-size:14px}
+.ph-card .in{padding:14px 16px 16px}
+.ph-card h3{font-size:16px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.ph-card ul{padding-left:18px;margin:8px 0 0;font-size:14px;color:var(--soft)}
+.meter{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--soft);margin-top:6px}
+.meter span{white-space:nowrap}.meter .bar{height:6px;flex:1}.meter .bar i{background:var(--green)}
+
+/* plan */
+.planhero{padding:28px 30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:30px;align-items:center}
+.budget{font:700 clamp(44px,6vw,72px)/1 var(--head);letter-spacing:-.02em}
+input[type=range]{width:100%;accent-color:var(--green);height:44px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:6px}
+.seg button{border:0;background:var(--surface);padding:9px 14px;min-height:44px;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.result{font:600 22px/1.3 var(--head);margin:0 0 6px}
+.fig{position:relative;height:220px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.planrows{margin-top:22px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--faint);font-weight:600;padding:10px 14px;border-bottom:1px solid var(--line)}
+td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+td.r,th.r{text-align:right;white-space:nowrap}
+.welfare{padding:18px 22px;margin-top:18px;display:flex;flex-wrap:wrap;gap:12px 30px;align-items:baseline}
+
+/* activity */
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
+.tl .n{font:700 13px var(--head);color:var(--faint);padding-top:2px}
+.tl code{font-size:13px;color:var(--soft);word-break:break-word}
+.mail{white-space:pre-wrap;font-size:15px;background:var(--sunk);border-radius:12px;padding:14px 16px}
+
+/* run dialog */
+dialog{border:0;border-radius:18px;padding:0;width:min(560px,94vw);background:var(--surface);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.45)}
+dialog::backdrop{background:rgba(10,20,18,.45)}
+.dlg{padding:26px 28px}
+.dlg h2{font-size:22px;margin-bottom:6px}
+.dlg label{display:block;font-size:14px;color:var(--soft);margin:16px 0 6px}
+.dlg input[type=number],.dlg input[type=password],.dlg textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;background:var(--bg)}
+.dlg textarea{min-height:70px}
+.dlg .row{display:flex;gap:10px;justify-content:flex-end;margin-top:22px}
+.est{background:var(--sunk);border-radius:12px;padding:12px 14px;font-size:14px;margin-top:16px}
+.live{list-style:none;padding:0;margin:14px 0 0;max-height:260px;overflow:auto;font-size:14px}
+.live li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--green);border-radius:99px;animation:sp 0.8s linear infinite;vertical-align:-2px}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+@media (max-width:1000px){.week,.review,.planhero{grid-template-columns:1fr}.queue{position:static;max-height:none}}
+@media (max-width:760px){.app{grid-template-columns:1fr}.rail{position:static;height:auto;flex-direction:row;flex-wrap:wrap}.rail .foot,.brand{display:none}.nav{width:auto}.pair{grid-template-columns:1fr}.top{position:static}}
+</style>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const api=async(p,b)=>{const r=await fetch(p,b?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}:{});const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);return j};
+const rm=x=>x==null?'–':'RM'+Math.round(x).toLocaleString();
+const S={home:null,shelter:null,data:null,source:null,run:null,view:'week',cur:0,budget:500,mode:'separate',live:[]};
+let decisions={};try{decisions=JSON.parse(localStorage.getItem('sc-decisions')||'{}')}catch(e){}
+const saveDec=()=>{try{localStorage.setItem('sc-decisions',JSON.stringify(decisions))}catch(e){}};
+
+/* tiny markdown for the agent's report: headings, bold, lists, paragraphs (escaped first) */
+function md(t){const out=[];let list=null;
+ for(const raw of String(t||'').split('\n')){const l=esc(raw).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+  const h=l.match(/^#{1,3}\s+(.*)/),li=l.match(/^\s*(?:[-*]|\d+\.)\s+(.*)/);
+  if(li){if(!list){list=[];}list.push(`<li>${li[1]}</li>`);continue}
+  if(list){out.push(`<ul>${list.join('')}</ul>`);list=null}
+  if(h)out.push(`<h2>${h[1]}</h2>`);else if(l.trim())out.push(`<p>${l}</p>`)}
+ if(list)out.push(`<ul>${list.join('')}</ul>`);return out.join('')}
+
+function sourcesFor(name){return S.home.runs.filter(r=>r.shelter===name).map(r=>({key:'run:'+r.i,label:r.kind==='real'?'Saved run':'Test: '+r.name}))
+ .concat(S.live.filter(l=>l.shelter===name).map((l,j)=>({key:'live:'+S.live.indexOf(l),label:'Live run '+(j+1)})))}
+
+async function boot(){
+ S.home=await api('/api/home');
+ $('#shelter').innerHTML=S.home.shelters.map(s=>`<option value="${esc(s.name)}">${esc(s.name)} (${s.listings} listings)</option>`).join('');
+ $('#shelter').value='Selangor dogs';
+ await pickShelter();
+}
+async function pickShelter(){
+ S.shelter=$('#shelter').value;S.data=await api('/api/shelter?name='+encodeURIComponent(S.shelter));
+ const src=sourcesFor(S.shelter);
+ $('#source').innerHTML=src.length?src.map(s=>`<option value="${s.key}">${esc(s.label)}</option>`).join(''):'<option value="">None yet: run Copilot</option>';
+ const pref=src.find(s=>s.label==='Saved run')||src[0];if(pref)$('#source').value=pref.key;
+ await pickSource();
+}
+async function pickSource(){
+ const v=$('#source').value;S.cur=0;
+ if(!v){S.run=null}else if(v.startsWith('run:')){S.run=await api('/api/run?i='+v.slice(4))}else{S.run=S.live[+v.slice(5)].result}
+ S.budget=(S.run&&S.run.plan&&S.run.plan.budget_rm!=null)?S.run.plan.budget_rm:500;
+ render();
+}
+function drafts(){if(!S.run)return[];return Object.entries(S.run.bios||{}).map(([pid,b])=>({pid,b,f:(S.run.listings||{})[pid]||{}}))}
+function decKey(pid){return($('#source').value||'')+'|'+pid}
+function stateOf(d){const k=decisions[decKey(d.pid)];if(k)return k;
+ if(d.b.fact_check==='skipped')return'skipped';if(d.b.fact_check==='FAIL')return'blocked';return'pending'}
+function pendingCount(){return drafts().filter(d=>stateOf(d)==='pending').length}
+
+function render(){
+ document.querySelectorAll('.nav').forEach(n=>n.setAttribute('aria-current',n.dataset.v===S.view?'page':'false'));
+ const n=pendingCount();const b=$('#badge');b.hidden=!n;b.textContent=n;
+ $('#costline').textContent=S.home.live.key?'Live runs stop at $'+S.home.live.cap.toFixed(2):'Add an API key to run live';
+ ({week:vWeek,review:vReview,photos:vPhotos,plan:vPlan,activity:vActivity})[S.view]();
+}
+
+/* ---------- This week ---------- */
+function vWeek(){
+ const o=S.data.overview,L=S.data.listings,max=Math.max(...L.map(x=>x.days),1),n=pendingCount();
+ const stale=L.filter(x=>x.stale).length,thin=L.filter(x=>x.words<30).length;
+ const reshoot=S.run?Object.values(S.run.photo_reviews||{}).filter(r=>r.verdict!=='keep').length:L.filter(x=>x.appeal!=null&&x.appeal<50).length;
+ $('#view').innerHTML=`
+ <h1 class="lede">${o.animals} animals are waiting about ${Math.round(o.predicted_days_mean)} days each.</h1>
+ <p class="sub">${esc(S.shelter)} in ${esc(o.state)}. ${thin} listings have thin descriptions and ${reshoot} main photos need a reshoot${stale?`; ${stale} say the animal is already adopted`:''}.</p>
+ ${n?`<div class="needs"><div><h2>${n} drafts need you</h2><p>Copilot wrote them. Nothing goes live until you approve it.</p></div><button class="btn" data-go="review">Start review</button></div>`:
+  (S.run?'':`<div class="needs"><div><h2>No drafts yet for this shelter</h2><p>Run Copilot to write bios, review photos and plan the budget. About a minute.</p></div><button class="btn" id="needRun">Run Copilot</button></div>`)}
+ <div class="week">
+  <div class="panel"><div style="padding:16px 18px 4px"><h2 style="font-size:18px">Longest predicted waits</h2><p class="muted" style="margin:2px 0 8px">Model estimate of days until adoption. Longer bar, longer wait.</p></div>
+  ${L.slice(0,12).map(x=>`<div class="kennel">${x.photo?`<img src="/photos/${esc(x.pet_id)}.jpg" alt="" loading="lazy">`:'<div class="ph"></div>'}
+   <div><h3>${esc(x.name||'No name yet')}</h3><p>${esc(x.n>1?x.n+' '+x.species+'s':x.species)}, ${x.age} months, ${esc(x.breed)}</p>
+   <div class="chips">${x.stale?'<span class="chip bad">Says already adopted</span>':''}${x.words<30?`<span class="chip">${x.words} word description</span>`:''}${x.appeal!=null&&x.appeal<50?`<span class="chip">Weak photo (${x.appeal})</span>`:''}${x.photos<5?`<span class="chip">${x.photos} photo${x.photos===1?'':'s'}</span>`:''}</div></div>
+   <div class="wait"><span class="num">${Math.round(x.days)}</span><small>days</small><div class="bar"><i style="width:${(x.days/max*100).toFixed(0)}%"></i></div></div></div>`).join('')}
+  </div>
+  <div class="panel brief">${S.run&&S.run.report?md(S.run.report):'<p class="muted">The weekly brief appears here after Copilot runs.</p>'}</div>
+ </div>`;
+ const nb=$('#needRun');if(nb)nb.onclick=openRun;
+}
+
+/* ---------- Review ---------- */
+let checkTimer;
+function vReview(){
+ const D=drafts();if(!D.length){$('#view').innerHTML=`<div class="panel empty"><h2>Nothing to review</h2><p>Run Copilot for this shelter and its drafts will queue here.</p></div>`;return}
+ S.cur=Math.min(S.cur,D.length-1);const d=D[S.cur],st=stateOf(d),done=D.filter(x=>stateOf(x)!=='pending').length;
+ const txt=decisions[decKey(d.pid)+':text']??d.b.bio_en??'';
+ const f=d.f;
+ $('#view').innerHTML=`<div class="review">
+ <div class="panel queue" role="list"><p class="muted" style="margin:6px 10px 0">${done} of ${D.length} handled</p><div class="progress"><i style="width:${done/D.length*100}%"></i></div>
+ ${D.map((x,i)=>`<button class="qi" role="listitem" data-i="${i}" aria-current="${i===S.cur}"><span class="dot ${stateOf(x)}"></span><span>${esc(x.f.name||'No name yet')}</span></button>`).join('')}</div>
+ <article class="panel card">
+  <div class="cardhead"><h2>${esc(f.name||'No name yet')}</h2>
+   ${st==='approved'?'<span class="chip ok">Approved</span>':st==='rejected'?'<span class="chip">Rejected</span>':st==='blocked'?'<span class="chip bad">Blocked by fact check</span>':st==='skipped'?'<span class="chip bad">Skipped: says already adopted</span>':'<span class="chip need">Needs you</span>'}</div>
+  <p class="muted" style="margin:0">${esc(f.number_of_animals>1?f.number_of_animals+' '+f.species+'s':f.species)}, ${f.age_months} months, ${esc(f.sex||'')}. Predicted wait ${d.b.predicted_days_before} days now, ${d.b.predicted_days_with_bio} with this bio.</p>
+  <div class="facts"><span class="chip ${f.vaccinated==='yes'?'ok':''}">Vaccinated: ${esc(f.vaccinated)}</span><span class="chip ${f.dewormed==='yes'?'ok':''}">Dewormed: ${esc(f.dewormed)}</span><span class="chip ${f.sterilized==='yes'?'ok':''}">Sterilised: ${esc(f.sterilized)}</span><span class="chip">Health: ${esc(f.health)}</span><span class="chip">Fee: ${rm(f.adoption_fee_rm)}</span></div>
+  <div class="pair"><div><h3>What adopters see now</h3><p class="old">${esc(f.orig)||'(empty)'}</p></div>
+  <div><h3>Copilot’s draft, edit freely</h3>
+   ${st==='skipped'?`<p class="old">No draft: the description says this animal already has a home. Close the listing instead.</p>`:`<textarea id="bio" aria-label="Bio draft">${esc(txt)}</textarea>`}
+   <div class="checks" id="checks"></div>
+   ${d.b.bio_ms?`<details style="margin-top:12px"><summary class="muted">Bahasa Malaysia version</summary><p class="old" style="margin-top:8px">${esc(d.b.bio_ms)}</p></details>`:''}</div></div>
+  <div class="actions">${st==='skipped'?'':`<button class="btn primary" data-dec="approved">Approve <kbd>A</kbd></button><button class="btn" data-dec="rejected">Reject <kbd>R</kbd></button>`}
+   <span class="spacer" style="flex:1"></span><button class="btn ghost" data-step="-1">Previous <kbd>K</kbd></button><button class="btn ghost" data-step="1">Next <kbd>J</kbd></button>
+   <button class="btn" id="export">Download approved (${D.filter(x=>stateOf(x)==='approved').length})</button></div>
+ </article></div>`;
+ const ta=$('#bio');if(ta){runCheck(d,ta.value);ta.oninput=()=>{decisions[decKey(d.pid)+':text']=ta.value;saveDec();clearTimeout(checkTimer);checkTimer=setTimeout(()=>runCheck(d,ta.value),350)}}
+}
+async function runCheck(d,text){
+ const box=$('#checks');if(!box)return;
+ try{const r=await api('/api/check',{shelter:S.run.shelter||S.shelter,pet_id:d.pid,text});
+  box.innerHTML=r.violations.length?r.violations.map(v=>`<div class="c bad">${esc(v.replace(/….*$/,''))}</div>`).join(''):'<div class="c ok">Matches the shelter’s records on vaccination, deworming, sterilisation, age, sex, fee and health.</div>';
+  const ap=document.querySelector('[data-dec=approved]');if(ap)ap.disabled=!!r.violations.length;
+ }catch(e){box.innerHTML=`<div class="c bad">Fact check unavailable: ${esc(e.message)}</div>`}}
+function decide(v){const D=drafts(),d=D[S.cur];if(!d||stateOf(d)==='skipped')return;
+ const ap=document.querySelector('[data-dec=approved]');if(v==='approved'&&ap&&ap.disabled)return;
+ decisions[decKey(d.pid)]=v;saveDec();S.cur=Math.min(S.cur+1,D.length-1);render()}
+function exportCsv(){const D=drafts().filter(d=>stateOf(d)==='approved');
+ const rows=[['PetID','Name','Description']].concat(D.map(d=>[d.pid,d.f.name||'',decisions[decKey(d.pid)+':text']??d.b.bio_en??'']));
+ const csv=rows.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(',')).join('\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='approved_bios.csv';a.click()}
+
+/* ---------- Photos ---------- */
+function vPhotos(){
+ const R=(S.run&&S.run.photo_reviews)||{};const L=[...S.data.listings].sort((a,b)=>(a.appeal??-1)-(b.appeal??-1));
+ $('#view').innerHTML=`<h1 class="lede">Main photos, weakest first.</h1><p class="sub">Appeal is an AI vision score (0 to 100) of how much the photo looks like a well-lit, close-up pet portrait. Where Copilot reviewed a photo, its advice is below.</p>
+ <div class="grid">${L.map(x=>{const r=R[x.pet_id];return `<div class="panel ph-card">${x.photo?`<img src="/photos/${esc(x.pet_id)}.jpg" alt="Main photo of ${esc(x.name||'unnamed animal')}" loading="lazy">`:'<div class="ph">No photo</div>'}
+  <div class="in"><h3><span>${esc(x.name||'No name yet')}</span>${r?`<span class="chip ${r.verdict==='keep'?'ok':'bad'}">${r.verdict==='keep'?'Keep':r.verdict==='no_photo'?'No photo':'Reshoot'}</span>`:''}</h3>
+  <div class="meter"><span>Appeal ${x.appeal??'–'}</span><div class="bar"><i style="width:${x.appeal??0}%"></i></div></div>
+  ${r&&r.advice?`<ul>${r.advice.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`:''}</div></div>`}).join('')}</div>`;
+}
+
+/* ---------- Plan: the bold moment ---------- */
+let planTimer,curve=null,curveFor='';
+async function vPlan(){
+ $('#view').innerHTML=`<h1 class="lede">Drag the budget and watch the month re-plan.</h1>
+ <p class="sub">The optimizer picks the paid actions that cut total waiting the most. Vet care is a welfare requirement, costed every month and never traded away. Calculated on this computer: free and instant.</p>
+ <div class="panel planhero">
+  <div><div class="budget num" id="bval">${rm(S.budget)}</div>
+   <label for="bslider" class="muted">This month’s adoption budget</label>
+   <input type="range" id="bslider" min="0" max="3000" step="50" value="${S.budget}">
+   <div class="muted" style="margin-top:8px">Vet care</div>
+   <div class="seg" role="group" aria-label="Vet care"><button data-m="separate" aria-pressed="${S.mode==='separate'}">Separate welfare budget</button><button data-m="inside" aria-pressed="${S.mode==='inside'}">Must fit in this budget</button></div></div>
+  <div><p class="result" id="presult"><span class="spin"></span></p><p class="muted" id="pcompare"></p><div class="fig"><svg id="curve" role="img" aria-label="Animal-days saved by budget"></svg></div></div>
+ </div>
+ <div class="panel welfare" id="pwelfare"></div>
+ <div class="panel planrows" id="prows"></div>`;
+ $('#bslider').oninput=e=>{S.budget=+e.target.value;$('#bval').textContent=rm(S.budget);clearTimeout(planTimer);planTimer=setTimeout(updPlan,120)};
+ document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{S.mode=b.dataset.m;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));updPlan()});
+ if(curveFor!==S.shelter){curve=null;curveFor=S.shelter;const pts=[];for(const b of [0,100,200,300,500,750,1000,1500,2000,3000]){const p=await api('/api/plan',{shelter:S.shelter,budget:b});pts.push([b,p.animal_days_saved_total,p.benchmark_vet_care_first_same_budget_saved])}curve=pts}
+ updPlan();
+}
+function drawCurve(){const s=$('#curve');if(!s||!curve)return;const W=s.clientWidth,H=s.clientHeight,pl=44,pb=26,pt=10;
+ const xs=b=>pl+(W-pl-10)*b/3000,ymax=Math.max(...curve.map(p=>Math.max(p[1],p[2])))*1.1||1,ys=v=>pt+(H-pt-pb)*(1-v/ymax);
+ const line=(i,c,w)=>`<path d="${curve.map((p,j)=>(j?'L':'M')+xs(p[0]).toFixed(1)+','+ys(p[i]).toFixed(1)).join('')}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`;
+ const ticks=[0,1000,2000,3000].map(b=>`<text x="${xs(b)}" y="${H-6}" font-size="12" fill="var(--faint)" text-anchor="middle">${rm(b)}</text>`).join('');
+ const yt=[0,ymax/2,ymax/1.1].map(v=>`<text x="${pl-8}" y="${ys(v)+4}" font-size="12" fill="var(--faint)" text-anchor="end">${Math.round(v)}</text><line x1="${pl}" x2="${W-10}" y1="${ys(v)}" y2="${ys(v)}" stroke="var(--line)"/>`).join('');
+ const cur=curve.reduce((a,p)=>Math.abs(p[0]-S.budget)<Math.abs(a[0]-S.budget)?p:a);
+ s.innerHTML=yt+ticks+line(2,'var(--faint)',2)+line(1,'var(--green)',3)+`<line x1="${xs(S.budget)}" x2="${xs(S.budget)}" y1="${pt}" y2="${H-pb}" stroke="var(--ink)" stroke-dasharray="3 4"/>`+
+ `<text x="${W-12}" y="${ys(curve[curve.length-1][1])-8}" font-size="12" fill="var(--green)" text-anchor="end">Copilot plan</text><text x="${W-12}" y="${ys(curve[curve.length-1][2])+16}" font-size="12" fill="var(--faint)" text-anchor="end">Vet care first</text>`}
+async function updPlan(){
+ try{const p=await api('/api/plan',{shelter:S.shelter,budget:S.budget,welfare_mode:S.mode});const w=p.welfare_care_required_separately||p.welfare_care_included||p.welfare_care;
+  if(p.status!=='ok'){$('#presult').textContent=`This budget can’t cover the required vet care.`;$('#pcompare').textContent=`Vet care needs ${rm(w.total_rm)}. Raise the budget or fund vet care separately.`;$('#prows').innerHTML='';}
+  else{const paid=p.animal_days_saved_by_paid_actions;
+   $('#presult').innerHTML=`${rm(p.spend_rm)} saves <span class="num">${Math.round(p.animal_days_saved_total)}</span> animal-days`;
+   $('#pcompare').textContent=`Free listing fixes save ${Math.round(p.animal_days_now-p.animal_days_after_free_fixes)}; paid actions add ${Math.round(paid)}. Spending the same on vet care first saves ${Math.round(p.benchmark_vet_care_first_same_budget_saved)}.`;
+   const rows=p.listings_with_paid_actions;
+   $('#prows').innerHTML=rows.length?`<div style="overflow-x:auto"><table><thead><tr><th>Animal</th><th>What to buy</th><th class="r">Cost</th><th class="r">Days now</th><th class="r">Days after</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.name||'No name yet')}</td><td>${esc(r.actions.join(', '))}</td><td class="r num">${rm(r.cost_rm)}</td><td class="r num">${r.days_now}</td><td class="r num">${r.days_after}</td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">No paid action is worth it at this budget. The free fixes still apply.</p>';}
+  $('#pwelfare').innerHTML=w?`<strong>Required vet care: ${rm(w.total_rm)}</strong>${Object.entries(w.items).map(([k,v])=>`<span class="muted">${esc(k)}: ${v.animals} animals, ${rm(v.cost_rm)}</span>`).join('')}${w.too_young_to_vaccinate_yet?`<span class="muted">${w.too_young_to_vaccinate_yet} too young to vaccinate yet</span>`:''}`:'';
+  drawCurve();
+ }catch(e){$('#presult').textContent='Plan unavailable: '+e.message}}
+new ResizeObserver(()=>drawCurve()).observe(document.body);
+
+/* ---------- Activity ---------- */
+function vActivity(){
+ if(!S.run){$('#view').innerHTML='<div class="panel empty"><h2>No run yet</h2><p>Each tool call Copilot makes will be listed here.</p></div>';return}
+ const ev=S.run.events||[];
+ $('#view').innerHTML=`<h1 class="lede">${ev.length} steps in ${S.run.meta?.seconds??'–'} seconds.</h1>
+ <p class="sub">${esc(S.run.task||'')}</p>
+ <div class="week"><div class="panel" style="padding:8px 20px"><ol class="tl">${ev.map((e,i)=>`<li><span class="n">${i+1}</span><div><b>${esc(e.tool.replace(/_/g,' '))}</b>${e.error?' <span class="chip bad">error</span>':''}<br><code>${esc(JSON.stringify(e.input).slice(0,140))}</code></div><span class="muted num">${e.seconds}s</span></li>`).join('')}</ol></div>
+ <div>${(S.run.outbox||[]).length?(S.run.outbox).map(m=>`<div class="panel" style="padding:18px 20px;margin-bottom:14px"><h3 style="font-size:16px">${esc(m.subject)}</h3><p class="muted">To ${esc(m.to)}. Draft only, not sent.</p><div class="mail">${esc(m.body)}</div></div>`).join(''):'<div class="panel empty">No supplier drafts in this run.</div>'}</div></div>`;
+}
+
+/* ---------- Live run ---------- */
+function openRun(){const dl=$('#runDlg'),key=S.home.live.key,o=S.data.overview;
+ dl.innerHTML=`<form class="dlg" method="dialog"><h2>Run Copilot on ${esc(S.shelter)}</h2>
+ <p class="muted" style="margin:0">It ranks animals, writes and fact-checks bios, reviews photos and plans the budget, using ${esc(S.home.live.models.planner)} to plan and ${esc(S.home.live.models.writer)} to write.</p>
+ ${key?'':`<label for="key">Anthropic API key (kept in memory, never saved)</label><input type="password" id="key" autocomplete="off" placeholder="sk-ant-…">`}
+ <label for="rb">Budget (RM)</label><input type="number" id="rb" value="${S.budget}" min="0" step="50">
+ <label><input type="checkbox" id="rbl"> Also write bios in Bahasa Malaysia</label>
+ <label for="rn">Note to Copilot (optional)</label><textarea id="rn" placeholder="For example: vet care must come out of this budget"></textarea>
+ <div class="est">Estimated cost for ${o.listings} listings: about $${(0.05+o.listings*0.006).toFixed(2)}. It stops automatically at $${S.home.live.cap.toFixed(2)}.</div>
+ <ul class="live" id="liveLog"></ul>
+ <div class="row"><button class="btn ghost" value="cancel" id="rcancel">Cancel</button><button class="btn primary" id="rgo" value="default">Start run</button></div></form>`;
+ dl.showModal();
+ $('#rgo').onclick=async e=>{e.preventDefault();const k=$('#key');
+  try{if(k){const r=await api('/api/key',{key:k.value});if(!r.ok){alert(r.error);return}S.home.live.key=true}
+   const {id}=await api('/api/live',{shelter:S.shelter,budget:+$('#rb').value,bilingual:$('#rbl').checked,note:$('#rn').value});
+   $('#rgo').disabled=true;$('#rgo').innerHTML='<span class="spin"></span> Running';$('#rcancel').textContent='Stop';
+   $('#rcancel').onclick=ev=>{ev.preventDefault();api('/api/live/stop',{id})};
+   const es=new EventSource('/api/live/stream?id='+id);
+   es.onmessage=m=>{const ev=JSON.parse(m.data);const log=$('#liveLog');
+    if(ev.type==='tool'){log.insertAdjacentHTML('beforeend',`<li><span>${esc(ev.tool.replace(/_/g,' '))}${ev.error?' (error)':''}</span><span class="num">${ev.seconds}s, $${ev.cost.toFixed(3)}</span></li>`);log.scrollTop=1e9}
+    if(ev.type==='done'){es.close();S.live.push({shelter:S.shelter,result:ev.result});
+     log.insertAdjacentHTML('beforeend',`<li><b>${esc(ev.status==='done'?'Finished':ev.status)}</b><b class="num">$${ev.cost.toFixed(3)}</b></li>`);
+     $('#rgo').innerHTML='See drafts';$('#rgo').disabled=false;$('#rcancel').textContent='Close';$('#rcancel').onclick=null;
+     $('#rgo').onclick=async ev2=>{ev2.preventDefault();dl.close();const src=sourcesFor(S.shelter);
+      $('#source').innerHTML=src.map(s=>`<option value="${s.key}">${esc(s.label)}</option>`).join('');$('#source').value='live:'+(S.live.length-1);await pickSource();S.view='review';render()}}};
+   es.onerror=()=>{};
+  }catch(err){$('#liveLog').insertAdjacentHTML('beforeend',`<li>Couldn’t start: ${esc(err.message)}</li>`)}};
+}
+
+/* ---------- wiring ---------- */
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+ if(t.classList.contains('nav')){S.view=t.dataset.v;render();window.scrollTo(0,0)}
+ else if(t.dataset.go){S.view=t.dataset.go;render()}
+ else if(t.dataset.i!=null&&t.classList.contains('qi')){S.cur=+t.dataset.i;render()}
+ else if(t.dataset.dec){decide(t.dataset.dec)}
+ else if(t.dataset.step){S.cur=Math.max(0,Math.min(drafts().length-1,S.cur+(+t.dataset.step)));render()}
+ else if(t.id==='export'){exportCsv()}});
+document.addEventListener('keydown',e=>{if(S.view!=='review'||e.target.matches('textarea,input,select')||e.metaKey||e.ctrlKey)return;
+ const k=e.key.toLowerCase();if(k==='a')decide('approved');else if(k==='r')decide('rejected');
+ else if(k==='j'){S.cur=Math.min(drafts().length-1,S.cur+1);render()}else if(k==='k'){S.cur=Math.max(0,S.cur-1);render()}});
+$('#shelter').onchange=pickShelter;$('#source').onchange=pickSource;$('#runBtn').onclick=openRun;
+boot().catch(e=>{$('#view').innerHTML=`<div class="panel empty"><h2>Couldn’t load the app</h2><p>${esc(e.message)}</p></div>`});
+}
+</script>
+</body>
+</html>

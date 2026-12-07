@@ -26,6 +26,9 @@ Design rules: every number in a report must come from a tool; public description
 
 Limits: days saved are model estimates; the judge is an AI and a human spot-check is still needed; the live price agent was not re-run for Project 2 to save cost.
 
+## Local app
+Double-click `Start Shelter Copilot.command` (Mac) or run `python3 local_app/server.py`: a redesigned app that runs on your own computer. Replays, the instant budget planner and the live fact check are free; a live agent run costs about $0.16 for 13 listings and stops at a $0.40 cap. See [`local_app/README.md`](local_app/README.md).
+
 ## Run it
 ```bash
 pip install -r requirements.txt
