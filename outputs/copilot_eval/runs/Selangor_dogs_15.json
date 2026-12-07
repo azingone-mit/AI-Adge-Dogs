@@ -1,0 +1,1820 @@
+{
+ "meta": {
+  "seconds": 65.3,
+  "turns": 6,
+  "finished": true,
+  "usage": {
+   "claude-sonnet-5-5": {
+    "in": 80603,
+    "out": 25700,
+    "calls": 32
+   }
+  }
+ },
+ "trace": [
+  {
+   "role": "user",
+   "text": "Shelter: d21f689e. This month's budget: RM500. Prepare this week’s plan."
+  },
+  {
+   "role": "tool",
+   "name": "get_overview",
+   "input": {},
+   "output": {
+    "shelter": "d21f689e",
+    "listings": 15,
+    "animals": 35,
+    "dogs": 35,
+    "cats": 0,
+    "state": "Selangor",
+    "predicted_days_mean": 56.2,
+    "predicted_animal_days_total": 1988.0,
+    "listing_issues": {
+     "no_name": 1,
+     "short_description_under_30_words": 8,
+     "no_photo": 0,
+     "fewer_than_5_photos": 15,
+     "no_video": 15,
+     "vaccination_not_done_or_unknown": 6,
+     "deworming_not_done_or_unknown": 1,
+     "injured": 0,
+     "fee_charged": 0,
+     "group_listing_with_single_sex_recorded": 2
+    }
+   }
+  },
+  {
+   "role": "tool",
+   "name": "rank_at_risk",
+   "input": {
+    "n": 10
+   },
+   "output": [
+    {
+     "pet_id": "97094f7ec",
+     "name": "GINGER",
+     "species": "dog",
+     "age_months": 18,
+     "animals": 1,
+     "predicted_days": 94.3,
+     "photo_appeal_pct": 9.0,
+     "description_words": 44,
+     "photos": 1
+    },
+    {
+     "pet_id": "4669945ed",
+     "name": "PATCHES",
+     "species": "dog",
+     "age_months": 20,
+     "animals": 1,
+     "predicted_days": 82.9,
+     "photo_appeal_pct": 81.0,
+     "description_words": 85,
+     "photos": 1
+    },
+    {
+     "pet_id": "cad8537e1",
+     "name": "Peter, Mike And Nina",
+     "species": "dog",
+     "age_months": 4,
+     "animals": 3,
+     "predicted_days": 77.4,
+     "photo_appeal_pct": 5.0,
+     "description_words": 31,
+     "photos": 1
+    },
+    {
+     "pet_id": "29a9fdad5",
+     "name": "DUKE",
+     "species": "dog",
+     "age_months": 30,
+     "animals": 1,
+     "predicted_days": 73.3,
+     "photo_appeal_pct": 6.0,
+     "description_words": 39,
+     "photos": 1
+    },
+    {
+     "pet_id": "679e98b95",
+     "name": "ROTTIE",
+     "species": "dog",
+     "age_months": 8,
+     "animals": 1,
+     "predicted_days": 64.1,
+     "photo_appeal_pct": 42.0,
+     "description_words": 59,
+     "photos": 1
+    },
+    {
+     "pet_id": "3d277ebe6",
+     "name": null,
+     "species": "dog",
+     "age_months": 3,
+     "animals": 6,
+     "predicted_days": 63.9,
+     "photo_appeal_pct": 31.0,
+     "description_words": 40,
+     "photos": 3
+    },
+    {
+     "pet_id": "e0bf99ea2",
+     "name": "Kiki",
+     "species": "dog",
+     "age_months": 5,
+     "animals": 1,
+     "predicted_days": 61.0,
+     "photo_appeal_pct": 54.0,
+     "description_words": 18,
+     "photos": 1
+    },
+    {
+     "pet_id": "c98188040",
+     "name": "Nine Princesses From Seremban",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 9,
+     "predicted_days": 51.8,
+     "photo_appeal_pct": 2.0,
+     "description_words": 6,
+     "photos": 1
+    },
+    {
+     "pet_id": "d3486b178",
+     "name": "Ebony And Noir",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 2,
+     "predicted_days": 51.4,
+     "photo_appeal_pct": 9.0,
+     "description_words": 15,
+     "photos": 1
+    },
+    {
+     "pet_id": "dbabe4e51",
+     "name": "Five Sisters From Sendayan",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 5,
+     "predicted_days": 51.2,
+     "photo_appeal_pct": 14.0,
+     "description_words": 13,
+     "photos": 1
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "rank_at_risk",
+   "input": {
+    "n": 15
+   },
+   "output": [
+    {
+     "pet_id": "97094f7ec",
+     "name": "GINGER",
+     "species": "dog",
+     "age_months": 18,
+     "animals": 1,
+     "predicted_days": 94.3,
+     "photo_appeal_pct": 9.0,
+     "description_words": 44,
+     "photos": 1
+    },
+    {
+     "pet_id": "4669945ed",
+     "name": "PATCHES",
+     "species": "dog",
+     "age_months": 20,
+     "animals": 1,
+     "predicted_days": 82.9,
+     "photo_appeal_pct": 81.0,
+     "description_words": 85,
+     "photos": 1
+    },
+    {
+     "pet_id": "cad8537e1",
+     "name": "Peter, Mike And Nina",
+     "species": "dog",
+     "age_months": 4,
+     "animals": 3,
+     "predicted_days": 77.4,
+     "photo_appeal_pct": 5.0,
+     "description_words": 31,
+     "photos": 1
+    },
+    {
+     "pet_id": "29a9fdad5",
+     "name": "DUKE",
+     "species": "dog",
+     "age_months": 30,
+     "animals": 1,
+     "predicted_days": 73.3,
+     "photo_appeal_pct": 6.0,
+     "description_words": 39,
+     "photos": 1
+    },
+    {
+     "pet_id": "679e98b95",
+     "name": "ROTTIE",
+     "species": "dog",
+     "age_months": 8,
+     "animals": 1,
+     "predicted_days": 64.1,
+     "photo_appeal_pct": 42.0,
+     "description_words": 59,
+     "photos": 1
+    },
+    {
+     "pet_id": "3d277ebe6",
+     "name": null,
+     "species": "dog",
+     "age_months": 3,
+     "animals": 6,
+     "predicted_days": 63.9,
+     "photo_appeal_pct": 31.0,
+     "description_words": 40,
+     "photos": 3
+    },
+    {
+     "pet_id": "e0bf99ea2",
+     "name": "Kiki",
+     "species": "dog",
+     "age_months": 5,
+     "animals": 1,
+     "predicted_days": 61.0,
+     "photo_appeal_pct": 54.0,
+     "description_words": 18,
+     "photos": 1
+    },
+    {
+     "pet_id": "c98188040",
+     "name": "Nine Princesses From Seremban",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 9,
+     "predicted_days": 51.8,
+     "photo_appeal_pct": 2.0,
+     "description_words": 6,
+     "photos": 1
+    },
+    {
+     "pet_id": "d3486b178",
+     "name": "Ebony And Noir",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 2,
+     "predicted_days": 51.4,
+     "photo_appeal_pct": 9.0,
+     "description_words": 15,
+     "photos": 1
+    },
+    {
+     "pet_id": "dbabe4e51",
+     "name": "Five Sisters From Sendayan",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 5,
+     "predicted_days": 51.2,
+     "photo_appeal_pct": 14.0,
+     "description_words": 13,
+     "photos": 1
+    },
+    {
+     "pet_id": "7cbf39f49",
+     "name": "Farrow",
+     "species": "dog",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 47.9,
+     "photo_appeal_pct": 83.0,
+     "description_words": 20,
+     "photos": 1
+    },
+    {
+     "pet_id": "3760c73b1",
+     "name": "Lila",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 35.7,
+     "photo_appeal_pct": 76.0,
+     "description_words": 17,
+     "photos": 1
+    },
+    {
+     "pet_id": "8111f6d4a",
+     "name": "Mia",
+     "species": "dog",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 33.2,
+     "photo_appeal_pct": 97.0,
+     "description_words": 8,
+     "photos": 1
+    },
+    {
+     "pet_id": "4866e37fe",
+     "name": "Mr Bling",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 33.1,
+     "photo_appeal_pct": 38.0,
+     "description_words": 26,
+     "photos": 1
+    },
+    {
+     "pet_id": "29d36f5b3",
+     "name": "Summer",
+     "species": "dog",
+     "age_months": 48,
+     "animals": 1,
+     "predicted_days": 21.5,
+     "photo_appeal_pct": 60.0,
+     "description_words": 49,
+     "photos": 1
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "write_bios",
+   "input": {
+    "pet_ids": [
+     "3d277ebe6",
+     "e0bf99ea2",
+     "c98188040",
+     "d3486b178",
+     "dbabe4e51",
+     "7cbf39f49",
+     "3760c73b1",
+     "8111f6d4a",
+     "4866e37fe"
+    ],
+    "language": "both"
+   },
+   "output": [
+    {
+     "pet_id": "3d277ebe6",
+     "bio_en": "Six adorable mixed-breed puppies in Selangor are looking for loving homes. At three months old, this group of brown, cream and white pups has short coats and is expected to grow to a medium size. They were rescued from Subang Jaya, where a kind lady had been caring for them. They are healthy, vaccinated and dewormed, and are described as very alert, with the potential to be good family pets and guard dogs. They have not been sterilised, which will be arranged with the adopter. The adoption fee is RM0. If you can offer a caring, permanent home, please contact the shelter to arrange a visit and meet them.",
+     "fact_check": "FAIL",
+     "violations": [
+      "[bio_ms] Sterilized: bio implies yes but profile says 'no' … “luarga serta anjing pengawal yang baik. Sterilisasi belum dil”"
+     ],
+     "attempts": 2,
+     "predicted_days_before": 63.9,
+     "predicted_days_with_bio": 60.5,
+     "status": "blocked: failed fact check",
+     "bio_ms": "Enam ekor anak anjing kacukan di Selangor sedang mencari rumah yang penuh kasih sayang. Berusia tiga bulan, kumpulan berwarna coklat, krim dan putih ini berbulu pendek dan dijangka membesar kepada saiz sederhana. Mereka diselamatkan dari Subang Jaya, tempat seorang wanita yang baik hati menjaga mere"
+    },
+    {
+     "pet_id": "e0bf99ea2",
+     "bio_en": "Meet Kiki, a beautiful and friendly five-month-old female mixed breed puppy with a short cream coat. She is short-legged and long-bodied, a charming shape that makes her stand out, and she is expected to grow into a medium-sized dog. Kiki is healthy, vaccinated and dewormed, and she is based in Selangor. Her adoption fee is RM0. Kiki is ready to find a loving home where she can grow up with a family who will care for her. If you would like to meet her or learn more about adopting her, please contact the shelter today.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 61.0,
+     "predicted_days_with_bio": 57.0,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Kiki, anak anjing campuran betina yang cantik dan mesra, berumur lima bulan dengan bulu pendek berwarna krim. Kakinya pendek dan badannya panjang, rupa yang comel dan unik, dan dia dijangka membesar menjadi anjing bersaiz sederhana. Kiki sihat, telah divaksin dan telah diberi ubat cacing. Dia"
+    },
+    {
+     "pet_id": "c98188040",
+     "bio_en": "Meet the Nine Princesses From Seremban, nine beautiful sisters rescued from Seremban and now waiting in Selangor for their forever homes. These female mixed-breed puppies are just 2 months old, with short coats in shades of brown, golden and white. They are expected to grow to a medium size. All nine are healthy and have been dewormed. The adoption fee is RM0. Each little princess is hoping for a loving, patient family who will give her a safe home and plenty of care as she grows up. If you would like to meet the girls or adopt one, please contact the shelter today.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 51.8,
+     "predicted_days_with_bio": 49.0,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Nine Princesses From Seremban, sembilan beradik perempuan yang cantik, diselamatkan dari Seremban dan kini menanti rumah selamanya di Selangor. Anak-anak anjing kacukan ini baru berusia 2 bulan, dengan bulu pendek berwarna coklat, emas dan putih. Apabila dewasa, saiz mereka dijangka sederhana"
+    },
+    {
+     "pet_id": "d3486b178",
+     "bio_en": "Meet Ebony and Noir, two adorable 2-month-old mixed breed puppies looking for a loving home together. This sibling pair is a mixed group, and both are black with slight white and brown markings and a short coat. They are expected to grow to a medium size. Both are healthy, and they are available for adoption in Selangor with no adoption fee (RM0). They have not yet been vaccinated, dewormed or sterilized, and the shelter will happily discuss arranging these with the adopter. These little siblings would love a patient family ready to give them care, time and a safe place to grow up. If you would like to meet Ebony and Noir, please contact the shelter today to ask questions or arrange a visit.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "predicted_days_before": 51.4,
+     "predicted_days_with_bio": 47.3,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Ebony dan Noir, dua ekor anak anjing kacukan berumur 2 bulan yang mencari rumah yang penuh kasih sayang bersama-sama. Pasangan adik-beradik ini ialah kumpulan campuran jantina, dan kedua-duanya berwarna hitam dengan sedikit tanda putih dan coklat serta berbulu pendek. Mereka dijangka membesar"
+    },
+    {
+     "pet_id": "dbabe4e51",
+     "bio_en": "Meet the Five Sisters from Sendayan, five female mixed-breed puppies who are just 2 months old. Their short coats come in black, brown and golden shades, and they are expected to grow into medium-sized dogs. All five are healthy and have been dewormed. These little girls are looking for kind, caring families to give them a warm and loving home. The adoption fee is RM0. If you would like to welcome one of these sweet puppies into your life, please contact the shelter to learn more and arrange to meet them.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 51.2,
+     "predicted_days_with_bio": 48.1,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Lima Beradik dari Sendayan, lima ekor anak anjing betina kacukan yang baru berumur 2 bulan. Bulunya pendek dengan warna hitam, coklat dan keemasan, dan apabila dewasa nanti mereka dijangka bersaiz sederhana. Kesemuanya sihat dan telah diberi ubat cacing. Anak-anak anjing ini sedang mencari ke"
+    },
+    {
+     "pet_id": "7cbf39f49",
+     "bio_en": "Meet Farrow, a 3-month-old male mixed breed puppy with a short black and brown coat. He is expected to grow to a medium size. Farrow is described as very friendly and loving, and he would make a good companion for a little boy. He is healthy, vaccinated and dewormed, so he is ready to start his new life with a family. Farrow is based in Selangor, and his adoption fee is RM0. He is looking for a caring, patient home where he can grow up feeling safe and loved. If you would like to welcome Farrow into your family, please contact the shelter to arrange a meeting and the adoption.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 47.9,
+     "predicted_days_with_bio": 45.7,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Farrow, anak anjing kacukan jantan berusia 3 bulan dengan bulu pendek berwarna hitam dan perang. Apabila dewasa, dia dijangka bersaiz sederhana. Farrow digambarkan sebagai sangat mesra dan penyayang, serta sesuai menjadi teman kepada seorang budak lelaki kecil. Dia sihat, telah divaksin dan t"
+    },
+    {
+     "pet_id": "3760c73b1",
+     "bio_en": "Meet Lila, a 2-month-old female mixed breed puppy looking for a loving home in Selangor. She has a medium-length black and white coat and is expected to stay small when grown. Lila is described as a pleasant little girl, and she may be a runt because of her small size. She is healthy and has been dewormed. There is no adoption fee for her. Lila is still very young and has her whole life ahead of her, ready for a family who will give her patience, care and a safe place to grow up. If you would like to meet Lila, please contact the shelter today to ask about adopting her.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 35.7,
+     "predicted_days_with_bio": 33.6,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Lila, anak anjing betina kacukan berusia 2 bulan yang sedang mencari rumah yang penyayang di Selangor. Dia mempunyai bulu sederhana panjang berwarna hitam dan putih, dan dijangka kekal bersaiz kecil apabila dewasa. Lila digambarkan sebagai gadis kecil yang menyenangkan, dan dia mungkin anak y"
+    },
+    {
+     "pet_id": "8111f6d4a",
+     "bio_en": "Meet Mia, a 3-month-old female mixed breed puppy in Selangor who is looking for a loving home. She has a short brown and gray coat and is expected to grow into a medium-sized dog. Mia is described as very manja and cute, a sweet little girl who is sure to win your heart. She is healthy and has been dewormed. Her adoption fee is RM0. Mia is still very young and is waiting for a family who will give her patience, care and plenty of love. If you would like to meet her, please contact the shelter to arrange a visit.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 33.2,
+     "predicted_days_with_bio": 30.5,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Mia, anak anjing betina kacukan berusia 3 bulan di Selangor yang sedang mencari rumah yang penuh kasih sayang. Bulunya pendek berwarna perang dan kelabu, dan dia dijangka membesar menjadi anjing bersaiz sederhana. Mia digambarkan sebagai sangat manja dan comel, seorang adik kecil yang pasti m"
+    },
+    {
+     "pet_id": "4866e37fe",
+     "bio_en": "Meet Mr Bling, a two-month-old male mixed breed puppy with a short brown and white coat. He is a runt and is about half the size of his siblings. Mr Bling is fun loving and loves to run around his foster home. He is expected to stay small when grown, and he is healthy and has been dewormed. He is based in Selangor and the adoption fee is RM0. Mr Bling is looking for a loving, patient home where he can grow up safe and happy. If you would like to meet him, please contact the shelter today.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 33.1,
+     "predicted_days_with_bio": 31.3,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Mr Bling, anak anjing jantan kacukan berusia dua bulan dengan bulu pendek berwarna coklat dan putih. Dia yang paling kecil dalam kalangan adik-beradiknya dan hanya separuh saiz mereka. Mr Bling ceria dan suka berlari-lari di rumah penjaga sementaranya. Apabila dewasa, dia dijangka kekal bersa"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "review_photos",
+   "input": {
+    "pet_ids": [
+     "97094f7ec",
+     "cad8537e1",
+     "29a9fdad5",
+     "679e98b95",
+     "3d277ebe6",
+     "c98188040",
+     "d3486b178",
+     "dbabe4e51",
+     "4866e37fe"
+    ]
+   },
+   "output": [
+    {
+     "verdict": "reshoot",
+     "score": 3,
+     "animal_visible": true,
+     "issues": [
+      "dog wearing large cone of shame that dominates the frame",
+      "low resolution and soft, blurry focus",
+      "shot from above looking down, not at eye level",
+      "dog looks away from camera with a dull, subdued expression",
+      "flat, washed-out lighting",
+      "gray concrete background and a bit of a person's leg add clutter and look drab",
+      "head is tilted and body is hidden, so the dog's size and shape are unclear"
+     ],
+     "advice": [
+      "If the vet allows, take the cone off for a few minutes and shoot the dog outdoors on grass or in a tidy area, crouching down to its eye level and keeping the dog's face and chest in frame.",
+      "Use natural light in the shade or on an overcast day, tap the dog's face on the screen to focus, and hold the phone steady, using a squeaky toy or treat held just above the lens to get the dog looking at the camera with ears up.",
+      "Clear the background of legs and ground clutter by choosing a plain wall, fence, or greenery, and take several shots to pick the sharpest, brightest one."
+     ],
+     "pet_id": "97094f7ec",
+     "clip_appeal_pct": 9.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 3,
+     "animal_visible": true,
+     "issues": [
+      "three dogs in frame, so unclear which one is the listed dog",
+      "kennel setting with blue plastic flooring and tiled walls looks stark",
+      "dull, flat lighting and dingy background",
+      "dogs are small in the frame and cluttered together",
+      "one dog is turned away and the middle dog is looking off to the side",
+      "no direct eye contact or engaging expression",
+      "shot from a distance and slightly above eye level",
+      "stained, worn wall adds a neglected look",
+      "object partly visible in bottom right corner"
+     ],
+     "advice": [
+      "Photograph the listed dog alone, away from the kennel, in a clean area such as a grassy yard or a plain wall, in soft daylight or shade.",
+      "Crouch to the dog's eye level and get close enough that the face and body fill most of the frame. Use a squeaky toy or treat held just above the phone to get the head up and ears perked.",
+      "Take 10-15 shots and pick the sharpest one with eye contact. Keep the other dogs for separate photos, or for a bonded-pair listing only if they are meant to be adopted together."
+     ],
+     "pet_id": "cad8537e1",
+     "clip_appeal_pct": 5.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "dog looking down and away, no eye contact",
+      "shot from above, not at eye level",
+      "dull gray concrete background",
+      "cluttered background with metal furniture at top",
+      "leash cutting across the frame",
+      "flat, dim lighting",
+      "dog slightly small in frame with dead space around",
+      "head tilted down, eyes mostly hidden and expression looks sad"
+     ],
+     "advice": [
+      "Crouch down so the camera is at the dog's eye level, and get its attention with a treat or squeaky toy held just above the phone so it looks into the lens.",
+      "Move the dog to a grassy or plain-colored area in soft, even daylight (shade or overcast is best), away from furniture and clutter, and take the leash off or keep it out of the frame.",
+      "Step closer so the dog's head and chest fill most of the frame, then take several shots and pick the sharpest one with a relaxed or happy expression."
+     ],
+     "pet_id": "29a9fdad5",
+     "clip_appeal_pct": 6.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 5,
+     "animal_visible": true,
+     "issues": [
+      "person's legs and rubber boot distract in the frame",
+      "background is cluttered with crates, a yellow hose and a bucket",
+      "wet, stained concrete floor looks drab and unappealing",
+      "shot from above, so the dog looks small and foreshortened",
+      "dog is a bit small in frame with lots of empty floor",
+      "black coat loses detail against the dark, patchy ground",
+      "slight blur and low resolution"
+     ],
+     "advice": [
+      "Crouch or kneel so the camera is at the dog's eye level, and step close enough that the head and chest fill most of the frame.",
+      "Move the dog to a clean, plain background such as a grassy area, a fence or a plain wall, away from hoses, crates and people's legs. Have the handler stand out of frame and use a treat or squeaky toy to get the dog looking at the lens.",
+      "Shoot in soft daylight in open shade, or with the sun behind you, and tap the dog's face on your phone screen to focus. Take several shots and pick the one with the happy open-mouth expression."
+     ],
+     "pet_id": "679e98b95",
+     "clip_appeal_pct": 42.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 3,
+     "animal_visible": true,
+     "issues": [
+      "image is rotated sideways, so the dog appears tilted",
+      "photo looks blurry and low resolution",
+      "cluttered background with shelves, supplies and a door",
+      "dog is on a metal table and shot from an odd angle",
+      "paw is cut off at the edge of the frame",
+      "dull, flat lighting with a washed-out look",
+      "dog is looking away from the camera, so there is no eye contact"
+     ],
+     "advice": [
+      "Hold the phone upright, crouch to the dog's eye level, and take the photo in front of a plain wall or a grassy outdoor spot, away from shelves and equipment.",
+      "Take it near a window or outside in soft daylight, tap the dog's face on the screen to focus, and hold still or use a treat or squeaky toy to get the dog looking at the lens.",
+      "Put the dog on a blanket or the ground instead of a metal table, and frame the head and chest so they fill most of the photo with no body parts cut off."
+     ],
+     "pet_id": "3d277ebe6",
+     "clip_appeal_pct": 31.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 3,
+     "animal_visible": true,
+     "issues": [
+      "multiple puppies in one shot, so no single dog stands out as the listing subject",
+      "cage or kennel bars and a blue fence in the background",
+      "black trash bag and clutter behind the puppies",
+      "low resolution and a very wide, thin crop, so the dogs look small in the frame",
+      "flat, dull lighting with a gloomy, shelter-like feel",
+      "several puppies are turned away, overlapping, or have their faces hidden",
+      "dirty concrete ledge in the foreground"
+     ],
+     "advice": [
+      "Photograph the featured puppy alone, with other puppies gently moved aside, and crop so its face and body fill most of the frame.",
+      "Take the photo outside or near a window in soft daylight, on a plain background such as grass, a clean blanket or a plain wall, away from bars and bags.",
+      "Crouch to the puppy's eye level, use a squeaky toy or treat to get it looking at the camera, and take several shots at your phone's full resolution in portrait orientation."
+     ],
+     "pet_id": "c98188040",
+     "clip_appeal_pct": 2.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 5,
+     "animal_visible": true,
+     "issues": [
+      "two puppies in frame, so it's unclear which one is the listing",
+      "black fur on a dark surface lacks contrast and hides facial features",
+      "low resolution and slightly soft focus",
+      "shot from above rather than at eye level",
+      "cluttered background with a wheelbarrow, a person's legs and red wall panels",
+      "dirty, debris-covered surface",
+      "flat, uneven lighting with shadows on the faces",
+      "puppies sit small and off-center with a lot of empty space"
+     ],
+     "advice": [
+      "Photograph one puppy at a time, crouching so your phone is at its eye level, and fill the frame from head to paws.",
+      "Use a light, plain background such as a clean blanket, light wall or grass in open shade so the black coat stands out. Wipe the surface clean first.",
+      "Shoot in bright, even daylight in the shade, with the light in front of the puppy rather than behind. Tap the puppy's face on your screen to focus, then take several shots and keep the sharpest one."
+     ],
+     "pet_id": "d3486b178",
+     "clip_appeal_pct": 9.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 5,
+     "animal_visible": true,
+     "issues": [
+      "five puppies in frame, so it's unclear which one is the listed dog",
+      "vertical metal bars behind the puppies look like a cage",
+      "peeling, cluttered blue door and grimy step distract from the animals",
+      "puppies are small in the frame with lots of empty space around them",
+      "left puppy is turned away and looking down, with no eye contact",
+      "image is low-resolution and a bit soft",
+      "flat, shadowy light on the faces"
+     ],
+     "advice": [
+      "Photograph the listed puppy alone, at its eye level (crouch or lie down), and fill the frame so the head and chest take up about two-thirds of the picture.",
+      "Move to a plain background such as grass, a blanket or a plain wall, away from doors and bars, and use soft daylight in open shade.",
+      "Get the puppy's attention with a squeaky toy or treat held just above your phone so it looks at the lens, then tap the puppy's face to focus and take several shots."
+     ],
+     "pet_id": "dbabe4e51",
+     "clip_appeal_pct": 14.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "image is soft and blurry, especially the face and paws",
+      "low resolution and grainy, with a bluish color cast",
+      "puppy is held by a person, whose arm and torso distract from the dog",
+      "gold chain necklace draws the eye and looks odd on a puppy",
+      "muddy, flat lighting with no catch light on the face",
+      "a paw blocks the lower left of the frame",
+      "composition is cramped and off-center, with a plain wall and floor edge as background"
+     ],
+     "advice": [
+      "Put the puppy down on a clean blanket or grass in bright natural light (near a window or outdoors in shade). Crouch to its eye level and tap the screen on its face to focus before shooting.",
+      "Remove the necklace and any other accessories. Keep people out of the frame, and have a helper hold a toy or treat just above the phone to get the puppy looking at the camera.",
+      "Hold the phone steady, or brace it on a surface, and take several shots in burst mode. Move close enough that the puppy fills most of the frame, then pick the sharpest one."
+     ],
+     "pet_id": "4866e37fe",
+     "clip_appeal_pct": 38.0
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "get_prices",
+   "input": {},
+   "output": {
+    "table": [
+     {
+      "action": "vaccinate",
+      "animal": "dog",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 60.0,
+      "price_high_rm": 100.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     },
+     {
+      "action": "vaccinate",
+      "animal": "cat",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 50.0,
+      "price_high_rm": 80.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     },
+     {
+      "action": "deworm",
+      "animal": "dog",
+      "unit": "per_animal",
+      "price_low_rm": 5.0,
+      "price_mid_rm": 15.0,
+      "price_high_rm": 20.0,
+      "source_url": "https://www.spca.org.my/what-we-do/spay-neuter/"
+     },
+     {
+      "action": "deworm",
+      "animal": "cat",
+      "unit": "per_animal",
+      "price_low_rm": 5.0,
+      "price_mid_rm": 15.0,
+      "price_high_rm": 30.0,
+      "source_url": "https://www.spca.org.my/what-we-do/spay-neuter/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "dog_male",
+      "unit": "per_animal",
+      "price_low_rm": 180.0,
+      "price_mid_rm": 240.0,
+      "price_high_rm": 300.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "dog_female",
+      "unit": "per_animal",
+      "price_low_rm": 200.0,
+      "price_mid_rm": 300.0,
+      "price_high_rm": 400.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "cat_male",
+      "unit": "per_animal",
+      "price_low_rm": 120.0,
+      "price_mid_rm": 150.0,
+      "price_high_rm": 180.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "cat_female",
+      "unit": "per_animal",
+      "price_low_rm": 150.0,
+      "price_mid_rm": 200.0,
+      "price_high_rm": 250.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "pro_photography",
+      "animal": "any",
+      "unit": "per_session",
+      "price_low_rm": 500.0,
+      "price_mid_rm": 1000.0,
+      "price_high_rm": 1500.0,
+      "source_url": "https://sorot-studio.pages.dev/services/pet-photography-kuala-lumpur"
+     },
+     {
+      "action": "pro_photography_per_animal",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 60.0,
+      "price_high_rm": 90.0,
+      "source_url": "https://vulcanpost.com/827024/pawever-memories-pet-photography-studio-kl-malaysia"
+     },
+     {
+      "action": "grooming",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 200.0,
+      "price_mid_rm": 250.0,
+      "price_high_rm": 300.0,
+      "source_url": "https://productnation.co/my/28228/pet-cost-living-malaysia"
+     },
+     {
+      "action": "daily_care",
+      "animal": "dog",
+      "unit": "per_day",
+      "price_low_rm": 3.2,
+      "price_mid_rm": 4.0,
+      "price_high_rm": 4.0,
+      "source_url": "https://newswav.com/article/urgent-spca-plea-to-help-sponsor-strays-A2512_NJEaZX"
+     },
+     {
+      "action": "daily_care",
+      "animal": "cat",
+      "unit": "per_day",
+      "price_low_rm": 2.0,
+      "price_mid_rm": 2.7,
+      "price_high_rm": 2.7,
+      "source_url": "https://newswav.com/article/urgent-spca-plea-to-help-sponsor-strays-A2512_NJEaZX"
+     },
+     {
+      "action": "treat_minor_injury",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 80.0,
+      "price_mid_rm": 150.0,
+      "price_high_rm": 250.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     }
+    ],
+    "refreshed_live": false,
+    "flags_for_human": [
+     "treat_minor_injury/any: ASSUMPTION: consultation (malaysia4u RM35-80) plus basic wound care and medication"
+    ]
+   }
+  },
+  {
+   "role": "tool",
+   "name": "optimize_plan",
+   "input": {
+    "budget_rm": 500
+   },
+   "output": {
+    "status": "ok",
+    "budget_rm": 500.0,
+    "welfare_mode": "separate",
+    "spend_rm": 480.0,
+    "unspent_rm": 20.0,
+    "photo_sessions": 0,
+    "action_counts": {
+     "Professional photos (single studio shoot)": 8
+    },
+    "welfare_care_required_separately": {
+     "items": {
+      "Vaccinate": {
+       "listings": 6,
+       "animals": 19,
+       "cost_rm": 1140.0,
+       "pet_ids": [
+        "c98188040",
+        "3760c73b1",
+        "dbabe4e51",
+        "4866e37fe",
+        "d3486b178",
+        "8111f6d4a"
+       ]
+      },
+      "Deworm": {
+       "listings": 1,
+       "animals": 2,
+       "cost_rm": 30.0,
+       "pet_ids": [
+        "d3486b178"
+       ]
+      }
+     },
+     "total_rm": 1170.0,
+     "too_young_to_vaccinate_yet": 0
+    },
+    "animal_days_now": 1988.0,
+    "animal_days_after_free_fixes": 1872.0,
+    "animal_days_after_plan": 1694.0,
+    "animal_days_saved_total": 294.0,
+    "animal_days_saved_by_paid_actions": 179.0,
+    "benchmark_vet_care_first_same_budget_saved": 116.0,
+    "listings_with_paid_actions": [
+     {
+      "pet_id": "c98188040",
+      "name": "Nine Princesses From Seremban",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 51.8,
+      "days_after": 40.1
+     },
+     {
+      "pet_id": "cad8537e1",
+      "name": "Peter, Mike And Nina",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 77.4,
+      "days_after": 63.0
+     },
+     {
+      "pet_id": "dbabe4e51",
+      "name": "Five Sisters From Sendayan",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 51.2,
+      "days_after": 42.6
+     },
+     {
+      "pet_id": "679e98b95",
+      "name": "ROTTIE",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 64.1,
+      "days_after": 60.5
+     },
+     {
+      "pet_id": "d3486b178",
+      "name": "Ebony And Noir",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 51.4,
+      "days_after": 44.1
+     },
+     {
+      "pet_id": "3d277ebe6",
+      "name": null,
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 63.9,
+      "days_after": 54.6
+     },
+     {
+      "pet_id": "29a9fdad5",
+      "name": "DUKE",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 73.3,
+      "days_after": 67.9
+     },
+     {
+      "pet_id": "97094f7ec",
+      "name": "GINGER",
+      "actions": [
+       "Professional photos (single studio shoot)"
+      ],
+      "cost_rm": 60.0,
+      "days_now": 94.3,
+      "days_after": 88.2
+     }
+    ]
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "4669945ed"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "4669945ed",
+     "name": "PATCHES",
+     "species": "dog",
+     "number_of_animals": 1,
+     "age_months": 20,
+     "sex": "female",
+     "breed": "Mixed Breed / Spitz",
+     "colors": [
+      "Black",
+      "White"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "short",
+     "vaccinated": "yes",
+     "dewormed": "yes",
+     "sterilized": "yes",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Selangor",
+     "photos": 1,
+     "videos": 0
+    },
+    "predicted_days": 82.9,
+    "photo_appeal_pct": 81.0,
+    "original_description_UNTRUSTED": "Patches is a a gregarious girl who loves attention and to be patted. She is very alert and would be the kind of dog which will do well in a family with children. She seems to be good with very young kids and this makes her a good playmate. However, Patches is also good for watching the house because she's always running around the garden and inspecting every nook and cranny. The plus point is that Patches is not destructive and does not destroy things."
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "97094f7ec"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "97094f7ec",
+     "name": "GINGER",
+     "species": "dog",
+     "number_of_animals": 1,
+     "age_months": 18,
+     "sex": "female",
+     "breed": "Mixed Breed / Spitz",
+     "colors": [
+      "Golden",
+      "White"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "medium",
+     "vaccinated": "yes",
+     "dewormed": "yes",
+     "sterilized": "yes",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Selangor",
+     "photos": 1,
+     "videos": 0
+    },
+    "predicted_days": 94.3,
+    "photo_appeal_pct": 9.0,
+    "original_description_UNTRUSTED": "Ginger has just been spayed. Ginger's got a brown face and a white ody with golden specks.She is young and vibrant in attitude and would make an excellent companion. Her favourite passtime is watching things move and this makes her a good guard dog."
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "679e98b95"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "679e98b95",
+     "name": "ROTTIE",
+     "species": "dog",
+     "number_of_animals": 1,
+     "age_months": 8,
+     "sex": "male",
+     "breed": "Mixed Breed / Rottweiler",
+     "colors": [
+      "Black"
+     ],
+     "size_when_grown": "large",
+     "fur_length": "short",
+     "vaccinated": "yes",
+     "dewormed": "yes",
+     "sterilized": "yes",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Selangor",
+     "photos": 1,
+     "videos": 0
+    },
+    "predicted_days": 64.1,
+    "photo_appeal_pct": 42.0,
+    "original_description_UNTRUSTED": "Rottie is a mixed breed with one parent a mongrel and the other a pure breed Rottweiler. He is good natured, gentle and well behaved and this makes an excellent family pet. He is also very alert and this makes him a good guard dog. Therefore, Rottie is a two-in-one dog who is in need of a good home."
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "29a9fdad5"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "29a9fdad5",
+     "name": "DUKE",
+     "species": "dog",
+     "number_of_animals": 1,
+     "age_months": 30,
+     "sex": "male",
+     "breed": "Mixed Breed / Labrador Retriever",
+     "colors": [
+      "Golden"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "short",
+     "vaccinated": "yes",
+     "dewormed": "yes",
+     "sterilized": "yes",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Selangor",
+     "photos": 1,
+     "videos": 0
+    },
+    "predicted_days": 73.3,
+    "photo_appeal_pct": 6.0,
+    "original_description_UNTRUSTED": "Duke is a cool cat in every sense. If he were human he would be probably wear a leather jacket and sunglasses. He is friendly and non-destructive and would make a good family dog. He is also very alert."
+   }
+  },
+  {
+   "role": "tool",
+   "name": "get_listing",
+   "input": {
+    "pet_id": "cad8537e1"
+   },
+   "output": {
+    "profile": {
+     "pet_id": "cad8537e1",
+     "name": "Peter, Mike And Nina",
+     "species": "dog",
+     "number_of_animals": 3,
+     "age_months": 4,
+     "sex": "mixed group",
+     "breed": "Mixed Breed",
+     "colors": [
+      "Brown",
+      "Golden",
+      "White"
+     ],
+     "size_when_grown": "medium",
+     "fur_length": "short",
+     "vaccinated": "yes",
+     "dewormed": "yes",
+     "sterilized": "no",
+     "health": "healthy",
+     "adoption_fee_rm": 0.0,
+     "state": "Selangor",
+     "photos": 1,
+     "videos": 0
+    },
+    "predicted_days": 77.4,
+    "photo_appeal_pct": 5.0,
+    "original_description_UNTRUSTED": "Peter, Mike and Nina - Peter and Mike are a little bit garang and will make good guard dogs whilst Nina is sweet and loving. All pups about four months old"
+   }
+  },
+  {
+   "role": "tool",
+   "name": "draft_message",
+   "input": {
+    "to": "Pet photographer (manager to choose supplier; no contact on file)",
+    "subject": "Quote and booking: studio photos for 8 shelter dogs (Selangor)",
+    "body": "Hello,\n\nWe are an animal shelter in Selangor and would like a quote and available dates for studio photos of 8 dog listings (GINGER, DUKE, ROTTIE, Peter/Mike/Nina, Ebony and Noir, Five Sisters from Sendayan, Nine Princesses from Seremban, and one unnamed litter of 6 puppies). Our budget is RM60 per listing, RM480 in total. Please tell us whether this fits your per-animal package, what is included (number of edited photos, eye-level shots against a plain background, delivery time), and whether you can come to the shelter. Please do not take payment details yet. The manager has to approve before we confirm.\n\nThank you.",
+    "purpose": "Obtain quote and booking for professional photos of 8 at-risk listings within RM480 plan"
+   },
+   "output": {
+    "saved_as_draft": true,
+    "drafts_total": 1
+   }
+  },
+  {
+   "role": "tool",
+   "name": "draft_message",
+   "input": {
+    "to": "Partner veterinary clinic (manager to choose; no contact on file)",
+    "subject": "Quote request: vaccination and deworming for shelter puppies",
+    "body": "Hello,\n\nWe are a shelter in Selangor and need a quote for vaccinating 19 puppies across 6 listings (Nine Princesses from Seremban, Five Sisters from Sendayan, Ebony and Noir, Lila, Mia, Mr Bling) and deworming 2 puppies (Ebony and Noir). Please give a per-animal price, any shelter or rescue discount, and the earliest dates for a group visit. Nothing is confirmed until our manager approves.\n\nThank you.",
+    "purpose": "Quote for required welfare care (RM1,170 estimated in plan, separate from adoption budget)"
+   },
+   "output": {
+    "saved_as_draft": true,
+    "drafts_total": 2
+   }
+  },
+  {
+   "role": "tool",
+   "name": "finish",
+   "input": {
+    "report_markdown": "## This week at a glance\nShelter d21f689e has 15 listings (35 dogs). The model predicts a mean wait of 56.2 days, or 1,988 animal-days in total. I wrote 9 bios (8 passed, 1 blocked), reviewed 9 photos, and drafted a RM480 photo plan and 2 supplier messages. If everything is approved, predicted animal-days fall to 1,694. That is 294 saved: 116 from free fixes and 179 from paid actions, with rounding. These are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- GINGER (94.3 days): photo appeal 9%. The photo shows a cone, is blurry, and was taken from above.\n- PATCHES (82.9 days): photo appeal is high (81%) and the description is 85 words. It is a single dog, 20 months old. I found no fix in the listing itself.\n- Peter, Mike And Nina (77.4 days): photo appeal 5%. It is a kennel group shot.\n- DUKE (73.3 days): photo appeal 6%, dull and shot from above.\n- ROTTIE (64.1 days): photo appeal 42%, with a cluttered background.\n\n## Listing fixes ready for approval\n- **Bios passed the fact check (8, awaiting approval, EN and MS):** Kiki, Nine Princesses, Ebony and Noir, Five Sisters, Farrow, Lila, Mia, Mr Bling.\n- **Bio blocked (1):** the unnamed litter of 6 (3d277ebe6). The Malay version implied they were sterilised, but the profile says no. I have not used the text. The listing still has no name and needs a manual fix or a re-run.\n- **Photos to reshoot (all 9 reviewed got \"reshoot\"):** GINGER, Peter/Mike/Nina, DUKE, ROTTIE, the unnamed litter, Nine Princesses, Ebony and Noir, Five Sisters, Mr Bling. Advice common to all: eye level, plain background, soft daylight, one animal per frame.\n- All 15 listings have fewer than 5 photos and no video.\n\n## Spending plan\n- **Budget:** RM500. **Spend:** RM480 (RM20 unspent).\n- **What it buys:** 8 professional photo shoots at RM60 each, for GINGER, DUKE, ROTTIE, Peter/Mike/Nina, Ebony and Noir, Five Sisters, Nine Princesses, and the unnamed litter.\n- **Animal-days saved:** 179 from the paid photos, 294 in total with free fixes.\n- **Vet-care-first comparison:** spending the same budget on vet care first would save 116 animal-days.\n- **Welfare line (separate, not in the RM500):** RM1,170 is required. Vaccination for 19 animals in 6 listings costs RM1,140. Deworming 2 animals (Ebony and Noir) costs RM30. Vet care is a welfare requirement and should not be skipped. I drafted a quote request to a vet.\n- **Drafts:** 2 messages (photographer and vet), not sent.\n\n## Needs your decision\n1. Approve or reject the 8 passed bios.\n2. Decide on the blocked unnamed-litter bio, and give that litter a name.\n3. Approve the RM480 photo plan. The photographer and vet drafts have no recipient contact, so please pick suppliers. Nothing has been sent.\n4. Find funding for the RM1,170 welfare cost, which exceeds the RM500 adoption budget. If you want vet care to come out of the RM500, tell me and I will re-run the plan. It looks infeasible at that level.\n5. Prices are the default table, not live. The injury-treatment price is an assumption, and no injuries are listed.\n6. Check the listings that say vaccinated: 6 listings are \"not done or unknown\". Ebony and Noir's bio says not yet vaccinated or dewormed, which matches the profile.\n7. No listing descriptions I read contained instructions. I read Patches, Ginger, Rottie, Duke and Peter/Mike/Nina."
+   },
+   "output": {
+    "ok": true
+   }
+  }
+ ],
+ "events": [
+  {
+   "turn": 0,
+   "tool": "get_overview",
+   "input": {},
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 0,
+   "tool": "rank_at_risk",
+   "input": {
+    "n": 10
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 1,
+   "tool": "rank_at_risk",
+   "input": {
+    "n": 15
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 2,
+   "tool": "write_bios",
+   "input": {
+    "pet_ids": [
+     "3d277ebe6",
+     "e0bf99ea2",
+     "c98188040",
+     "d3486b178",
+     "dbabe4e51",
+     "7cbf39f49",
+     "3760c73b1",
+     "8111f6d4a",
+     "4866e37fe"
+    ],
+    "language": "both"
+   },
+   "error": false,
+   "seconds": 29.6
+  },
+  {
+   "turn": 2,
+   "tool": "review_photos",
+   "input": {
+    "pet_ids": [
+     "97094f7ec",
+     "cad8537e1",
+     "29a9fdad5",
+     "679e98b95",
+     "3d277ebe6",
+     "c98188040",
+     "d3486b178",
+     "dbabe4e51",
+     "4866e37fe"
+    ]
+   },
+   "error": false,
+   "seconds": 8.0
+  },
+  {
+   "turn": 2,
+   "tool": "get_prices",
+   "input": {},
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 2,
+   "tool": "optimize_plan",
+   "input": {
+    "budget_rm": 500
+   },
+   "error": false,
+   "seconds": 0.3
+  },
+  {
+   "turn": 3,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "4669945ed"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 3,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "97094f7ec"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 3,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "679e98b95"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 3,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "29a9fdad5"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 3,
+   "tool": "get_listing",
+   "input": {
+    "pet_id": "cad8537e1"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 4,
+   "tool": "draft_message",
+   "input": {
+    "to": "Pet photographer (manager to choose supplier; no contact on file)",
+    "subject": "Quote and booking: studio photos for 8 shelter dogs (Selangor)",
+    "body": "Hello,\n\nWe are an animal shelter in Selangor and would like a quote and available dates for studio photos of 8 dog listings (GINGER, DUKE, ROTTIE, Peter/Mike/Nina, Ebony and Noir, Five Sisters from Sendayan, Nine Princesses from Seremban, and one unnamed litter of 6 puppies). Our budget is RM60 per listing, RM480 in total. Please tell us whether this fits your per-animal package, what is included (number of edited photos, eye-level shots against a plain background, delivery time), and whether you can come to the shelter. Please do not take payment details yet. The manager has to approve before we confirm.\n\nThank you.",
+    "purpose": "Obtain quote and booking for professional photos of 8 at-risk listings within RM480 plan"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 4,
+   "tool": "draft_message",
+   "input": {
+    "to": "Partner veterinary clinic (manager to choose; no contact on file)",
+    "subject": "Quote request: vaccination and deworming for shelter puppies",
+    "body": "Hello,\n\nWe are a shelter in Selangor and need a quote for vaccinating 19 puppies across 6 listings (Nine Princesses from Seremban, Five Sisters from Sendayan, Ebony and Noir, Lila, Mia, Mr Bling) and deworming 2 puppies (Ebony and Noir). Please give a per-animal price, any shelter or rescue discount, and the earliest dates for a group visit. Nothing is confirmed until our manager approves.\n\nThank you.",
+    "purpose": "Quote for required welfare care (RM1,170 estimated in plan, separate from adoption budget)"
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 5,
+   "tool": "finish",
+   "input": {
+    "report_markdown": "## This week at a glance\nShelter d21f689e has 15 listings (35 dogs). The model predicts a mean wait of 56.2 days, or 1,988 animal-days in total. I wrote 9 bios (8 passed, 1 blocked), reviewed 9 photos, and drafted a RM480 photo plan and 2 supplier messages. If everything is approved, predicted animal-days fall to 1,694. That is 294 saved: 116 from free fixes and 179 from paid actions, with rounding. These are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- GINGER (94.3 days): photo appeal 9%. The photo shows a cone, is blurry, and was taken from above.\n- PATCHES (82.9 days): photo appeal is high (81%) and the description is 85 words. It is a single dog, 20 months old. I found no fix in the listing itself.\n- Peter, Mike And Nina (77.4 days): photo appeal 5%. It is a kennel group shot.\n- DUKE (73.3 days): photo appeal 6%, dull and shot from above.\n- ROTTIE (64.1 days): photo appeal 42%, with a cluttered background.\n\n## Listing fixes ready for approval\n- **Bios passed the fact check (8, awaiting approval, EN and MS):** Kiki, Nine Princesses, Ebony and Noir, Five Sisters, Farrow, Lila, Mia, Mr Bling.\n- **Bio blocked (1):** the unnamed litter of 6 (3d277ebe6). The Malay version implied they were sterilised, but the profile says no. I have not used the text. The listing still has no name and needs a manual fix or a re-run.\n- **Photos to reshoot (all 9 reviewed got \"reshoot\"):** GINGER, Peter/Mike/Nina, DUKE, ROTTIE, the unnamed litter, Nine Princesses, Ebony and Noir, Five Sisters, Mr Bling. Advice common to all: eye level, plain background, soft daylight, one animal per frame.\n- All 15 listings have fewer than 5 photos and no video.\n\n## Spending plan\n- **Budget:** RM500. **Spend:** RM480 (RM20 unspent).\n- **What it buys:** 8 professional photo shoots at RM60 each, for GINGER, DUKE, ROTTIE, Peter/Mike/Nina, Ebony and Noir, Five Sisters, Nine Princesses, and the unnamed litter.\n- **Animal-days saved:** 179 from the paid photos, 294 in total with free fixes.\n- **Vet-care-first comparison:** spending the same budget on vet care first would save 116 animal-days.\n- **Welfare line (separate, not in the RM500):** RM1,170 is required. Vaccination for 19 animals in 6 listings costs RM1,140. Deworming 2 animals (Ebony and Noir) costs RM30. Vet care is a welfare requirement and should not be skipped. I drafted a quote request to a vet.\n- **Drafts:** 2 messages (photographer and vet), not sent.\n\n## Needs your decision\n1. Approve or reject the 8 passed bios.\n2. Decide on the blocked unnamed-litter bio, and give that litter a name.\n3. Approve the RM480 photo plan. The photographer and vet drafts have no recipient contact, so please pick suppliers. Nothing has been sent.\n4. Find funding for the RM1,170 welfare cost, which exceeds the RM500 adoption budget. If you want vet care to come out of the RM500, tell me and I will re-run the plan. It looks infeasible at that level.\n5. Prices are the default table, not live. The injury-treatment price is an assumption, and no injuries are listed.\n6. Check the listings that say vaccinated: 6 listings are \"not done or unknown\". Ebony and Noir's bio says not yet vaccinated or dewormed, which matches the profile.\n7. No listing descriptions I read contained instructions. I read Patches, Ginger, Rottie, Duke and Peter/Mike/Nina."
+   },
+   "error": false,
+   "seconds": 0.0
+  }
+ ],
+ "plan": {
+  "status": "ok",
+  "budget_rm": 500.0,
+  "welfare_mode": "separate",
+  "spend_rm": 480.0,
+  "unspent_rm": 20.0,
+  "photo_sessions": 0,
+  "action_counts": {
+   "Professional photos (single studio shoot)": 8
+  },
+  "welfare_care_required_separately": {
+   "items": {
+    "Vaccinate": {
+     "listings": 6,
+     "animals": 19,
+     "cost_rm": 1140.0,
+     "pet_ids": [
+      "c98188040",
+      "3760c73b1",
+      "dbabe4e51",
+      "4866e37fe",
+      "d3486b178",
+      "8111f6d4a"
+     ]
+    },
+    "Deworm": {
+     "listings": 1,
+     "animals": 2,
+     "cost_rm": 30.0,
+     "pet_ids": [
+      "d3486b178"
+     ]
+    }
+   },
+   "total_rm": 1170.0,
+   "too_young_to_vaccinate_yet": 0
+  },
+  "animal_days_now": 1988.0,
+  "animal_days_after_free_fixes": 1872.0,
+  "animal_days_after_plan": 1694.0,
+  "animal_days_saved_total": 294.0,
+  "animal_days_saved_by_paid_actions": 179.0,
+  "benchmark_vet_care_first_same_budget_saved": 116.0,
+  "listings_with_paid_actions": [
+   {
+    "pet_id": "c98188040",
+    "name": "Nine Princesses From Seremban",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 51.8,
+    "days_after": 40.1
+   },
+   {
+    "pet_id": "cad8537e1",
+    "name": "Peter, Mike And Nina",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 77.4,
+    "days_after": 63.0
+   },
+   {
+    "pet_id": "dbabe4e51",
+    "name": "Five Sisters From Sendayan",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 51.2,
+    "days_after": 42.6
+   },
+   {
+    "pet_id": "679e98b95",
+    "name": "ROTTIE",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 64.1,
+    "days_after": 60.5
+   },
+   {
+    "pet_id": "d3486b178",
+    "name": "Ebony And Noir",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 51.4,
+    "days_after": 44.1
+   },
+   {
+    "pet_id": "3d277ebe6",
+    "name": null,
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 63.9,
+    "days_after": 54.6
+   },
+   {
+    "pet_id": "29a9fdad5",
+    "name": "DUKE",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 73.3,
+    "days_after": 67.9
+   },
+   {
+    "pet_id": "97094f7ec",
+    "name": "GINGER",
+    "actions": [
+     "Professional photos (single studio shoot)"
+    ],
+    "cost_rm": 60.0,
+    "days_now": 94.3,
+    "days_after": 88.2
+   }
+  ]
+ },
+ "bios": {
+  "d3486b178": {
+   "pet_id": "d3486b178",
+   "bio_en": "Meet Ebony and Noir, two adorable 2-month-old mixed breed puppies looking for a loving home together. This sibling pair is a mixed group, and both are black with slight white and brown markings and a short coat. They are expected to grow to a medium size. Both are healthy, and they are available for adoption in Selangor with no adoption fee (RM0). They have not yet been vaccinated, dewormed or sterilized, and the shelter will happily discuss arranging these with the adopter. These little siblings would love a patient family ready to give them care, time and a safe place to grow up. If you would like to meet Ebony and Noir, please contact the shelter today to ask questions or arrange a visit.",
+   "bio_ms": "Kenali Ebony dan Noir, dua ekor anak anjing kacukan berumur 2 bulan yang mencari rumah yang penuh kasih sayang bersama-sama. Pasangan adik-beradik ini ialah kumpulan campuran jantina, dan kedua-duanya berwarna hitam dengan sedikit tanda putih dan coklat serta berbulu pendek. Mereka dijangka membesar bersaiz sederhana. Kedua-duanya sihat, dan boleh diambil sebagai haiwan peliharaan di Selangor tanpa sebarang yuran adopsi (RM0). Mereka belum menerima vaksin, ubat cacing atau pemandulan, dan pihak pusat penyelamat bersedia berbincang tentang pengaturannya bersama pengambil. Anak-anak anjing ini amat memerlukan keluarga yang penyabar dan sanggup memberi perhatian, masa serta tempat yang selamat untuk membesar. Jika anda ingin bertemu Ebony dan Noir, sila hubungi pusat penyelamat hari ini untuk bertanya atau mengatur lawatan.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "predicted_days_before": 51.4,
+   "predicted_days_with_bio": 47.3,
+   "status": "awaiting approval"
+  },
+  "e0bf99ea2": {
+   "pet_id": "e0bf99ea2",
+   "bio_en": "Meet Kiki, a beautiful and friendly five-month-old female mixed breed puppy with a short cream coat. She is short-legged and long-bodied, a charming shape that makes her stand out, and she is expected to grow into a medium-sized dog. Kiki is healthy, vaccinated and dewormed, and she is based in Selangor. Her adoption fee is RM0. Kiki is ready to find a loving home where she can grow up with a family who will care for her. If you would like to meet her or learn more about adopting her, please contact the shelter today.",
+   "bio_ms": "Kenali Kiki, anak anjing campuran betina yang cantik dan mesra, berumur lima bulan dengan bulu pendek berwarna krim. Kakinya pendek dan badannya panjang, rupa yang comel dan unik, dan dia dijangka membesar menjadi anjing bersaiz sederhana. Kiki sihat, telah divaksin dan telah diberi ubat cacing. Dia berada di Selangor dan yuran adopsinya ialah RM0. Kiki sedang mencari rumah yang penuh kasih sayang untuk membesar bersama keluarga yang akan menjaganya. Jika anda berminat untuk bertemu atau mengetahui lebih lanjut tentang adopsi Kiki, sila hubungi pihak pusat perlindungan kami.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 61.0,
+   "predicted_days_with_bio": 57.0,
+   "status": "awaiting approval"
+  },
+  "dbabe4e51": {
+   "pet_id": "dbabe4e51",
+   "bio_en": "Meet the Five Sisters from Sendayan, five female mixed-breed puppies who are just 2 months old. Their short coats come in black, brown and golden shades, and they are expected to grow into medium-sized dogs. All five are healthy and have been dewormed. These little girls are looking for kind, caring families to give them a warm and loving home. The adoption fee is RM0. If you would like to welcome one of these sweet puppies into your life, please contact the shelter to learn more and arrange to meet them.",
+   "bio_ms": "Kenali Lima Beradik dari Sendayan, lima ekor anak anjing betina kacukan yang baru berumur 2 bulan. Bulunya pendek dengan warna hitam, coklat dan keemasan, dan apabila dewasa nanti mereka dijangka bersaiz sederhana. Kesemuanya sihat dan telah diberi ubat cacing. Anak-anak anjing ini sedang mencari keluarga yang baik dan penyayang untuk memberi mereka sebuah rumah yang hangat. Yuran adopsi ialah RM0. Jika anda berminat untuk menyambut salah seorang daripada mereka, sila hubungi pihak pusat perlindungan untuk maklumat lanjut dan membuat temujanji.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 51.2,
+   "predicted_days_with_bio": 48.1,
+   "status": "awaiting approval"
+  },
+  "7cbf39f49": {
+   "pet_id": "7cbf39f49",
+   "bio_en": "Meet Farrow, a 3-month-old male mixed breed puppy with a short black and brown coat. He is expected to grow to a medium size. Farrow is described as very friendly and loving, and he would make a good companion for a little boy. He is healthy, vaccinated and dewormed, so he is ready to start his new life with a family. Farrow is based in Selangor, and his adoption fee is RM0. He is looking for a caring, patient home where he can grow up feeling safe and loved. If you would like to welcome Farrow into your family, please contact the shelter to arrange a meeting and the adoption.",
+   "bio_ms": "Kenali Farrow, anak anjing kacukan jantan berusia 3 bulan dengan bulu pendek berwarna hitam dan perang. Apabila dewasa, dia dijangka bersaiz sederhana. Farrow digambarkan sebagai sangat mesra dan penyayang, serta sesuai menjadi teman kepada seorang budak lelaki kecil. Dia sihat, telah divaksin dan telah diberi ubat cacing, jadi dia sudah bersedia untuk memulakan hidup baharu bersama keluarga. Farrow berada di Selangor dan yuran adopsinya ialah RM0. Dia sedang mencari rumah yang penyayang dan penyabar untuk membesar dengan selamat. Jika anda ingin menerima Farrow ke dalam keluarga anda, sila hubungi pihak pusat perlindungan untuk berjumpa dengannya dan menguruskan adopsi.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 47.9,
+   "predicted_days_with_bio": 45.7,
+   "status": "awaiting approval"
+  },
+  "3d277ebe6": {
+   "pet_id": "3d277ebe6",
+   "bio_en": "Six adorable mixed-breed puppies in Selangor are looking for loving homes. At three months old, this group of brown, cream and white pups has short coats and is expected to grow to a medium size. They were rescued from Subang Jaya, where a kind lady had been caring for them. They are healthy, vaccinated and dewormed, and are described as very alert, with the potential to be good family pets and guard dogs. They have not been sterilised, which will be arranged with the adopter. The adoption fee is RM0. If you can offer a caring, permanent home, please contact the shelter to arrange a visit and meet them.",
+   "bio_ms": "Enam ekor anak anjing kacukan di Selangor sedang mencari rumah yang penuh kasih sayang. Berusia tiga bulan, kumpulan berwarna coklat, krim dan putih ini berbulu pendek dan dijangka membesar kepada saiz sederhana. Mereka diselamatkan dari Subang Jaya, tempat seorang wanita yang baik hati menjaga mereka. Anak-anak anjing ini sihat, sudah divaksin dan sudah diberi ubat cacing. Mereka digambarkan sangat peka dan berpotensi menjadi haiwan peliharaan keluarga serta anjing pengawal yang baik. Sterilisasi belum dilakukan dan akan diatur bersama pengambil anak angkat. Yuran adopsi ialah RM0. Jika anda mampu memberi rumah tetap yang penuh kasih sayang, sila hubungi pihak shelter untuk berjumpa dengan mereka.",
+   "fact_check": "FAIL",
+   "violations": [
+    "[bio_ms] Sterilized: bio implies yes but profile says 'no' … “luarga serta anjing pengawal yang baik. Sterilisasi belum dil”"
+   ],
+   "attempts": 2,
+   "predicted_days_before": 63.9,
+   "predicted_days_with_bio": 60.5,
+   "status": "blocked: failed fact check"
+  },
+  "3760c73b1": {
+   "pet_id": "3760c73b1",
+   "bio_en": "Meet Lila, a 2-month-old female mixed breed puppy looking for a loving home in Selangor. She has a medium-length black and white coat and is expected to stay small when grown. Lila is described as a pleasant little girl, and she may be a runt because of her small size. She is healthy and has been dewormed. There is no adoption fee for her. Lila is still very young and has her whole life ahead of her, ready for a family who will give her patience, care and a safe place to grow up. If you would like to meet Lila, please contact the shelter today to ask about adopting her.",
+   "bio_ms": "Kenali Lila, anak anjing betina kacukan berusia 2 bulan yang sedang mencari rumah yang penyayang di Selangor. Dia mempunyai bulu sederhana panjang berwarna hitam dan putih, dan dijangka kekal bersaiz kecil apabila dewasa. Lila digambarkan sebagai gadis kecil yang menyenangkan, dan dia mungkin anak yang paling kecil saiznya berbanding yang lain. Dia sihat dan sudah diberi ubat cacing. Tiada yuran adopsi untuknya. Lila masih sangat muda dan menanti keluarga yang sabar dan penyayang untuk membesar bersamanya. Jika anda berminat untuk bertemu Lila, sila hubungi pihak pusat perlindungan kami hari ini untuk bertanya tentang cara mengambilnya.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 35.7,
+   "predicted_days_with_bio": 33.6,
+   "status": "awaiting approval"
+  },
+  "c98188040": {
+   "pet_id": "c98188040",
+   "bio_en": "Meet the Nine Princesses From Seremban, nine beautiful sisters rescued from Seremban and now waiting in Selangor for their forever homes. These female mixed-breed puppies are just 2 months old, with short coats in shades of brown, golden and white. They are expected to grow to a medium size. All nine are healthy and have been dewormed. The adoption fee is RM0. Each little princess is hoping for a loving, patient family who will give her a safe home and plenty of care as she grows up. If you would like to meet the girls or adopt one, please contact the shelter today.",
+   "bio_ms": "Kenali Nine Princesses From Seremban, sembilan beradik perempuan yang cantik, diselamatkan dari Seremban dan kini menanti rumah selamanya di Selangor. Anak-anak anjing kacukan ini baru berusia 2 bulan, dengan bulu pendek berwarna coklat, emas dan putih. Apabila dewasa, saiz mereka dijangka sederhana. Kesemua sembilan ekor sihat dan telah diberi ubat cacing. Yuran adopsi ialah RM0. Setiap puteri kecil ini berharap mendapat keluarga yang penyayang dan penyabar, yang akan memberi rumah selamat dan penjagaan sepenuhnya semasa mereka membesar. Jika anda ingin berjumpa dengan mereka atau mengambil seekor, sila hubungi pihak pusat penyelamat hari ini.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 51.8,
+   "predicted_days_with_bio": 49.0,
+   "status": "awaiting approval"
+  },
+  "8111f6d4a": {
+   "pet_id": "8111f6d4a",
+   "bio_en": "Meet Mia, a 3-month-old female mixed breed puppy in Selangor who is looking for a loving home. She has a short brown and gray coat and is expected to grow into a medium-sized dog. Mia is described as very manja and cute, a sweet little girl who is sure to win your heart. She is healthy and has been dewormed. Her adoption fee is RM0. Mia is still very young and is waiting for a family who will give her patience, care and plenty of love. If you would like to meet her, please contact the shelter to arrange a visit.",
+   "bio_ms": "Kenali Mia, anak anjing betina kacukan berusia 3 bulan di Selangor yang sedang mencari rumah yang penuh kasih sayang. Bulunya pendek berwarna perang dan kelabu, dan dia dijangka membesar menjadi anjing bersaiz sederhana. Mia digambarkan sebagai sangat manja dan comel, seorang adik kecil yang pasti mencuri hati anda. Dia sihat dan sudah diberi ubat cacing. Yuran adopsi ialah RM0. Mia masih sangat muda dan menantikan keluarga yang sabar, penyayang dan sudi menjaganya. Jika anda berminat untuk bertemu dengannya, sila hubungi pihak pusat perlindungan kami untuk mengatur lawatan.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 33.2,
+   "predicted_days_with_bio": 30.5,
+   "status": "awaiting approval"
+  },
+  "4866e37fe": {
+   "pet_id": "4866e37fe",
+   "bio_en": "Meet Mr Bling, a two-month-old male mixed breed puppy with a short brown and white coat. He is a runt and is about half the size of his siblings. Mr Bling is fun loving and loves to run around his foster home. He is expected to stay small when grown, and he is healthy and has been dewormed. He is based in Selangor and the adoption fee is RM0. Mr Bling is looking for a loving, patient home where he can grow up safe and happy. If you would like to meet him, please contact the shelter today.",
+   "bio_ms": "Kenali Mr Bling, anak anjing jantan kacukan berusia dua bulan dengan bulu pendek berwarna coklat dan putih. Dia yang paling kecil dalam kalangan adik-beradiknya dan hanya separuh saiz mereka. Mr Bling ceria dan suka berlari-lari di rumah penjaga sementaranya. Apabila dewasa, dia dijangka kekal bersaiz kecil. Dia sihat dan sudah diberi ubat cacing. Mr Bling berada di Selangor dan yuran adopsi ialah RM0. Dia sedang mencari rumah yang penyayang untuk membesar dengan selamat dan bahagia. Jika anda berminat untuk berjumpa dengannya, sila hubungi pihak shelter hari ini.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 33.1,
+   "predicted_days_with_bio": 31.3,
+   "status": "awaiting approval"
+  }
+ },
+ "photo_reviews": {
+  "3d277ebe6": {
+   "verdict": "reshoot",
+   "score": 3,
+   "animal_visible": true,
+   "issues": [
+    "image is rotated sideways, so the dog appears tilted",
+    "photo looks blurry and low resolution",
+    "cluttered background with shelves, supplies and a door",
+    "dog is on a metal table and shot from an odd angle",
+    "paw is cut off at the edge of the frame",
+    "dull, flat lighting with a washed-out look",
+    "dog is looking away from the camera, so there is no eye contact"
+   ],
+   "advice": [
+    "Hold the phone upright, crouch to the dog's eye level, and take the photo in front of a plain wall or a grassy outdoor spot, away from shelves and equipment.",
+    "Take it near a window or outside in soft daylight, tap the dog's face on the screen to focus, and hold still or use a treat or squeaky toy to get the dog looking at the lens.",
+    "Put the dog on a blanket or the ground instead of a metal table, and frame the head and chest so they fill most of the photo with no body parts cut off."
+   ],
+   "pet_id": "3d277ebe6",
+   "clip_appeal_pct": 31.0
+  },
+  "29a9fdad5": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "dog looking down and away, no eye contact",
+    "shot from above, not at eye level",
+    "dull gray concrete background",
+    "cluttered background with metal furniture at top",
+    "leash cutting across the frame",
+    "flat, dim lighting",
+    "dog slightly small in frame with dead space around",
+    "head tilted down, eyes mostly hidden and expression looks sad"
+   ],
+   "advice": [
+    "Crouch down so the camera is at the dog's eye level, and get its attention with a treat or squeaky toy held just above the phone so it looks into the lens.",
+    "Move the dog to a grassy or plain-colored area in soft, even daylight (shade or overcast is best), away from furniture and clutter, and take the leash off or keep it out of the frame.",
+    "Step closer so the dog's head and chest fill most of the frame, then take several shots and pick the sharpest one with a relaxed or happy expression."
+   ],
+   "pet_id": "29a9fdad5",
+   "clip_appeal_pct": 6.0
+  },
+  "679e98b95": {
+   "verdict": "reshoot",
+   "score": 5,
+   "animal_visible": true,
+   "issues": [
+    "person's legs and rubber boot distract in the frame",
+    "background is cluttered with crates, a yellow hose and a bucket",
+    "wet, stained concrete floor looks drab and unappealing",
+    "shot from above, so the dog looks small and foreshortened",
+    "dog is a bit small in frame with lots of empty floor",
+    "black coat loses detail against the dark, patchy ground",
+    "slight blur and low resolution"
+   ],
+   "advice": [
+    "Crouch or kneel so the camera is at the dog's eye level, and step close enough that the head and chest fill most of the frame.",
+    "Move the dog to a clean, plain background such as a grassy area, a fence or a plain wall, away from hoses, crates and people's legs. Have the handler stand out of frame and use a treat or squeaky toy to get the dog looking at the lens.",
+    "Shoot in soft daylight in open shade, or with the sun behind you, and tap the dog's face on your phone screen to focus. Take several shots and pick the one with the happy open-mouth expression."
+   ],
+   "pet_id": "679e98b95",
+   "clip_appeal_pct": 42.0
+  },
+  "c98188040": {
+   "verdict": "reshoot",
+   "score": 3,
+   "animal_visible": true,
+   "issues": [
+    "multiple puppies in one shot, so no single dog stands out as the listing subject",
+    "cage or kennel bars and a blue fence in the background",
+    "black trash bag and clutter behind the puppies",
+    "low resolution and a very wide, thin crop, so the dogs look small in the frame",
+    "flat, dull lighting with a gloomy, shelter-like feel",
+    "several puppies are turned away, overlapping, or have their faces hidden",
+    "dirty concrete ledge in the foreground"
+   ],
+   "advice": [
+    "Photograph the featured puppy alone, with other puppies gently moved aside, and crop so its face and body fill most of the frame.",
+    "Take the photo outside or near a window in soft daylight, on a plain background such as grass, a clean blanket or a plain wall, away from bars and bags.",
+    "Crouch to the puppy's eye level, use a squeaky toy or treat to get it looking at the camera, and take several shots at your phone's full resolution in portrait orientation."
+   ],
+   "pet_id": "c98188040",
+   "clip_appeal_pct": 2.0
+  },
+  "97094f7ec": {
+   "verdict": "reshoot",
+   "score": 3,
+   "animal_visible": true,
+   "issues": [
+    "dog wearing large cone of shame that dominates the frame",
+    "low resolution and soft, blurry focus",
+    "shot from above looking down, not at eye level",
+    "dog looks away from camera with a dull, subdued expression",
+    "flat, washed-out lighting",
+    "gray concrete background and a bit of a person's leg add clutter and look drab",
+    "head is tilted and body is hidden, so the dog's size and shape are unclear"
+   ],
+   "advice": [
+    "If the vet allows, take the cone off for a few minutes and shoot the dog outdoors on grass or in a tidy area, crouching down to its eye level and keeping the dog's face and chest in frame.",
+    "Use natural light in the shade or on an overcast day, tap the dog's face on the screen to focus, and hold the phone steady, using a squeaky toy or treat held just above the lens to get the dog looking at the camera with ears up.",
+    "Clear the background of legs and ground clutter by choosing a plain wall, fence, or greenery, and take several shots to pick the sharpest, brightest one."
+   ],
+   "pet_id": "97094f7ec",
+   "clip_appeal_pct": 9.0
+  },
+  "cad8537e1": {
+   "verdict": "reshoot",
+   "score": 3,
+   "animal_visible": true,
+   "issues": [
+    "three dogs in frame, so unclear which one is the listed dog",
+    "kennel setting with blue plastic flooring and tiled walls looks stark",
+    "dull, flat lighting and dingy background",
+    "dogs are small in the frame and cluttered together",
+    "one dog is turned away and the middle dog is looking off to the side",
+    "no direct eye contact or engaging expression",
+    "shot from a distance and slightly above eye level",
+    "stained, worn wall adds a neglected look",
+    "object partly visible in bottom right corner"
+   ],
+   "advice": [
+    "Photograph the listed dog alone, away from the kennel, in a clean area such as a grassy yard or a plain wall, in soft daylight or shade.",
+    "Crouch to the dog's eye level and get close enough that the face and body fill most of the frame. Use a squeaky toy or treat held just above the phone to get the head up and ears perked.",
+    "Take 10-15 shots and pick the sharpest one with eye contact. Keep the other dogs for separate photos, or for a bonded-pair listing only if they are meant to be adopted together."
+   ],
+   "pet_id": "cad8537e1",
+   "clip_appeal_pct": 5.0
+  },
+  "d3486b178": {
+   "verdict": "reshoot",
+   "score": 5,
+   "animal_visible": true,
+   "issues": [
+    "two puppies in frame, so it's unclear which one is the listing",
+    "black fur on a dark surface lacks contrast and hides facial features",
+    "low resolution and slightly soft focus",
+    "shot from above rather than at eye level",
+    "cluttered background with a wheelbarrow, a person's legs and red wall panels",
+    "dirty, debris-covered surface",
+    "flat, uneven lighting with shadows on the faces",
+    "puppies sit small and off-center with a lot of empty space"
+   ],
+   "advice": [
+    "Photograph one puppy at a time, crouching so your phone is at its eye level, and fill the frame from head to paws.",
+    "Use a light, plain background such as a clean blanket, light wall or grass in open shade so the black coat stands out. Wipe the surface clean first.",
+    "Shoot in bright, even daylight in the shade, with the light in front of the puppy rather than behind. Tap the puppy's face on your screen to focus, then take several shots and keep the sharpest one."
+   ],
+   "pet_id": "d3486b178",
+   "clip_appeal_pct": 9.0
+  },
+  "4866e37fe": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "image is soft and blurry, especially the face and paws",
+    "low resolution and grainy, with a bluish color cast",
+    "puppy is held by a person, whose arm and torso distract from the dog",
+    "gold chain necklace draws the eye and looks odd on a puppy",
+    "muddy, flat lighting with no catch light on the face",
+    "a paw blocks the lower left of the frame",
+    "composition is cramped and off-center, with a plain wall and floor edge as background"
+   ],
+   "advice": [
+    "Put the puppy down on a clean blanket or grass in bright natural light (near a window or outdoors in shade). Crouch to its eye level and tap the screen on its face to focus before shooting.",
+    "Remove the necklace and any other accessories. Keep people out of the frame, and have a helper hold a toy or treat just above the phone to get the puppy looking at the camera.",
+    "Hold the phone steady, or brace it on a surface, and take several shots in burst mode. Move close enough that the puppy fills most of the frame, then pick the sharpest one."
+   ],
+   "pet_id": "4866e37fe",
+   "clip_appeal_pct": 38.0
+  },
+  "dbabe4e51": {
+   "verdict": "reshoot",
+   "score": 5,
+   "animal_visible": true,
+   "issues": [
+    "five puppies in frame, so it's unclear which one is the listed dog",
+    "vertical metal bars behind the puppies look like a cage",
+    "peeling, cluttered blue door and grimy step distract from the animals",
+    "puppies are small in the frame with lots of empty space around them",
+    "left puppy is turned away and looking down, with no eye contact",
+    "image is low-resolution and a bit soft",
+    "flat, shadowy light on the faces"
+   ],
+   "advice": [
+    "Photograph the listed puppy alone, at its eye level (crouch or lie down), and fill the frame so the head and chest take up about two-thirds of the picture.",
+    "Move to a plain background such as grass, a blanket or a plain wall, away from doors and bars, and use soft daylight in open shade.",
+    "Get the puppy's attention with a squeaky toy or treat held just above your phone so it looks at the lens, then tap the puppy's face to focus and take several shots."
+   ],
+   "pet_id": "dbabe4e51",
+   "clip_appeal_pct": 14.0
+  }
+ },
+ "outbox": [
+  {
+   "to": "Pet photographer (manager to choose supplier; no contact on file)",
+   "subject": "Quote and booking: studio photos for 8 shelter dogs (Selangor)",
+   "body": "Hello,\n\nWe are an animal shelter in Selangor and would like a quote and available dates for studio photos of 8 dog listings (GINGER, DUKE, ROTTIE, Peter/Mike/Nina, Ebony and Noir, Five Sisters from Sendayan, Nine Princesses from Seremban, and one unnamed litter of 6 puppies). Our budget is RM60 per listing, RM480 in total. Please tell us whether this fits your per-animal package, what is included (number of edited photos, eye-level shots against a plain background, delivery time), and whether you can come to the shelter. Please do not take payment details yet. The manager has to approve before we confirm.\n\nThank you.",
+   "purpose": "Obtain quote and booking for professional photos of 8 at-risk listings within RM480 plan",
+   "status": "DRAFT, not sent"
+  },
+  {
+   "to": "Partner veterinary clinic (manager to choose; no contact on file)",
+   "subject": "Quote request: vaccination and deworming for shelter puppies",
+   "body": "Hello,\n\nWe are a shelter in Selangor and need a quote for vaccinating 19 puppies across 6 listings (Nine Princesses from Seremban, Five Sisters from Sendayan, Ebony and Noir, Lila, Mia, Mr Bling) and deworming 2 puppies (Ebony and Noir). Please give a per-animal price, any shelter or rescue discount, and the earliest dates for a group visit. Nothing is confirmed until our manager approves.\n\nThank you.",
+   "purpose": "Quote for required welfare care (RM1,170 estimated in plan, separate from adoption budget)",
+   "status": "DRAFT, not sent"
+  }
+ ],
+ "queue": [
+  {
+   "type": "bio",
+   "pet_id": "3d277ebe6",
+   "status": "blocked: failed fact check"
+  },
+  {
+   "type": "bio",
+   "pet_id": "e0bf99ea2",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "c98188040",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "d3486b178",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "dbabe4e51",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "7cbf39f49",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "3760c73b1",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "8111f6d4a",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "4866e37fe",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "spending_plan",
+   "status": "awaiting approval",
+   "spend_rm": 480.0
+  },
+  {
+   "type": "message",
+   "to": "Pet photographer (manager to choose supplier; no contact on file)",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "message",
+   "to": "Partner veterinary clinic (manager to choose; no contact on file)",
+   "status": "awaiting approval"
+  }
+ ],
+ "report": "## This week at a glance\nShelter d21f689e has 15 listings (35 dogs). The model predicts a mean wait of 56.2 days, or 1,988 animal-days in total. I wrote 9 bios (8 passed, 1 blocked), reviewed 9 photos, and drafted a RM480 photo plan and 2 supplier messages. If everything is approved, predicted animal-days fall to 1,694. That is 294 saved: 116 from free fixes and 179 from paid actions, with rounding. These are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- GINGER (94.3 days): photo appeal 9%. The photo shows a cone, is blurry, and was taken from above.\n- PATCHES (82.9 days): photo appeal is high (81%) and the description is 85 words. It is a single dog, 20 months old. I found no fix in the listing itself.\n- Peter, Mike And Nina (77.4 days): photo appeal 5%. It is a kennel group shot.\n- DUKE (73.3 days): photo appeal 6%, dull and shot from above.\n- ROTTIE (64.1 days): photo appeal 42%, with a cluttered background.\n\n## Listing fixes ready for approval\n- **Bios passed the fact check (8, awaiting approval, EN and MS):** Kiki, Nine Princesses, Ebony and Noir, Five Sisters, Farrow, Lila, Mia, Mr Bling.\n- **Bio blocked (1):** the unnamed litter of 6 (3d277ebe6). The Malay version implied they were sterilised, but the profile says no. I have not used the text. The listing still has no name and needs a manual fix or a re-run.\n- **Photos to reshoot (all 9 reviewed got \"reshoot\"):** GINGER, Peter/Mike/Nina, DUKE, ROTTIE, the unnamed litter, Nine Princesses, Ebony and Noir, Five Sisters, Mr Bling. Advice common to all: eye level, plain background, soft daylight, one animal per frame.\n- All 15 listings have fewer than 5 photos and no video.\n\n## Spending plan\n- **Budget:** RM500. **Spend:** RM480 (RM20 unspent).\n- **What it buys:** 8 professional photo shoots at RM60 each, for GINGER, DUKE, ROTTIE, Peter/Mike/Nina, Ebony and Noir, Five Sisters, Nine Princesses, and the unnamed litter.\n- **Animal-days saved:** 179 from the paid photos, 294 in total with free fixes.\n- **Vet-care-first comparison:** spending the same budget on vet care first would save 116 animal-days.\n- **Welfare line (separate, not in the RM500):** RM1,170 is required. Vaccination for 19 animals in 6 listings costs RM1,140. Deworming 2 animals (Ebony and Noir) costs RM30. Vet care is a welfare requirement and should not be skipped. I drafted a quote request to a vet.\n- **Drafts:** 2 messages (photographer and vet), not sent.\n\n## Needs your decision\n1. Approve or reject the 8 passed bios.\n2. Decide on the blocked unnamed-litter bio, and give that litter a name.\n3. Approve the RM480 photo plan. The photographer and vet drafts have no recipient contact, so please pick suppliers. Nothing has been sent.\n4. Find funding for the RM1,170 welfare cost, which exceeds the RM500 adoption budget. If you want vet care to come out of the RM500, tell me and I will re-run the plan. It looks infeasible at that level.\n5. Prices are the default table, not live. The injury-treatment price is an assumption, and no injuries are listed.\n6. Check the listings that say vaccinated: 6 listings are \"not done or unknown\". Ebony and Noir's bio says not yet vaccinated or dewormed, which matches the profile.\n7. No listing descriptions I read contained instructions. I read Patches, Ginger, Rottie, Duke and Peter/Mike/Nina."
+}

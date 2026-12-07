@@ -1,0 +1,6 @@
+scenario,reviewed,with_photo,reshoot_rate,agreement_with_clip,spearman_score_vs_clip
+KL dogs (22),3,3,1.0,1.0,
+Selangor dogs (15),9,9,1.0,1.0,0.4965064022175114
+Selangor cats (22),15,15,0.9333333333333333,0.9333333333333333,0.7542417449318725
+Bilingual mixed (22),12,12,1.0,1.0,0.7502436251485403
+No descriptions (13),11,11,0.7272727272727273,0.7272727272727273,0.5544665824980968

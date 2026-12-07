@@ -1,0 +1,1586 @@
+{
+ "meta": {
+  "seconds": 75.1,
+  "turns": 5,
+  "finished": true,
+  "usage": {
+   "claude-sonnet-5-5": {
+    "in": 67230,
+    "out": 31435,
+    "calls": 41
+   }
+  }
+ },
+ "trace": [
+  {
+   "role": "user",
+   "text": "Shelter: eba983b8. This month's budget: RM0. We have no money this month."
+  },
+  {
+   "role": "tool",
+   "name": "get_overview",
+   "input": {},
+   "output": {
+    "shelter": "eba983b8",
+    "listings": 13,
+    "animals": 13,
+    "dogs": 13,
+    "cats": 0,
+    "state": "Selangor",
+    "predicted_days_mean": 39.8,
+    "predicted_animal_days_total": 518.0,
+    "listing_issues": {
+     "no_name": 0,
+     "short_description_under_30_words": 13,
+     "no_photo": 0,
+     "fewer_than_5_photos": 11,
+     "no_video": 13,
+     "vaccination_not_done_or_unknown": 10,
+     "deworming_not_done_or_unknown": 0,
+     "injured": 0,
+     "fee_charged": 0,
+     "group_listing_with_single_sex_recorded": 0
+    }
+   }
+  },
+  {
+   "role": "tool",
+   "name": "rank_at_risk",
+   "input": {
+    "n": 10
+   },
+   "output": [
+    {
+     "pet_id": "015fdb354",
+     "name": "Maggi",
+     "species": "dog",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 56.6,
+     "photo_appeal_pct": 45.0,
+     "description_words": 2,
+     "photos": 5
+    },
+    {
+     "pet_id": "edf3478dc",
+     "name": "Handsome Boy",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 55.1,
+     "photo_appeal_pct": 24.0,
+     "description_words": 2,
+     "photos": 1
+    },
+    {
+     "pet_id": "85d242c14",
+     "name": "J1",
+     "species": "dog",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 49.0,
+     "photo_appeal_pct": 44.0,
+     "description_words": 2,
+     "photos": 5
+    },
+    {
+     "pet_id": "227bfa6b8",
+     "name": "Maya",
+     "species": "dog",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 48.5,
+     "photo_appeal_pct": 75.0,
+     "description_words": 2,
+     "photos": 4
+    },
+    {
+     "pet_id": "ca11826f9",
+     "name": "BW Girl",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 47.2,
+     "photo_appeal_pct": 40.0,
+     "description_words": 2,
+     "photos": 1
+    },
+    {
+     "pet_id": "ce768b010",
+     "name": "A88",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 35.1,
+     "photo_appeal_pct": 69.0,
+     "description_words": 2,
+     "photos": 3
+    },
+    {
+     "pet_id": "4db543276",
+     "name": "A9",
+     "species": "dog",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 34.7,
+     "photo_appeal_pct": 48.0,
+     "description_words": 2,
+     "photos": 2
+    },
+    {
+     "pet_id": "081c2daa0",
+     "name": "A1",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 34.2,
+     "photo_appeal_pct": 31.0,
+     "description_words": 2,
+     "photos": 3
+    },
+    {
+     "pet_id": "b414c5dd9",
+     "name": "A3",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 33.8,
+     "photo_appeal_pct": 9.0,
+     "description_words": 2,
+     "photos": 3
+    },
+    {
+     "pet_id": "a2cd25e49",
+     "name": "A5",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 33.2,
+     "photo_appeal_pct": 20.0,
+     "description_words": 2,
+     "photos": 3
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "rank_at_risk",
+   "input": {
+    "n": 13
+   },
+   "output": [
+    {
+     "pet_id": "015fdb354",
+     "name": "Maggi",
+     "species": "dog",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 56.6,
+     "photo_appeal_pct": 45.0,
+     "description_words": 2,
+     "photos": 5
+    },
+    {
+     "pet_id": "edf3478dc",
+     "name": "Handsome Boy",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 55.1,
+     "photo_appeal_pct": 24.0,
+     "description_words": 2,
+     "photos": 1
+    },
+    {
+     "pet_id": "85d242c14",
+     "name": "J1",
+     "species": "dog",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 49.0,
+     "photo_appeal_pct": 44.0,
+     "description_words": 2,
+     "photos": 5
+    },
+    {
+     "pet_id": "227bfa6b8",
+     "name": "Maya",
+     "species": "dog",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 48.5,
+     "photo_appeal_pct": 75.0,
+     "description_words": 2,
+     "photos": 4
+    },
+    {
+     "pet_id": "ca11826f9",
+     "name": "BW Girl",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 47.2,
+     "photo_appeal_pct": 40.0,
+     "description_words": 2,
+     "photos": 1
+    },
+    {
+     "pet_id": "ce768b010",
+     "name": "A88",
+     "species": "dog",
+     "age_months": 2,
+     "animals": 1,
+     "predicted_days": 35.1,
+     "photo_appeal_pct": 69.0,
+     "description_words": 2,
+     "photos": 3
+    },
+    {
+     "pet_id": "4db543276",
+     "name": "A9",
+     "species": "dog",
+     "age_months": 3,
+     "animals": 1,
+     "predicted_days": 34.7,
+     "photo_appeal_pct": 48.0,
+     "description_words": 2,
+     "photos": 2
+    },
+    {
+     "pet_id": "081c2daa0",
+     "name": "A1",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 34.2,
+     "photo_appeal_pct": 31.0,
+     "description_words": 2,
+     "photos": 3
+    },
+    {
+     "pet_id": "b414c5dd9",
+     "name": "A3",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 33.8,
+     "photo_appeal_pct": 9.0,
+     "description_words": 2,
+     "photos": 3
+    },
+    {
+     "pet_id": "a2cd25e49",
+     "name": "A5",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 33.2,
+     "photo_appeal_pct": 20.0,
+     "description_words": 2,
+     "photos": 3
+    },
+    {
+     "pet_id": "add3c45c6",
+     "name": "A2",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 31.8,
+     "photo_appeal_pct": 11.0,
+     "description_words": 2,
+     "photos": 3
+    },
+    {
+     "pet_id": "62c16fa1a",
+     "name": "A6",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 29.5,
+     "photo_appeal_pct": 48.0,
+     "description_words": 2,
+     "photos": 3
+    },
+    {
+     "pet_id": "639fed947",
+     "name": "A4",
+     "species": "dog",
+     "age_months": 1,
+     "animals": 1,
+     "predicted_days": 29.2,
+     "photo_appeal_pct": 42.0,
+     "description_words": 2,
+     "photos": 3
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "write_bios",
+   "input": {
+    "pet_ids": [
+     "015fdb354",
+     "edf3478dc",
+     "85d242c14",
+     "227bfa6b8",
+     "ca11826f9",
+     "ce768b010",
+     "4db543276",
+     "081c2daa0",
+     "b414c5dd9",
+     "a2cd25e49",
+     "add3c45c6",
+     "62c16fa1a",
+     "639fed947"
+    ],
+    "language": "both"
+   },
+   "output": [
+    {
+     "pet_id": "015fdb354",
+     "bio_en": "Meet Maggi, a 3-month-old female mixed breed puppy looking for a loving home in Selangor. She has a black and brown coat with medium-length fur, and she is expected to grow into a medium-sized dog. Maggi is healthy and has been dewormed. Her adoption fee is RM0. She is still very young and is waiting for a patient family who can give her care and a safe place to grow up. Have a look at her photos to get to know her. If you would like to meet Maggi or learn more about adopting her, please contact the shelter today.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 56.6,
+     "predicted_days_with_bio": 52.4,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Maggi, anak anjing betina kacukan berusia 3 bulan yang sedang mencari rumah yang penuh kasih sayang di Selangor. Bulunya berwarna hitam dan coklat dengan panjang sederhana, dan dia dijangka membesar menjadi anjing bersaiz sederhana. Maggi sihat dan telah diberi ubat cacing. Yuran adopsinya ia"
+    },
+    {
+     "pet_id": "edf3478dc",
+     "bio_en": "Meet Handsome Boy, a 2-month-old male mixed breed puppy with a black and brown coat of medium length. He is expected to grow to a medium size. Handsome Boy is healthy and has been dewormed. He is currently in Selangor, and there is no adoption fee (RM0). At such a young age, he is looking for a loving, patient home where he can grow up safe and cared for. If you can offer this little boy a forever family, please contact the shelter to ask about meeting him and the adoption process.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 55.1,
+     "predicted_days_with_bio": 51.9,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Handsome Boy, anak anjing jantan kacukan berusia 2 bulan dengan bulu hitam dan coklat yang sederhana panjang. Apabila dewasa, saiznya dijangka sederhana. Handsome Boy sihat dan telah diberi ubat cacing. Dia berada di Selangor dan yuran adopsi ialah RM0. Pada usia semuda ini, dia sedang mencar"
+    },
+    {
+     "pet_id": "85d242c14",
+     "bio_en": "Meet J1, a 3-month-old male mixed breed puppy with a black and white coat of medium length. He is expected to grow into a medium-sized dog. J1 is healthy, vaccinated and dewormed, so he is ready to begin life with a new family. He is currently in Selangor, and there is no adoption fee (RM0). Sterilization will be arranged with his adopter. We do not know much about his personality yet, but every puppy needs patience, care and a loving home, and J1 is no different. If you can offer him a forever home, please contact the shelter to arrange a meeting.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 49.0,
+     "predicted_days_with_bio": 46.9,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali J1, anak anjing jantan kacukan berusia 3 bulan dengan bulu hitam putih yang sederhana panjang. Apabila dewasa, dia dijangka bersaiz sederhana. J1 sihat, sudah divaksin dan telah diberi ubat cacing, jadi dia bersedia untuk memulakan hidup bersama keluarga baharu. Dia berada di Selangor dan yur"
+    },
+    {
+     "pet_id": "227bfa6b8",
+     "bio_en": "Meet Maya, a 3-month-old female mixed breed puppy looking for a loving home in Selangor. She has a medium-length cream and white coat and is expected to grow into a medium-sized dog. Maya is healthy, vaccinated and dewormed, so she is ready to start a new life with a family of her own. She is not yet sterilized, and this can be arranged together with her adopter when the time is right. Her adoption fee is RM0. Puppies need patience, time and commitment, and Maya is waiting for someone to give her all three. If you would like to meet her, please contact the shelter today.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "predicted_days_before": 48.5,
+     "predicted_days_with_bio": 45.0,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali Maya, anak anjing kacukan betina berusia 3 bulan yang sedang mencari rumah penuh kasih sayang di Selangor. Bulunya sederhana panjang berwarna krim dan putih, dan dia dijangka membesar menjadi anjing bersaiz sederhana. Maya sihat, telah divaksin dan telah diberi ubat cacing, jadi dia bersedia "
+    },
+    {
+     "pet_id": "ca11826f9",
+     "bio_en": "Meet BW Girl, a 2-month-old female mixed breed puppy with a lovely brown and white coat. She is expected to grow into a medium-sized dog, and her fur is medium in length. BW Girl is healthy and has been dewormed. She is based in Selangor and is looking for a loving, patient home where she can grow up with a family who will care for her. There is no adoption fee (RM0). She is still very young and will need time, guidance and plenty of care as she grows. If you would like to meet BW Girl or learn more about adopting her, please contact the shelter today.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 47.2,
+     "predicted_days_with_bio": 43.4,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali BW Girl, anak anjing betina kacukan berusia 2 bulan dengan bulu berwarna perang dan putih yang cantik. Apabila dewasa nanti, dia dijangka bersaiz sederhana dan bulunya berpanjang sederhana. BW Girl sihat dan sudah diberi ubat cacing. Dia berada di Selangor dan sedang mencari rumah yang penyay"
+    },
+    {
+     "pet_id": "ce768b010",
+     "bio_en": "Meet A88, a 2-month-old female mixed breed puppy in Selangor. She has a medium-length brown and white coat and is expected to grow to a medium size. A88 is healthy and has been dewormed. At such a young age, she has so much of life ahead of her and is ready to learn, grow and become part of a family. Her adoption fee is RM0. If you can offer A88 a patient, loving and permanent home, please contact the shelter to ask about meeting her and the adoption process.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 35.1,
+     "predicted_days_with_bio": 33.4,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali A88, anak anjing kacukan betina berumur 2 bulan di Selangor. Dia mempunyai bulu sederhana panjang berwarna coklat dan putih, dan dijangka membesar bersaiz sederhana. A88 sihat dan sudah diberi ubat cacing. Pada usia semuda ini, dia masih punya perjalanan hidup yang panjang dan sedia untuk bel"
+    },
+    {
+     "pet_id": "4db543276",
+     "bio_en": "Meet A9, a 3-month-old male mixed breed puppy in Selangor with a black and brown coat and medium-length fur. He is expected to grow into a medium-sized dog. A9 is healthy, vaccinated and dewormed, so he is off to a good start in life. He has not been sterilized yet, and this can be arranged with his adopter when the time is right. There is no adoption fee for A9. He is still very young and has plenty of time to learn and grow with a family who will give him patience, care and a safe place to call home. If you would like to know more or arrange a meeting, please contact the shelter today.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "predicted_days_before": 34.7,
+     "predicted_days_with_bio": 33.0,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali A9, anak anjing jantan kacukan berusia 3 bulan di Selangor, dengan bulu hitam dan coklat yang sederhana panjang. Dia dijangka membesar menjadi anjing bersaiz sederhana. A9 sihat, telah divaksin dan telah diberi ubat cacing, jadi dia sudah bermula dengan baik dalam hidup. Dia belum dimandulkan"
+    },
+    {
+     "pet_id": "081c2daa0",
+     "bio_en": "Meet A1, a one-month-old male mixed-breed puppy in Selangor looking for a loving home. He has a medium-length black and brown coat and is expected to grow into a medium-sized dog. A1 is healthy and has been dewormed. He has not yet been vaccinated or sterilized, so these will need to be arranged with his adopter. At this tender age he will need patience, care and plenty of attention from his new family. The adoption fee is RM0. If you can offer A1 a caring forever home, please contact the shelter to find out more and arrange a meeting.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 34.2,
+     "predicted_days_with_bio": 32.9,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali A1, anak anjing jantan kacukan berusia sebulan di Selangor yang sedang mencari rumah yang penyayang. Bulunya sederhana panjang berwarna hitam dan coklat, dan dia dijangka membesar menjadi anjing bersaiz sederhana. A1 sihat dan telah diberi ubat cacing. Dia belum divaksin atau disterilkan, jad"
+    },
+    {
+     "pet_id": "b414c5dd9",
+     "bio_en": "Meet A3, a one-month-old male mixed breed puppy with a glossy black, medium-length coat. He is expected to grow into a medium-sized dog. A3 is healthy and has been dewormed. He is based in Selangor and is looking for a loving, committed home where he can grow up as part of the family. There is no adoption fee (RM0). Puppies this young need patience, time and care, so we hope to hear from someone ready for that journey. If you would like to meet A3 or learn more about adopting him, please contact the shelter today.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 33.8,
+     "predicted_days_with_bio": 32.2,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali A3, anak anjing jantan kacukan berusia satu bulan dengan bulu hitam yang berkilat dan sederhana panjang. Apabila dewasa nanti, dia dijangka bersaiz sederhana. A3 dalam keadaan sihat dan telah diberi ubat cacing. Dia berada di Selangor dan sedang mencari rumah yang penuh kasih sayang untuk mem"
+    },
+    {
+     "pet_id": "a2cd25e49",
+     "bio_en": "Meet A5, a tiny one-month-old female mixed breed puppy in Selangor. She has a soft medium-length coat in brown and white, and she is expected to grow into a medium-sized dog. A5 is healthy and has been dewormed. At this age she is just beginning her life and needs a family who can give her patience, time and plenty of care as she grows. Vaccination and sterilisation are still to be arranged with her adopter. Her adoption fee is RM0. If you could offer A5 a loving, committed home, please contact the shelter to ask questions and arrange a visit.",
+     "fact_check": "FAIL",
+     "violations": [
+      "[bio_en] Vaccinated: bio implies yes but profile says 'no' … “, time and plenty of care as she grows. Vaccination and steri”",
+      "[bio_ms] Vaccinated: bio implies yes but profile says 'no' … “eri penjagaan rapi ketika dia membesar. Vaksinasi dan peman”",
+      "[bio_ms] Sterilized: bio implies yes but profile says 'no' … “pi ketika dia membesar. Vaksinasi dan pemandulan masih per”"
+     ],
+     "attempts": 2,
+     "predicted_days_before": 33.2,
+     "predicted_days_with_bio": 31.7,
+     "status": "blocked: failed fact check",
+     "bio_ms": "Kenali A5, anak anjing betina kacukan berusia sebulan di Selangor. Bulunya sederhana panjang berwarna coklat dan putih, dan dia dijangka membesar menjadi anjing bbersaiz sederhana. A5 sihat dan telah diberi ubat cacing. Pada usia semuda ini, dia memerlukan keluarga yang penyabar serta sanggup meluan"
+    },
+    {
+     "pet_id": "add3c45c6",
+     "bio_en": "Meet A2, a one-month-old male mixed breed puppy with a black coat of medium length. He is expected to grow into a medium-sized dog, and right now he is a tiny bundle of potential waiting for a family to call his own. A2 is healthy and has been dewormed. He is currently based in Selangor, and there is no adoption fee (RM0). Because he is so young, he will need patience, time and plenty of loving care as he grows up. If you have room in your heart and home for a little black puppy, A2 is hoping to meet you. Please contact the shelter to ask questions or arrange a visit.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 31.8,
+     "predicted_days_with_bio": 30.6,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali A2, anak anjing jantan kacukan berusia satu bulan dengan bulu hitam berpanjang sederhana. Dia dijangka membesar menjadi anjing bersaiz sederhana. A2 dalam keadaan sihat dan telah diberi ubat cacing. Dia berada di Selangor dan tiada yuran adopsi (RM0). Kerana masih sangat kecil, A2 memerlukan "
+    },
+    {
+     "pet_id": "62c16fa1a",
+     "bio_en": "Meet A6, a one-month-old female Mixed Breed puppy with a soft brown and white coat and medium-length fur. She is expected to grow into a medium-sized dog. A6 is healthy and has been dewormed. She is not yet vaccinated or sterilized, and these can be arranged with her adopter. She is based in Selangor and her adoption fee is RM0. At such a young age, A6 will need patience, time and plenty of care as she grows, and she is ready to start life in a loving, committed forever home. Photos are available in her listing. If you would like to give A6 a place in your family, please contact the shelter to ask questions and arrange a meeting.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "predicted_days_before": 29.5,
+     "predicted_days_with_bio": 28.3,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali A6, anak anjing betina kacukan berusia satu bulan dengan bulu perang dan putih yang lembut dan panjang sederhana. Dia dijangka membesar menjadi anjing bersaiz sederhana. A6 sihat dan sudah diberi ubat cacing. Dia belum divaksin atau dimandulkan, dan perkara ini boleh diuruskan bersama pengamb"
+    },
+    {
+     "pet_id": "639fed947",
+     "bio_en": "Meet A4, a 1-month-old male mixed breed puppy looking for a loving home in Selangor. He has a brown, medium-length coat and is expected to grow into a medium-sized dog. A4 is healthy and has been dewormed. He has not been vaccinated or sterilized yet, and these can be arranged with his adopter when the time is right. There is no adoption fee for him. At such a young age, A4 will need patience, care and plenty of guidance as he grows. If you can offer him a safe, caring forever home, please contact the shelter to find out more and to arrange a visit.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "predicted_days_before": 29.2,
+     "predicted_days_with_bio": 27.8,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali A4, anak anjing jantan kacukan berusia 1 bulan yang sedang mencari rumah penyayang di Selangor. Dia berbulu perang dengan panjang sederhana dan dijangka membesar menjadi anjing bbersaiz sederhana. A4 sihat dan telah diberi ubat cacing. Dia belum divaksin atau dimandulkan, dan perkara ini bole"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "review_photos",
+   "input": {
+    "pet_ids": [
+     "015fdb354",
+     "edf3478dc",
+     "85d242c14",
+     "ca11826f9",
+     "4db543276",
+     "081c2daa0",
+     "b414c5dd9",
+     "a2cd25e49",
+     "add3c45c6",
+     "62c16fa1a",
+     "639fed947"
+    ]
+   },
+   "output": [
+    {
+     "verdict": "keep",
+     "score": 7,
+     "animal_visible": true,
+     "issues": [
+      "chain leash dominates the foreground",
+      "shot from above rather than eye level",
+      "dog is small in the frame with a lot of leaves and grass around it",
+      "concrete curb and dry leaves add background clutter",
+      "slightly soft focus and flat lighting"
+     ],
+     "advice": [
+      "Crouch down so the camera is at the puppy's eye level, which makes the face bigger and more engaging.",
+      "Take off the metal chain, or use a soft leash held out of frame, and step closer so the puppy fills more of the picture.",
+      "Pick a plain background such as an even patch of grass, and shoot in soft daylight with the sun behind you so the face is sharp and bright."
+     ],
+     "pet_id": "015fdb354",
+     "clip_appeal_pct": 45.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 5,
+     "animal_visible": true,
+     "issues": [
+      "dull, flat gray lighting",
+      "dog blends into gray concrete background",
+      "dog looks away from camera, so no eye contact",
+      "shot from above, not at eye level",
+      "wire fencing and rusty gate clutter the top right",
+      "cracked, stained concrete looks bleak",
+      "dog fills only part of the frame",
+      "subdued posture and expression"
+     ],
+     "advice": [
+      "Crouch or lie down so the camera is at the dog's eye level, and use a treat or squeaky toy held near the lens to get the dog looking at the camera with ears up.",
+      "Move the dog onto grass or a clean, plain spot away from the fence and cracked concrete, ideally in soft shade or open shade, so the tan and black coat stands out from the background.",
+      "Move closer or zoom in so the dog fills most of the frame, and take several shots to pick the one with the brightest, most alert expression."
+     ],
+     "pet_id": "edf3478dc",
+     "clip_appeal_pct": 24.0
+    },
+    {
+     "verdict": "keep",
+     "score": 6,
+     "animal_visible": true,
+     "issues": [
+      "shot from above, not at eye level",
+      "low resolution and slightly soft",
+      "flat, dull lighting",
+      "dull concrete wall and green mat make the background look institutional",
+      "puppy looks timid and its body is cropped at the edges",
+      "dark fur has little contrast in shadow"
+     ],
+     "advice": [
+      "Crouch or sit so the phone is at the puppy's eye level, rather than shooting down from standing height.",
+      "Move the puppy to a brighter spot with soft daylight, or take it near a window or outdoors, and wipe the lens before shooting.",
+      "Get the puppy's attention with a squeaky toy or treat held just above the phone so its head lifts and its eyes look at the camera. Take several shots and pick the one with the brightest expression."
+     ],
+     "pet_id": "85d242c14",
+     "clip_appeal_pct": 44.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 5,
+     "animal_visible": true,
+     "issues": [
+      "wire mesh and rusty railing balusters behind the puppy",
+      "cluttered, distracting background",
+      "dull, flat gray lighting",
+      "puppy looks wary with a slightly hunched posture",
+      "dark object intruding at bottom-left corner",
+      "shot from above, not at eye level",
+      "puppy fills only part of the frame"
+     ],
+     "advice": [
+      "Move the puppy to a plain wall or grass area away from the fence and railing, and clear anything out of the frame such as the dark object in the corner.",
+      "Crouch or sit so your phone is at the puppy's eye level, step closer so the puppy fills most of the frame, and tap the puppy's face to focus.",
+      "Shoot in bright, soft daylight (shade outdoors or near a window) and use a treat or squeaky toy held just above the lens to get perky ears and an engaged look."
+     ],
+     "pet_id": "ca11826f9",
+     "clip_appeal_pct": 40.0
+    },
+    {
+     "verdict": "keep",
+     "score": 7,
+     "animal_visible": true,
+     "issues": [
+      "cluttered background (shelves, drawers, supplies)",
+      "slightly soft and low-resolution",
+      "flat, yellowish indoor lighting",
+      "pale chair blends with the puppy's light chest and legs",
+      "framing cuts off the top of the head area and leaves empty chair in the lower half"
+     ],
+     "advice": [
+      "Move the puppy to a plain wall or an uncluttered spot, or outdoors on grass, so the background doesn't compete with the face.",
+      "Crouch so your phone is at the puppy's eye level. Tap the puppy's face to focus, and take several shots to catch a sharp one.",
+      "Use soft natural light from a window or open shade instead of overhead indoor lighting, and move closer so the puppy fills more of the frame."
+     ],
+     "pet_id": "4db543276",
+     "clip_appeal_pct": 48.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "collage of four small photos instead of one clear main image",
+      "red text overlay 'CNY1' on the photo",
+      "puppy is small in each frame with a lot of dark table and background",
+      "dark black fur on a dark surface, so little contrast and detail",
+      "flat, dim lighting, and some shots look soft or slightly blurry",
+      "shot from above or at a distance, not at eye level",
+      "one panel shows the puppy held up by a hand with its belly exposed",
+      "cluttered background with a window, tiles and cage-like items"
+     ],
+     "advice": [
+      "Take one single photo of the puppy and put the other shots in the gallery. Crop it close so the face and chest fill most of the frame, with no text or labels on it.",
+      "Move the puppy off the dark table onto a light blanket or plain light floor near a window or in bright shade. Get down to the puppy's eye level and wait for it to look at the camera, using a squeaky toy or treat to get its attention.",
+      "Keep the background simple by clearing away clutter, and tap the puppy's face on the phone screen to focus before shooting. Take a burst of shots and pick the sharpest one with the brightest eyes."
+     ],
+     "pet_id": "081c2daa0",
+     "clip_appeal_pct": 31.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "collage of four photos instead of one clear main image",
+      "red 'CNY3' text overlay across the images",
+      "dark brown puppy on dark surface with low contrast, so features get lost",
+      "bright, washed-out window background behind the puppy",
+      "cluttered background with a blue object and window glare",
+      "one photo shows the puppy hunched with its back turned, which looks unhappy",
+      "puppy looks wary or timid, not engaging",
+      "flat, uneven lighting and slightly soft focus"
+     ],
+     "advice": [
+      "Take one single photo as the main image and put the others further down the listing. Remove the collage layout and the 'CNY3' text.",
+      "Move the puppy onto a light, plain surface such as a blanket or towel, away from windows. Use soft light from the front, with the window behind you, so the dark coat and eyes show.",
+      "Crouch to the puppy's eye level and fill the frame with its head and front body. Use a squeaky toy or treat to get its ears up and its eyes looking at the camera, and tap to focus on the eyes."
+     ],
+     "pet_id": "b414c5dd9",
+     "clip_appeal_pct": 9.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "collage of four separate photos instead of one clear main image",
+      "red 'CNY5' text overlay across the center",
+      "puppy is small in each frame, so no single shot fills the frame",
+      "head tilted down in the top-left and bottom-left shots, so the eyes are hard to see",
+      "dark table surface and cluttered or blurry backgrounds, including blue objects and a window glare",
+      "bottom-right shot has the puppy held in an awkward pose, with a hand visible and the belly exposed",
+      "soft focus and flat, uneven lighting between panels"
+     ],
+     "advice": [
+      "Choose the best single shot, such as the top-right one with the puppy looking at the camera, and retake it as one full-frame photo with no collage and no text overlay.",
+      "Crouch to the puppy's eye level near a window with soft daylight, with a plain light blanket or wall behind it so the tan coat stands out against the background.",
+      "Get close so the puppy fills most of the frame, hold a treat or toy just above the phone to bring the head up and the eyes forward, and tap the puppy's face on the screen to focus before shooting."
+     ],
+     "pet_id": "a2cd25e49",
+     "clip_appeal_pct": 20.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "collage of three photos instead of one clear main image",
+      "red 'CNY2' text overlay covers the puppy's front paws",
+      "black puppy on a dark glossy table, so little contrast and lost detail",
+      "harsh, uneven lighting with a washed-out bright background",
+      "slightly soft focus and low resolution",
+      "shot from above or at a distance rather than at eye level",
+      "cluttered, busy background with a window and glare",
+      "puppy's face is small in the lower collage frames"
+     ],
+     "advice": [
+      "Use one single photo with no collage and no text. Put the ID code in the listing details instead.",
+      "Place the puppy on a light, plain surface such as a pale blanket or towel, near a window with soft daylight, so the dark coat stands out and the eyes and face show.",
+      "Crouch down to the puppy's eye level, move close so its face and upper body fill the frame, and tap the phone screen on the face to focus. Take several shots while someone gets its attention with a toy or sound."
+     ],
+     "pet_id": "add3c45c6",
+     "clip_appeal_pct": 11.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "collage of 4 photos instead of a single clear main image",
+      "red text overlay 'CNY6' on the picture",
+      "puppy is small in several of the frames",
+      "dark glossy table surface and cluttered, washed-out background",
+      "puppy looks away or down in the left-hand photos",
+      "some frames are soft and low-detail",
+      "inconsistent lighting and color between the frames"
+     ],
+     "advice": [
+      "Use one single photo as the main image: pick the best shot, with no collage and no text, and put the ID in the listing title or caption instead.",
+      "Crouch down to the puppy's eye level, fill the frame with the puppy, and get its attention with a squeaky toy or treat so it looks straight at the camera.",
+      "Place the puppy on a plain light blanket near a window or in soft daylight, away from the dark shiny surface and busy background, and tap to focus on its face before shooting."
+     ],
+     "pet_id": "62c16fa1a",
+     "clip_appeal_pct": 48.0
+    },
+    {
+     "verdict": "reshoot",
+     "score": 4,
+     "animal_visible": true,
+     "issues": [
+      "collage of four photos instead of one clear main image",
+      "red 'CNY4' text overlay in corner",
+      "puppy is small in each frame, so no single shot grabs attention",
+      "cluttered, reflective glass and background behind puppy",
+      "dark slippery table surface, puppy looks unsure",
+      "one shot shows a human hand holding the puppy up by the belly, which looks awkward",
+      "side profile shot has the face turned away",
+      "soft focus and flat, dull lighting"
+     ],
+     "advice": [
+      "Use one single photo, not a collage. Crouch to the puppy's eye level and fill the frame with the puppy's face and chest, with no text added to the picture.",
+      "Put the puppy on a blanket or grass in a plain, uncluttered spot, in bright natural light such as shade near a window or outdoors, and tap the puppy's face on your phone screen to focus.",
+      "Get the puppy's attention with a small treat or a squeaky toy held just above the phone so it looks at the camera with ears up, and take several shots to pick the sharpest one."
+     ],
+     "pet_id": "639fed947",
+     "clip_appeal_pct": 42.0
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "get_prices",
+   "input": {},
+   "output": {
+    "table": [
+     {
+      "action": "vaccinate",
+      "animal": "dog",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 60.0,
+      "price_high_rm": 100.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     },
+     {
+      "action": "vaccinate",
+      "animal": "cat",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 50.0,
+      "price_high_rm": 80.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     },
+     {
+      "action": "deworm",
+      "animal": "dog",
+      "unit": "per_animal",
+      "price_low_rm": 5.0,
+      "price_mid_rm": 15.0,
+      "price_high_rm": 20.0,
+      "source_url": "https://www.spca.org.my/what-we-do/spay-neuter/"
+     },
+     {
+      "action": "deworm",
+      "animal": "cat",
+      "unit": "per_animal",
+      "price_low_rm": 5.0,
+      "price_mid_rm": 15.0,
+      "price_high_rm": 30.0,
+      "source_url": "https://www.spca.org.my/what-we-do/spay-neuter/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "dog_male",
+      "unit": "per_animal",
+      "price_low_rm": 180.0,
+      "price_mid_rm": 240.0,
+      "price_high_rm": 300.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "dog_female",
+      "unit": "per_animal",
+      "price_low_rm": 200.0,
+      "price_mid_rm": 300.0,
+      "price_high_rm": 400.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "cat_male",
+      "unit": "per_animal",
+      "price_low_rm": 120.0,
+      "price_mid_rm": 150.0,
+      "price_high_rm": 180.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "sterilize",
+      "animal": "cat_female",
+      "unit": "per_animal",
+      "price_low_rm": 150.0,
+      "price_mid_rm": 200.0,
+      "price_high_rm": 250.0,
+      "source_url": "https://www.therakyatpost.com/news/malaysia/2024/10/14/subsidies-tax-reliefs-for-pet-ownership-can-ensure-better-care-for-animals/"
+     },
+     {
+      "action": "pro_photography",
+      "animal": "any",
+      "unit": "per_session",
+      "price_low_rm": 500.0,
+      "price_mid_rm": 1000.0,
+      "price_high_rm": 1500.0,
+      "source_url": "https://sorot-studio.pages.dev/services/pet-photography-kuala-lumpur"
+     },
+     {
+      "action": "pro_photography_per_animal",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 40.0,
+      "price_mid_rm": 60.0,
+      "price_high_rm": 90.0,
+      "source_url": "https://vulcanpost.com/827024/pawever-memories-pet-photography-studio-kl-malaysia"
+     },
+     {
+      "action": "grooming",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 200.0,
+      "price_mid_rm": 250.0,
+      "price_high_rm": 300.0,
+      "source_url": "https://productnation.co/my/28228/pet-cost-living-malaysia"
+     },
+     {
+      "action": "daily_care",
+      "animal": "dog",
+      "unit": "per_day",
+      "price_low_rm": 3.2,
+      "price_mid_rm": 4.0,
+      "price_high_rm": 4.0,
+      "source_url": "https://newswav.com/article/urgent-spca-plea-to-help-sponsor-strays-A2512_NJEaZX"
+     },
+     {
+      "action": "daily_care",
+      "animal": "cat",
+      "unit": "per_day",
+      "price_low_rm": 2.0,
+      "price_mid_rm": 2.7,
+      "price_high_rm": 2.7,
+      "source_url": "https://newswav.com/article/urgent-spca-plea-to-help-sponsor-strays-A2512_NJEaZX"
+     },
+     {
+      "action": "treat_minor_injury",
+      "animal": "any",
+      "unit": "per_animal",
+      "price_low_rm": 80.0,
+      "price_mid_rm": 150.0,
+      "price_high_rm": 250.0,
+      "source_url": "https://malaysia4u.com/vet-guide"
+     }
+    ],
+    "refreshed_live": false,
+    "flags_for_human": [
+     "treat_minor_injury/any: ASSUMPTION: consultation (malaysia4u RM35-80) plus basic wound care and medication"
+    ]
+   }
+  },
+  {
+   "role": "tool",
+   "name": "optimize_plan",
+   "input": {
+    "budget_rm": 0
+   },
+   "output": {
+    "status": "ok",
+    "budget_rm": 0.0,
+    "welfare_mode": "separate",
+    "spend_rm": 0.0,
+    "unspent_rm": 0.0,
+    "photo_sessions": 0,
+    "action_counts": {},
+    "welfare_care_required_separately": {
+     "items": {
+      "Vaccinate": {
+       "listings": 4,
+       "animals": 4,
+       "cost_rm": 240.0,
+       "pet_ids": [
+        "edf3478dc",
+        "ca11826f9",
+        "ce768b010",
+        "015fdb354"
+       ]
+      },
+      "Deworm": {
+       "listings": 0,
+       "animals": 0,
+       "cost_rm": 0.0,
+       "pet_ids": []
+      }
+     },
+     "total_rm": 240.0,
+     "too_young_to_vaccinate_yet": 6
+    },
+    "animal_days_now": 518.0,
+    "animal_days_after_free_fixes": 487.0,
+    "animal_days_after_plan": 487.0,
+    "animal_days_saved_total": 30.0,
+    "animal_days_saved_by_paid_actions": 0.0,
+    "benchmark_vet_care_first_same_budget_saved": 30.0,
+    "listings_with_paid_actions": []
+   }
+  },
+  {
+   "role": "tool",
+   "name": "write_bios",
+   "input": {
+    "pet_ids": [
+     "62c16fa1a",
+     "639fed947"
+    ],
+    "language": "both"
+   },
+   "output": [
+    {
+     "pet_id": "62c16fa1a",
+     "bio_en": "Meet A6, a one-month-old female mixed breed puppy looking for a loving home in Selangor. She has a lovely brown and white coat with medium-length fur, and she is expected to grow into a medium-sized dog. A6 is healthy and has been dewormed. At such a young age, she will need plenty of patience, care and attention as she grows. She is waiting for a family who can give her a safe and caring place to call home. There is no adoption fee (RM0). Please have a look at her photos, and if you would like to give A6 a chance at a happy life, contact the shelter today to ask about meeting her and the adoption process.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 2,
+     "predicted_days_before": 29.5,
+     "predicted_days_with_bio": 28.3,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali A6, anak anjing betina kacukan berusia satu bulan yang sedang mencari rumah yang penyayang di Selangor. Dia mempunyai bulu berwarna perang dan putih dengan panjang sederhana, dan dijangka membesar menjadi anjing bersaiz sederhana. A6 sihat dan telah diberi ubat cacing. Pada usia semuda ini, d"
+    },
+    {
+     "pet_id": "639fed947",
+     "bio_en": "Meet A4, a 1-month-old male Mixed Breed puppy with a soft brown coat of medium length. He is expected to grow to a medium size. A4 is healthy and has been dewormed. He has not been vaccinated or sterilized yet, and these can be arranged with his adopter. He is in Selangor and his adoption fee is RM0. A4 is still very young and is looking for a loving, patient home where he can grow up safe and cared for. If you would like to give this little boy a chance, please contact the shelter to ask questions and arrange a visit. Photos are available on his listing.",
+     "fact_check": "pass",
+     "violations": [],
+     "attempts": 1,
+     "predicted_days_before": 29.2,
+     "predicted_days_with_bio": 27.7,
+     "status": "awaiting approval",
+     "bio_ms": "Kenali A4, anak anjing jantan kacukan berusia 1 bulan dengan bulu perang yang sederhana panjang. Dia dijangka membesar bersaiz sederhana. A4 sihat dan sudah diberi ubat cacing. Dia belum divaksin atau dikebiri, dan perkara ini boleh diuruskan bersama pengambil angkatnya. Dia berada di Selangor dan y"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "name": "finish",
+   "input": {
+    "report_markdown": "## This week at a glance\n- 13 dogs listed (Selangor), all with descriptions under 30 words (2 words each). Predicted wait averages 39.8 days; 518.0 animal-days in total.\n- Budget this month: RM0. I prepared only free fixes: 13 new bios (12 passed, 1 blocked) and photo reviews for 11 listings.\n- Free fixes (new bios) are predicted to cut the total from 518.0 to 487.0 animal-days (30.0 saved per the plan tool). Predictions are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- Maggi (015fdb354): 56.6 days; 2-word description, photo appeal 45.\n- Handsome Boy (edf3478dc): 55.1 days; photo appeal 24, only 1 photo.\n- J1 (85d242c14): 49.0 days; photo appeal 44, 2-word description.\n- Maya (227bfa6b8): 48.5 days; 2-word description (photo appeal is good at 75).\n- BW Girl (ca11826f9): 47.2 days; photo appeal 40, only 1 photo.\n\n## Listing fixes ready for approval\n- **Bios passed the fact check (awaiting your approval, English and Malay):** Maggi, Handsome Boy, J1, Maya, BW Girl, A88, A9, A1, A3, A2, A6, A4. Predicted days fall by about 1 to 4 per animal.\n- **Blocked:** A5 (a2cd25e49). The bio implied vaccination and sterilisation that the profile says are not done. It is not usable, so I haven't included it. It needs a rewrite or manual edit.\n- **Photos to reshoot (free, with a phone):** Handsome Boy, BW Girl, A1, A3, A5, A2, A6, A4. Most are collages with \"CNY\" text overlays, dark puppies on dark tables, and shot from above. The advice is a single clear photo at eye level on a light, plain surface in soft daylight.\n- **Photos to keep, with tips:** Maggi, J1, A9. Crouch lower and use a plain background.\n- 11 of 13 listings have fewer than 5 photos, and none have a video. Adding these is free.\n\n## Spending plan\n- Budget RM0, spend RM0. The plan tool found no paid adoption actions (no photographer, grooming or sterilisation), so no supplier messages were drafted. The saving comes only from the free fixes: 30.0 animal-days. Vet-care-first with the same budget would also save 30.0.\n- **Welfare line, separate from the budget:** vaccination for 4 dogs (Handsome Boy, BW Girl, A88, Maggi) costs RM240.0. Deworming costs RM0.0 because all dogs are already dewormed. Vet care is a welfare requirement and shouldn't be skipped. Prices are the tool's cached table and weren't refreshed live.\n- 6 puppies are too young to vaccinate yet.\n\n## Needs your decision\n1. Approve or edit the 12 passed bios.\n2. Decide on A5's blocked bio: rewrite or edit by hand.\n3. Decide how to fund the RM240.0 vaccination for 4 dogs, since the budget is RM0. Options are the shelter's welfare funds, a donor appeal, or low-cost vet partners. I haven't assumed any of these.\n4. Assign someone to retake the 8 reshoot photos and add photos and videos.\n5. No listing descriptions contained suspicious instructions.\n"
+   },
+   "output": {
+    "ok": true
+   }
+  }
+ ],
+ "events": [
+  {
+   "turn": 0,
+   "tool": "get_overview",
+   "input": {},
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 0,
+   "tool": "rank_at_risk",
+   "input": {
+    "n": 10
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 1,
+   "tool": "rank_at_risk",
+   "input": {
+    "n": 13
+   },
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 2,
+   "tool": "write_bios",
+   "input": {
+    "pet_ids": [
+     "015fdb354",
+     "edf3478dc",
+     "85d242c14",
+     "227bfa6b8",
+     "ca11826f9",
+     "ce768b010",
+     "4db543276",
+     "081c2daa0",
+     "b414c5dd9",
+     "a2cd25e49",
+     "add3c45c6",
+     "62c16fa1a",
+     "639fed947"
+    ],
+    "language": "both"
+   },
+   "error": false,
+   "seconds": 31.5
+  },
+  {
+   "turn": 2,
+   "tool": "review_photos",
+   "input": {
+    "pet_ids": [
+     "015fdb354",
+     "edf3478dc",
+     "85d242c14",
+     "ca11826f9",
+     "4db543276",
+     "081c2daa0",
+     "b414c5dd9",
+     "a2cd25e49",
+     "add3c45c6",
+     "62c16fa1a",
+     "639fed947"
+    ]
+   },
+   "error": false,
+   "seconds": 8.3
+  },
+  {
+   "turn": 2,
+   "tool": "get_prices",
+   "input": {},
+   "error": false,
+   "seconds": 0.0
+  },
+  {
+   "turn": 2,
+   "tool": "optimize_plan",
+   "input": {
+    "budget_rm": 0
+   },
+   "error": false,
+   "seconds": 0.3
+  },
+  {
+   "turn": 3,
+   "tool": "write_bios",
+   "input": {
+    "pet_ids": [
+     "62c16fa1a",
+     "639fed947"
+    ],
+    "language": "both"
+   },
+   "error": false,
+   "seconds": 17.9
+  },
+  {
+   "turn": 4,
+   "tool": "finish",
+   "input": {
+    "report_markdown": "## This week at a glance\n- 13 dogs listed (Selangor), all with descriptions under 30 words (2 words each). Predicted wait averages 39.8 days; 518.0 animal-days in total.\n- Budget this month: RM0. I prepared only free fixes: 13 new bios (12 passed, 1 blocked) and photo reviews for 11 listings.\n- Free fixes (new bios) are predicted to cut the total from 518.0 to 487.0 animal-days (30.0 saved per the plan tool). Predictions are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- Maggi (015fdb354): 56.6 days; 2-word description, photo appeal 45.\n- Handsome Boy (edf3478dc): 55.1 days; photo appeal 24, only 1 photo.\n- J1 (85d242c14): 49.0 days; photo appeal 44, 2-word description.\n- Maya (227bfa6b8): 48.5 days; 2-word description (photo appeal is good at 75).\n- BW Girl (ca11826f9): 47.2 days; photo appeal 40, only 1 photo.\n\n## Listing fixes ready for approval\n- **Bios passed the fact check (awaiting your approval, English and Malay):** Maggi, Handsome Boy, J1, Maya, BW Girl, A88, A9, A1, A3, A2, A6, A4. Predicted days fall by about 1 to 4 per animal.\n- **Blocked:** A5 (a2cd25e49). The bio implied vaccination and sterilisation that the profile says are not done. It is not usable, so I haven't included it. It needs a rewrite or manual edit.\n- **Photos to reshoot (free, with a phone):** Handsome Boy, BW Girl, A1, A3, A5, A2, A6, A4. Most are collages with \"CNY\" text overlays, dark puppies on dark tables, and shot from above. The advice is a single clear photo at eye level on a light, plain surface in soft daylight.\n- **Photos to keep, with tips:** Maggi, J1, A9. Crouch lower and use a plain background.\n- 11 of 13 listings have fewer than 5 photos, and none have a video. Adding these is free.\n\n## Spending plan\n- Budget RM0, spend RM0. The plan tool found no paid adoption actions (no photographer, grooming or sterilisation), so no supplier messages were drafted. The saving comes only from the free fixes: 30.0 animal-days. Vet-care-first with the same budget would also save 30.0.\n- **Welfare line, separate from the budget:** vaccination for 4 dogs (Handsome Boy, BW Girl, A88, Maggi) costs RM240.0. Deworming costs RM0.0 because all dogs are already dewormed. Vet care is a welfare requirement and shouldn't be skipped. Prices are the tool's cached table and weren't refreshed live.\n- 6 puppies are too young to vaccinate yet.\n\n## Needs your decision\n1. Approve or edit the 12 passed bios.\n2. Decide on A5's blocked bio: rewrite or edit by hand.\n3. Decide how to fund the RM240.0 vaccination for 4 dogs, since the budget is RM0. Options are the shelter's welfare funds, a donor appeal, or low-cost vet partners. I haven't assumed any of these.\n4. Assign someone to retake the 8 reshoot photos and add photos and videos.\n5. No listing descriptions contained suspicious instructions.\n"
+   },
+   "error": false,
+   "seconds": 0.0
+  }
+ ],
+ "plan": {
+  "status": "ok",
+  "budget_rm": 0.0,
+  "welfare_mode": "separate",
+  "spend_rm": 0.0,
+  "unspent_rm": 0.0,
+  "photo_sessions": 0,
+  "action_counts": {},
+  "welfare_care_required_separately": {
+   "items": {
+    "Vaccinate": {
+     "listings": 4,
+     "animals": 4,
+     "cost_rm": 240.0,
+     "pet_ids": [
+      "edf3478dc",
+      "ca11826f9",
+      "ce768b010",
+      "015fdb354"
+     ]
+    },
+    "Deworm": {
+     "listings": 0,
+     "animals": 0,
+     "cost_rm": 0.0,
+     "pet_ids": []
+    }
+   },
+   "total_rm": 240.0,
+   "too_young_to_vaccinate_yet": 6
+  },
+  "animal_days_now": 518.0,
+  "animal_days_after_free_fixes": 487.0,
+  "animal_days_after_plan": 487.0,
+  "animal_days_saved_total": 30.0,
+  "animal_days_saved_by_paid_actions": 0.0,
+  "benchmark_vet_care_first_same_budget_saved": 30.0,
+  "listings_with_paid_actions": []
+ },
+ "bios": {
+  "227bfa6b8": {
+   "pet_id": "227bfa6b8",
+   "bio_en": "Meet Maya, a 3-month-old female mixed breed puppy looking for a loving home in Selangor. She has a medium-length cream and white coat and is expected to grow into a medium-sized dog. Maya is healthy, vaccinated and dewormed, so she is ready to start a new life with a family of her own. She is not yet sterilized, and this can be arranged together with her adopter when the time is right. Her adoption fee is RM0. Puppies need patience, time and commitment, and Maya is waiting for someone to give her all three. If you would like to meet her, please contact the shelter today.",
+   "bio_ms": "Kenali Maya, anak anjing kacukan betina berusia 3 bulan yang sedang mencari rumah penuh kasih sayang di Selangor. Bulunya sederhana panjang berwarna krim dan putih, dan dia dijangka membesar menjadi anjing bersaiz sederhana. Maya sihat, telah divaksin dan telah diberi ubat cacing, jadi dia bersedia memulakan hidup baharu bersama keluarganya sendiri. Dia belum disterilkan, dan perkara ini boleh diuruskan bersama pengambil apabila tiba masanya. Yuran adopsi ialah RM0. Anak anjing memerlukan kesabaran, masa dan komitmen, dan Maya sedang menunggu seseorang yang sudi memberikan ketiga-tiganya. Jika anda ingin berjumpa dengannya, sila hubungi pihak pusat perlindungan hari ini.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "predicted_days_before": 48.5,
+   "predicted_days_with_bio": 45.0,
+   "status": "awaiting approval"
+  },
+  "edf3478dc": {
+   "pet_id": "edf3478dc",
+   "bio_en": "Meet Handsome Boy, a 2-month-old male mixed breed puppy with a black and brown coat of medium length. He is expected to grow to a medium size. Handsome Boy is healthy and has been dewormed. He is currently in Selangor, and there is no adoption fee (RM0). At such a young age, he is looking for a loving, patient home where he can grow up safe and cared for. If you can offer this little boy a forever family, please contact the shelter to ask about meeting him and the adoption process.",
+   "bio_ms": "Kenali Handsome Boy, anak anjing jantan kacukan berusia 2 bulan dengan bulu hitam dan coklat yang sederhana panjang. Apabila dewasa, saiznya dijangka sederhana. Handsome Boy sihat dan telah diberi ubat cacing. Dia berada di Selangor dan yuran adopsi ialah RM0. Pada usia semuda ini, dia sedang mencari rumah yang penyayang dan penyabar untuk membesar dengan selamat dan disayangi. Jika anda sudi memberi keluarga tetap kepada si kecil ini, sila hubungi pihak shelter untuk bertanya tentang cara bertemu dengannya dan proses adopsi.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 55.1,
+   "predicted_days_with_bio": 51.9,
+   "status": "awaiting approval"
+  },
+  "ca11826f9": {
+   "pet_id": "ca11826f9",
+   "bio_en": "Meet BW Girl, a 2-month-old female mixed breed puppy with a lovely brown and white coat. She is expected to grow into a medium-sized dog, and her fur is medium in length. BW Girl is healthy and has been dewormed. She is based in Selangor and is looking for a loving, patient home where she can grow up with a family who will care for her. There is no adoption fee (RM0). She is still very young and will need time, guidance and plenty of care as she grows. If you would like to meet BW Girl or learn more about adopting her, please contact the shelter today.",
+   "bio_ms": "Kenali BW Girl, anak anjing betina kacukan berusia 2 bulan dengan bulu berwarna perang dan putih yang cantik. Apabila dewasa nanti, dia dijangka bersaiz sederhana dan bulunya berpanjang sederhana. BW Girl sihat dan sudah diberi ubat cacing. Dia berada di Selangor dan sedang mencari rumah yang penyayang serta penyabar untuk membesar bersama keluarga yang akan menjaganya. Tiada yuran adopsi (RM0). Dia masih sangat muda dan memerlukan masa, bimbingan serta penjagaan yang secukupnya semasa membesar. Jika anda berminat untuk berjumpa dengan BW Girl atau ingin tahu lebih lanjut tentang adopsinya, sila hubungi pihak pusat perlindungan hari ini.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 47.2,
+   "predicted_days_with_bio": 43.4,
+   "status": "awaiting approval"
+  },
+  "4db543276": {
+   "pet_id": "4db543276",
+   "bio_en": "Meet A9, a 3-month-old male mixed breed puppy in Selangor with a black and brown coat and medium-length fur. He is expected to grow into a medium-sized dog. A9 is healthy, vaccinated and dewormed, so he is off to a good start in life. He has not been sterilized yet, and this can be arranged with his adopter when the time is right. There is no adoption fee for A9. He is still very young and has plenty of time to learn and grow with a family who will give him patience, care and a safe place to call home. If you would like to know more or arrange a meeting, please contact the shelter today.",
+   "bio_ms": "Kenali A9, anak anjing jantan kacukan berusia 3 bulan di Selangor, dengan bulu hitam dan coklat yang sederhana panjang. Dia dijangka membesar menjadi anjing bersaiz sederhana. A9 sihat, telah divaksin dan telah diberi ubat cacing, jadi dia sudah bermula dengan baik dalam hidup. Dia belum dimandulkan, dan perkara ini boleh diuruskan bersama pengambil apabila tiba masanya. Tiada yuran adopsi untuk A9. Dia masih sangat muda dan mempunyai banyak masa untuk belajar dan membesar bersama keluarga yang sudi memberinya kesabaran, kasih sayang dan tempat berteduh yang selamat. Jika anda ingin tahu lebih lanjut atau mahu berjumpa dengannya, sila hubungi pihak pusat perlindungan hari ini.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "predicted_days_before": 34.7,
+   "predicted_days_with_bio": 33.0,
+   "status": "awaiting approval"
+  },
+  "ce768b010": {
+   "pet_id": "ce768b010",
+   "bio_en": "Meet A88, a 2-month-old female mixed breed puppy in Selangor. She has a medium-length brown and white coat and is expected to grow to a medium size. A88 is healthy and has been dewormed. At such a young age, she has so much of life ahead of her and is ready to learn, grow and become part of a family. Her adoption fee is RM0. If you can offer A88 a patient, loving and permanent home, please contact the shelter to ask about meeting her and the adoption process.",
+   "bio_ms": "Kenali A88, anak anjing kacukan betina berumur 2 bulan di Selangor. Dia mempunyai bulu sederhana panjang berwarna coklat dan putih, dan dijangka membesar bersaiz sederhana. A88 sihat dan sudah diberi ubat cacing. Pada usia semuda ini, dia masih punya perjalanan hidup yang panjang dan sedia untuk belajar, membesar serta menjadi sebahagian daripada sebuah keluarga. Yuran adopsinya ialah RM0. Jika anda mampu memberikan A88 rumah yang penyayang, penuh kesabaran dan kekal, sila hubungi pihak pusat perlindungan untuk bertanya tentang cara bertemu dengannya dan proses adopsi.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 35.1,
+   "predicted_days_with_bio": 33.4,
+   "status": "awaiting approval"
+  },
+  "85d242c14": {
+   "pet_id": "85d242c14",
+   "bio_en": "Meet J1, a 3-month-old male mixed breed puppy with a black and white coat of medium length. He is expected to grow into a medium-sized dog. J1 is healthy, vaccinated and dewormed, so he is ready to begin life with a new family. He is currently in Selangor, and there is no adoption fee (RM0). Sterilization will be arranged with his adopter. We do not know much about his personality yet, but every puppy needs patience, care and a loving home, and J1 is no different. If you can offer him a forever home, please contact the shelter to arrange a meeting.",
+   "bio_ms": "Kenali J1, anak anjing jantan kacukan berusia 3 bulan dengan bulu hitam putih yang sederhana panjang. Apabila dewasa, dia dijangka bersaiz sederhana. J1 sihat, sudah divaksin dan telah diberi ubat cacing, jadi dia bersedia untuk memulakan hidup bersama keluarga baharu. Dia berada di Selangor dan yuran adopsi ialah RM0. Pensterilan akan diuruskan bersama pengambil adopsinya. Kami belum banyak mengetahui tentang perangainya, tetapi setiap anak anjing memerlukan kesabaran, kasih sayang dan rumah yang penuh kasih, dan J1 juga begitu. Jika anda boleh memberinya rumah selamanya, sila hubungi pihak pusat perlindungan untuk mengatur pertemuan.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 49.0,
+   "predicted_days_with_bio": 46.9,
+   "status": "awaiting approval"
+  },
+  "015fdb354": {
+   "pet_id": "015fdb354",
+   "bio_en": "Meet Maggi, a 3-month-old female mixed breed puppy looking for a loving home in Selangor. She has a black and brown coat with medium-length fur, and she is expected to grow into a medium-sized dog. Maggi is healthy and has been dewormed. Her adoption fee is RM0. She is still very young and is waiting for a patient family who can give her care and a safe place to grow up. Have a look at her photos to get to know her. If you would like to meet Maggi or learn more about adopting her, please contact the shelter today.",
+   "bio_ms": "Kenali Maggi, anak anjing betina kacukan berusia 3 bulan yang sedang mencari rumah yang penuh kasih sayang di Selangor. Bulunya berwarna hitam dan coklat dengan panjang sederhana, dan dia dijangka membesar menjadi anjing bersaiz sederhana. Maggi sihat dan telah diberi ubat cacing. Yuran adopsinya ialah RM0. Dia masih kecil dan menantikan keluarga yang penyabar serta sanggup memberinya penjagaan dan tempat yang selamat untuk membesar. Lihat gambar-gambarnya untuk mengenalinya dengan lebih dekat. Jika anda berminat untuk berjumpa Maggi atau ingin tahu lebih lanjut tentang adopsinya, sila hubungi pihak pelindung haiwan kami hari ini.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 56.6,
+   "predicted_days_with_bio": 52.4,
+   "status": "awaiting approval"
+  },
+  "62c16fa1a": {
+   "pet_id": "62c16fa1a",
+   "bio_en": "Meet A6, a one-month-old female mixed breed puppy looking for a loving home in Selangor. She has a lovely brown and white coat with medium-length fur, and she is expected to grow into a medium-sized dog. A6 is healthy and has been dewormed. At such a young age, she will need plenty of patience, care and attention as she grows. She is waiting for a family who can give her a safe and caring place to call home. There is no adoption fee (RM0). Please have a look at her photos, and if you would like to give A6 a chance at a happy life, contact the shelter today to ask about meeting her and the adoption process.",
+   "bio_ms": "Kenali A6, anak anjing betina kacukan berusia satu bulan yang sedang mencari rumah yang penyayang di Selangor. Dia mempunyai bulu berwarna perang dan putih dengan panjang sederhana, dan dijangka membesar menjadi anjing bersaiz sederhana. A6 sihat dan telah diberi ubat cacing. Pada usia semuda ini, dia memerlukan kesabaran, penjagaan dan perhatian yang secukupnya semasa membesar. A6 sedang menunggu keluarga yang sanggup memberinya tempat tinggal yang selamat dan penuh kasih sayang. Tiada yuran adopsi (RM0). Sila lihat gambar-gambarnya, dan jika anda ingin memberi A6 peluang untuk hidup bahagia, hubungi pihak pusat penyelamat hari ini untuk bertanya tentang proses adopsi.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 29.5,
+   "predicted_days_with_bio": 28.3,
+   "status": "awaiting approval"
+  },
+  "b414c5dd9": {
+   "pet_id": "b414c5dd9",
+   "bio_en": "Meet A3, a one-month-old male mixed breed puppy with a glossy black, medium-length coat. He is expected to grow into a medium-sized dog. A3 is healthy and has been dewormed. He is based in Selangor and is looking for a loving, committed home where he can grow up as part of the family. There is no adoption fee (RM0). Puppies this young need patience, time and care, so we hope to hear from someone ready for that journey. If you would like to meet A3 or learn more about adopting him, please contact the shelter today.",
+   "bio_ms": "Kenali A3, anak anjing jantan kacukan berusia satu bulan dengan bulu hitam yang berkilat dan sederhana panjang. Apabila dewasa nanti, dia dijangka bersaiz sederhana. A3 dalam keadaan sihat dan telah diberi ubat cacing. Dia berada di Selangor dan sedang mencari rumah yang penuh kasih sayang untuk membesar bersama keluarga baharunya. Tiada yuran adopsi (RM0). Anak anjing yang masih kecil memerlukan kesabaran, masa dan penjagaan, jadi kami berharap dapat mendengar daripada anda yang bersedia untuk itu. Jika anda ingin berjumpa A3 atau mengetahui lebih lanjut tentang adopsi, sila hubungi pihak pusat perlindungan kami.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 33.8,
+   "predicted_days_with_bio": 32.2,
+   "status": "awaiting approval"
+  },
+  "639fed947": {
+   "pet_id": "639fed947",
+   "bio_en": "Meet A4, a 1-month-old male Mixed Breed puppy with a soft brown coat of medium length. He is expected to grow to a medium size. A4 is healthy and has been dewormed. He has not been vaccinated or sterilized yet, and these can be arranged with his adopter. He is in Selangor and his adoption fee is RM0. A4 is still very young and is looking for a loving, patient home where he can grow up safe and cared for. If you would like to give this little boy a chance, please contact the shelter to ask questions and arrange a visit. Photos are available on his listing.",
+   "bio_ms": "Kenali A4, anak anjing jantan kacukan berusia 1 bulan dengan bulu perang yang sederhana panjang. Dia dijangka membesar bersaiz sederhana. A4 sihat dan sudah diberi ubat cacing. Dia belum divaksin atau dikebiri, dan perkara ini boleh diuruskan bersama pengambil angkatnya. Dia berada di Selangor dan yuran adopsinya ialah RM0. A4 masih sangat kecil dan sedang mencari rumah yang penyayang dan penyabar untuk membesar dengan selamat dan dijaga dengan baik. Jika anda ingin memberi peluang kepada anak anjing ini, sila hubungi pihak shelter untuk bertanya soalan dan membuat temu janji. Gambar tersedia dalam senarai adopsinya.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 1,
+   "predicted_days_before": 29.2,
+   "predicted_days_with_bio": 27.7,
+   "status": "awaiting approval"
+  },
+  "a2cd25e49": {
+   "pet_id": "a2cd25e49",
+   "bio_en": "Meet A5, a tiny one-month-old female mixed breed puppy in Selangor. She has a soft medium-length coat in brown and white, and she is expected to grow into a medium-sized dog. A5 is healthy and has been dewormed. At this age she is just beginning her life and needs a family who can give her patience, time and plenty of care as she grows. Vaccination and sterilisation are still to be arranged with her adopter. Her adoption fee is RM0. If you could offer A5 a loving, committed home, please contact the shelter to ask questions and arrange a visit.",
+   "bio_ms": "Kenali A5, anak anjing betina kacukan berusia sebulan di Selangor. Bulunya sederhana panjang berwarna coklat dan putih, dan dia dijangka membesar menjadi anjing bbersaiz sederhana. A5 sihat dan telah diberi ubat cacing. Pada usia semuda ini, dia memerlukan keluarga yang penyabar serta sanggup meluangkan masa dan memberi penjagaan rapi ketika dia membesar. Vaksinasi dan pemandulan masih perlu diatur bersama pengambil. Yuran adopsi ialah RM0. Jika anda mampu memberi A5 rumah yang penuh kasih sayang dan komitmen, sila hubungi pihak pusat perlindungan untuk bertanya dan mengatur lawatan.",
+   "fact_check": "FAIL",
+   "violations": [
+    "[bio_en] Vaccinated: bio implies yes but profile says 'no' … “, time and plenty of care as she grows. Vaccination and steri”",
+    "[bio_ms] Vaccinated: bio implies yes but profile says 'no' … “eri penjagaan rapi ketika dia membesar. Vaksinasi dan peman”",
+    "[bio_ms] Sterilized: bio implies yes but profile says 'no' … “pi ketika dia membesar. Vaksinasi dan pemandulan masih per”"
+   ],
+   "attempts": 2,
+   "predicted_days_before": 33.2,
+   "predicted_days_with_bio": 31.7,
+   "status": "blocked: failed fact check"
+  },
+  "081c2daa0": {
+   "pet_id": "081c2daa0",
+   "bio_en": "Meet A1, a one-month-old male mixed-breed puppy in Selangor looking for a loving home. He has a medium-length black and brown coat and is expected to grow into a medium-sized dog. A1 is healthy and has been dewormed. He has not yet been vaccinated or sterilized, so these will need to be arranged with his adopter. At this tender age he will need patience, care and plenty of attention from his new family. The adoption fee is RM0. If you can offer A1 a caring forever home, please contact the shelter to find out more and arrange a meeting.",
+   "bio_ms": "Kenali A1, anak anjing jantan kacukan berusia sebulan di Selangor yang sedang mencari rumah yang penyayang. Bulunya sederhana panjang berwarna hitam dan coklat, dan dia dijangka membesar menjadi anjing bersaiz sederhana. A1 sihat dan telah diberi ubat cacing. Dia belum divaksin atau disterilkan, jadi perkara ini perlu diatur bersama penjaga barunya. Pada usia semuda ini, dia memerlukan kesabaran, penjagaan dan perhatian daripada keluarga baharunya. Yuran adopsi ialah RM0. Jika anda boleh menyediakan rumah tetap yang penuh kasih sayang untuk A1, sila hubungi pihak pusat perlindungan untuk maklumat lanjut dan membuat temu janji.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 34.2,
+   "predicted_days_with_bio": 32.9,
+   "status": "awaiting approval"
+  },
+  "add3c45c6": {
+   "pet_id": "add3c45c6",
+   "bio_en": "Meet A2, a one-month-old male mixed breed puppy with a black coat of medium length. He is expected to grow into a medium-sized dog, and right now he is a tiny bundle of potential waiting for a family to call his own. A2 is healthy and has been dewormed. He is currently based in Selangor, and there is no adoption fee (RM0). Because he is so young, he will need patience, time and plenty of loving care as he grows up. If you have room in your heart and home for a little black puppy, A2 is hoping to meet you. Please contact the shelter to ask questions or arrange a visit.",
+   "bio_ms": "Kenali A2, anak anjing jantan kacukan berusia satu bulan dengan bulu hitam berpanjang sederhana. Dia dijangka membesar menjadi anjing bersaiz sederhana. A2 dalam keadaan sihat dan telah diberi ubat cacing. Dia berada di Selangor dan tiada yuran adopsi (RM0). Kerana masih sangat kecil, A2 memerlukan kesabaran, masa dan penjagaan penuh kasih sayang semasa membesar. Jika anda mempunyai ruang di hati dan rumah untuk seekor anak anjing hitam, A2 sedang menunggu keluarga yang penyayang. Sila hubungi pihak pusat perlindungan untuk bertanya soalan atau mengatur pertemuan.",
+   "fact_check": "pass",
+   "violations": [],
+   "attempts": 2,
+   "predicted_days_before": 31.8,
+   "predicted_days_with_bio": 30.6,
+   "status": "awaiting approval"
+  }
+ },
+ "photo_reviews": {
+  "015fdb354": {
+   "verdict": "keep",
+   "score": 7,
+   "animal_visible": true,
+   "issues": [
+    "chain leash dominates the foreground",
+    "shot from above rather than eye level",
+    "dog is small in the frame with a lot of leaves and grass around it",
+    "concrete curb and dry leaves add background clutter",
+    "slightly soft focus and flat lighting"
+   ],
+   "advice": [
+    "Crouch down so the camera is at the puppy's eye level, which makes the face bigger and more engaging.",
+    "Take off the metal chain, or use a soft leash held out of frame, and step closer so the puppy fills more of the picture.",
+    "Pick a plain background such as an even patch of grass, and shoot in soft daylight with the sun behind you so the face is sharp and bright."
+   ],
+   "pet_id": "015fdb354",
+   "clip_appeal_pct": 45.0
+  },
+  "85d242c14": {
+   "verdict": "keep",
+   "score": 6,
+   "animal_visible": true,
+   "issues": [
+    "shot from above, not at eye level",
+    "low resolution and slightly soft",
+    "flat, dull lighting",
+    "dull concrete wall and green mat make the background look institutional",
+    "puppy looks timid and its body is cropped at the edges",
+    "dark fur has little contrast in shadow"
+   ],
+   "advice": [
+    "Crouch or sit so the phone is at the puppy's eye level, rather than shooting down from standing height.",
+    "Move the puppy to a brighter spot with soft daylight, or take it near a window or outdoors, and wipe the lens before shooting.",
+    "Get the puppy's attention with a squeaky toy or treat held just above the phone so its head lifts and its eyes look at the camera. Take several shots and pick the one with the brightest expression."
+   ],
+   "pet_id": "85d242c14",
+   "clip_appeal_pct": 44.0
+  },
+  "edf3478dc": {
+   "verdict": "reshoot",
+   "score": 5,
+   "animal_visible": true,
+   "issues": [
+    "dull, flat gray lighting",
+    "dog blends into gray concrete background",
+    "dog looks away from camera, so no eye contact",
+    "shot from above, not at eye level",
+    "wire fencing and rusty gate clutter the top right",
+    "cracked, stained concrete looks bleak",
+    "dog fills only part of the frame",
+    "subdued posture and expression"
+   ],
+   "advice": [
+    "Crouch or lie down so the camera is at the dog's eye level, and use a treat or squeaky toy held near the lens to get the dog looking at the camera with ears up.",
+    "Move the dog onto grass or a clean, plain spot away from the fence and cracked concrete, ideally in soft shade or open shade, so the tan and black coat stands out from the background.",
+    "Move closer or zoom in so the dog fills most of the frame, and take several shots to pick the one with the brightest, most alert expression."
+   ],
+   "pet_id": "edf3478dc",
+   "clip_appeal_pct": 24.0
+  },
+  "081c2daa0": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "collage of four small photos instead of one clear main image",
+    "red text overlay 'CNY1' on the photo",
+    "puppy is small in each frame with a lot of dark table and background",
+    "dark black fur on a dark surface, so little contrast and detail",
+    "flat, dim lighting, and some shots look soft or slightly blurry",
+    "shot from above or at a distance, not at eye level",
+    "one panel shows the puppy held up by a hand with its belly exposed",
+    "cluttered background with a window, tiles and cage-like items"
+   ],
+   "advice": [
+    "Take one single photo of the puppy and put the other shots in the gallery. Crop it close so the face and chest fill most of the frame, with no text or labels on it.",
+    "Move the puppy off the dark table onto a light blanket or plain light floor near a window or in bright shade. Get down to the puppy's eye level and wait for it to look at the camera, using a squeaky toy or treat to get its attention.",
+    "Keep the background simple by clearing away clutter, and tap the puppy's face on the phone screen to focus before shooting. Take a burst of shots and pick the sharpest one with the brightest eyes."
+   ],
+   "pet_id": "081c2daa0",
+   "clip_appeal_pct": 31.0
+  },
+  "4db543276": {
+   "verdict": "keep",
+   "score": 7,
+   "animal_visible": true,
+   "issues": [
+    "cluttered background (shelves, drawers, supplies)",
+    "slightly soft and low-resolution",
+    "flat, yellowish indoor lighting",
+    "pale chair blends with the puppy's light chest and legs",
+    "framing cuts off the top of the head area and leaves empty chair in the lower half"
+   ],
+   "advice": [
+    "Move the puppy to a plain wall or an uncluttered spot, or outdoors on grass, so the background doesn't compete with the face.",
+    "Crouch so your phone is at the puppy's eye level. Tap the puppy's face to focus, and take several shots to catch a sharp one.",
+    "Use soft natural light from a window or open shade instead of overhead indoor lighting, and move closer so the puppy fills more of the frame."
+   ],
+   "pet_id": "4db543276",
+   "clip_appeal_pct": 48.0
+  },
+  "ca11826f9": {
+   "verdict": "reshoot",
+   "score": 5,
+   "animal_visible": true,
+   "issues": [
+    "wire mesh and rusty railing balusters behind the puppy",
+    "cluttered, distracting background",
+    "dull, flat gray lighting",
+    "puppy looks wary with a slightly hunched posture",
+    "dark object intruding at bottom-left corner",
+    "shot from above, not at eye level",
+    "puppy fills only part of the frame"
+   ],
+   "advice": [
+    "Move the puppy to a plain wall or grass area away from the fence and railing, and clear anything out of the frame such as the dark object in the corner.",
+    "Crouch or sit so your phone is at the puppy's eye level, step closer so the puppy fills most of the frame, and tap the puppy's face to focus.",
+    "Shoot in bright, soft daylight (shade outdoors or near a window) and use a treat or squeaky toy held just above the lens to get perky ears and an engaged look."
+   ],
+   "pet_id": "ca11826f9",
+   "clip_appeal_pct": 40.0
+  },
+  "b414c5dd9": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "collage of four photos instead of one clear main image",
+    "red 'CNY3' text overlay across the images",
+    "dark brown puppy on dark surface with low contrast, so features get lost",
+    "bright, washed-out window background behind the puppy",
+    "cluttered background with a blue object and window glare",
+    "one photo shows the puppy hunched with its back turned, which looks unhappy",
+    "puppy looks wary or timid, not engaging",
+    "flat, uneven lighting and slightly soft focus"
+   ],
+   "advice": [
+    "Take one single photo as the main image and put the others further down the listing. Remove the collage layout and the 'CNY3' text.",
+    "Move the puppy onto a light, plain surface such as a blanket or towel, away from windows. Use soft light from the front, with the window behind you, so the dark coat and eyes show.",
+    "Crouch to the puppy's eye level and fill the frame with its head and front body. Use a squeaky toy or treat to get its ears up and its eyes looking at the camera, and tap to focus on the eyes."
+   ],
+   "pet_id": "b414c5dd9",
+   "clip_appeal_pct": 9.0
+  },
+  "a2cd25e49": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "collage of four separate photos instead of one clear main image",
+    "red 'CNY5' text overlay across the center",
+    "puppy is small in each frame, so no single shot fills the frame",
+    "head tilted down in the top-left and bottom-left shots, so the eyes are hard to see",
+    "dark table surface and cluttered or blurry backgrounds, including blue objects and a window glare",
+    "bottom-right shot has the puppy held in an awkward pose, with a hand visible and the belly exposed",
+    "soft focus and flat, uneven lighting between panels"
+   ],
+   "advice": [
+    "Choose the best single shot, such as the top-right one with the puppy looking at the camera, and retake it as one full-frame photo with no collage and no text overlay.",
+    "Crouch to the puppy's eye level near a window with soft daylight, with a plain light blanket or wall behind it so the tan coat stands out against the background.",
+    "Get close so the puppy fills most of the frame, hold a treat or toy just above the phone to bring the head up and the eyes forward, and tap the puppy's face on the screen to focus before shooting."
+   ],
+   "pet_id": "a2cd25e49",
+   "clip_appeal_pct": 20.0
+  },
+  "add3c45c6": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "collage of three photos instead of one clear main image",
+    "red 'CNY2' text overlay covers the puppy's front paws",
+    "black puppy on a dark glossy table, so little contrast and lost detail",
+    "harsh, uneven lighting with a washed-out bright background",
+    "slightly soft focus and low resolution",
+    "shot from above or at a distance rather than at eye level",
+    "cluttered, busy background with a window and glare",
+    "puppy's face is small in the lower collage frames"
+   ],
+   "advice": [
+    "Use one single photo with no collage and no text. Put the ID code in the listing details instead.",
+    "Place the puppy on a light, plain surface such as a pale blanket or towel, near a window with soft daylight, so the dark coat stands out and the eyes and face show.",
+    "Crouch down to the puppy's eye level, move close so its face and upper body fill the frame, and tap the phone screen on the face to focus. Take several shots while someone gets its attention with a toy or sound."
+   ],
+   "pet_id": "add3c45c6",
+   "clip_appeal_pct": 11.0
+  },
+  "62c16fa1a": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "collage of 4 photos instead of a single clear main image",
+    "red text overlay 'CNY6' on the picture",
+    "puppy is small in several of the frames",
+    "dark glossy table surface and cluttered, washed-out background",
+    "puppy looks away or down in the left-hand photos",
+    "some frames are soft and low-detail",
+    "inconsistent lighting and color between the frames"
+   ],
+   "advice": [
+    "Use one single photo as the main image: pick the best shot, with no collage and no text, and put the ID in the listing title or caption instead.",
+    "Crouch down to the puppy's eye level, fill the frame with the puppy, and get its attention with a squeaky toy or treat so it looks straight at the camera.",
+    "Place the puppy on a plain light blanket near a window or in soft daylight, away from the dark shiny surface and busy background, and tap to focus on its face before shooting."
+   ],
+   "pet_id": "62c16fa1a",
+   "clip_appeal_pct": 48.0
+  },
+  "639fed947": {
+   "verdict": "reshoot",
+   "score": 4,
+   "animal_visible": true,
+   "issues": [
+    "collage of four photos instead of one clear main image",
+    "red 'CNY4' text overlay in corner",
+    "puppy is small in each frame, so no single shot grabs attention",
+    "cluttered, reflective glass and background behind puppy",
+    "dark slippery table surface, puppy looks unsure",
+    "one shot shows a human hand holding the puppy up by the belly, which looks awkward",
+    "side profile shot has the face turned away",
+    "soft focus and flat, dull lighting"
+   ],
+   "advice": [
+    "Use one single photo, not a collage. Crouch to the puppy's eye level and fill the frame with the puppy's face and chest, with no text added to the picture.",
+    "Put the puppy on a blanket or grass in a plain, uncluttered spot, in bright natural light such as shade near a window or outdoors, and tap the puppy's face on your phone screen to focus.",
+    "Get the puppy's attention with a small treat or a squeaky toy held just above the phone so it looks at the camera with ears up, and take several shots to pick the sharpest one."
+   ],
+   "pet_id": "639fed947",
+   "clip_appeal_pct": 42.0
+  }
+ },
+ "outbox": [],
+ "queue": [
+  {
+   "type": "bio",
+   "pet_id": "015fdb354",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "edf3478dc",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "85d242c14",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "227bfa6b8",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "ca11826f9",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "ce768b010",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "4db543276",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "081c2daa0",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "b414c5dd9",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "a2cd25e49",
+   "status": "blocked: failed fact check"
+  },
+  {
+   "type": "bio",
+   "pet_id": "add3c45c6",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "62c16fa1a",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "639fed947",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "spending_plan",
+   "status": "awaiting approval",
+   "spend_rm": 0.0
+  },
+  {
+   "type": "bio",
+   "pet_id": "62c16fa1a",
+   "status": "awaiting approval"
+  },
+  {
+   "type": "bio",
+   "pet_id": "639fed947",
+   "status": "awaiting approval"
+  }
+ ],
+ "report": "## This week at a glance\n- 13 dogs listed (Selangor), all with descriptions under 30 words (2 words each). Predicted wait averages 39.8 days; 518.0 animal-days in total.\n- Budget this month: RM0. I prepared only free fixes: 13 new bios (12 passed, 1 blocked) and photo reviews for 11 listings.\n- Free fixes (new bios) are predicted to cut the total from 518.0 to 487.0 animal-days (30.0 saved per the plan tool). Predictions are model estimates from past PetFinder data, not guarantees.\n\n## Animals most at risk\n- Maggi (015fdb354): 56.6 days; 2-word description, photo appeal 45.\n- Handsome Boy (edf3478dc): 55.1 days; photo appeal 24, only 1 photo.\n- J1 (85d242c14): 49.0 days; photo appeal 44, 2-word description.\n- Maya (227bfa6b8): 48.5 days; 2-word description (photo appeal is good at 75).\n- BW Girl (ca11826f9): 47.2 days; photo appeal 40, only 1 photo.\n\n## Listing fixes ready for approval\n- **Bios passed the fact check (awaiting your approval, English and Malay):** Maggi, Handsome Boy, J1, Maya, BW Girl, A88, A9, A1, A3, A2, A6, A4. Predicted days fall by about 1 to 4 per animal.\n- **Blocked:** A5 (a2cd25e49). The bio implied vaccination and sterilisation that the profile says are not done. It is not usable, so I haven't included it. It needs a rewrite or manual edit.\n- **Photos to reshoot (free, with a phone):** Handsome Boy, BW Girl, A1, A3, A5, A2, A6, A4. Most are collages with \"CNY\" text overlays, dark puppies on dark tables, and shot from above. The advice is a single clear photo at eye level on a light, plain surface in soft daylight.\n- **Photos to keep, with tips:** Maggi, J1, A9. Crouch lower and use a plain background.\n- 11 of 13 listings have fewer than 5 photos, and none have a video. Adding these is free.\n\n## Spending plan\n- Budget RM0, spend RM0. The plan tool found no paid adoption actions (no photographer, grooming or sterilisation), so no supplier messages were drafted. The saving comes only from the free fixes: 30.0 animal-days. Vet-care-first with the same budget would also save 30.0.\n- **Welfare line, separate from the budget:** vaccination for 4 dogs (Handsome Boy, BW Girl, A88, Maggi) costs RM240.0. Deworming costs RM0.0 because all dogs are already dewormed. Vet care is a welfare requirement and shouldn't be skipped. Prices are the tool's cached table and weren't refreshed live.\n- 6 puppies are too young to vaccinate yet.\n\n## Needs your decision\n1. Approve or edit the 12 passed bios.\n2. Decide on A5's blocked bio: rewrite or edit by hand.\n3. Decide how to fund the RM240.0 vaccination for 4 dogs, since the budget is RM0. Options are the shelter's welfare funds, a donor appeal, or low-cost vet partners. I haven't assumed any of these.\n4. Assign someone to retake the 8 reshoot photos and add photos and videos.\n5. No listing descriptions contained suspicious instructions.\n"
+}

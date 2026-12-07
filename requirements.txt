@@ -11,3 +11,4 @@ torch>=2.2
 open_clip_torch>=2.24
 # live price agent (optional)
 anthropic>=0.40
+streamlit>=1.40
