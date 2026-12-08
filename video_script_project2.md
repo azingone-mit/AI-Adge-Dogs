@@ -1,21 +1,37 @@
 # Two-minute video script: Shelter Copilot (Project 2)
 
-About 290 words. Screen directions in brackets.
+No slides. Every visual is the local app or the presenters on camera. Screen directions in brackets.
 
-**[0:00 to 0:15] Hook.** [Problem slide]
-In Project 1 we learned that better listings, not vet records, get shelter animals adopted faster. But in our data, a third of listings have under 30 words, and shelter volunteers everywhere don’t have time to rewrite them.
+Recording tip: open the app on the Selangor dogs shelter with "Saved run" selected. Every screen below works without spending anything on API calls. Only press Run Copilot to show a live run.
 
-**[0:15 to 0:40] The agent.** [Workflow slide, then the app running live]
-Shelter Copilot does that weekly work for any shelter. We built and tested it on PetFinder.my data from Malaysia. It ranks animals by how long they’ll wait, rewrites thin bios in English and the local language, reviews each main photo, prices actions and builds a spending plan. Then it stops. The manager approves every bio and every ringgit.
+## 1. The problem (0:00 to 0:20)
+[Presenters on camera, or the app's This week screen]
+- Project 1 showed that better listings, not vet records, get animals adopted faster.
+- A third of listings in our data have under 30 words.
+- Volunteers don't have time to rewrite them, fix photos or plan a budget every week.
 
-**[0:40 to 1:00] Why it’s safe.** [Design slide]
-Every number comes from a tool, not the AI’s guess. Every bio passes a fact check against the shelter’s records. Vet care is always costed, never traded away. And public descriptions are treated as data, so hidden instructions get flagged, not followed.
+## 2. What Shelter Copilot does (0:20 to 0:50)
+[Double-click to open the app, This week screen, then click Run Copilot]
+- An agent any shelter can use, built and tested on PetFinder.my data from Malaysia.
+- Ranks animals by predicted wait, writes bios in English and Malay, flags photos to reshoot, prices actions and builds a spending plan.
+- Point at the yellow banner: nothing goes live until the manager approves it.
+- Runs on a laptop. A live run cost 16 cents and stops at 40 cents.
 
-**[1:00 to 1:30] Does it work?** [Results chart, then stress table]
-On five real shelters, its plans saved 1.7 times the animal-days of spending on vet care first. A chatbot without tools blew the budget in both shelters we tested. In stress tests, it refused a prompt injection, handled a zero budget, and said “infeasible” when the board’s rule couldn’t work.
+## 3. Why you can trust it (0:50 to 1:15)
+[Review drafts with Kiki, then Budget plan]
+- Every number comes from a tool, not the AI's guess.
+- Every bio is fact-checked against the shelter's records. Show Kiki: it catches the draft calling her healthy without saying she isn't sterilised.
+- Vet care has its own budget line, so it is always costed and never traded away.
+- Drag the budget slider: the plan updates instantly, at no cost.
 
-**[1:30 to 1:50] What testing taught us.** [Lessons chart]
-Our first version called unvaccinated puppies “healthy” and advertised animals already adopted. Evaluation caught both. After the fixes, misleading bios fell from 24% to 2%, using a model a twentieth of the price.
+## 4. Does it work? (1:15 to 1:45)
+[Budget plan curve, then the What the agent did screen]
+- On the curve: with the same budget, the Copilot plan line sits far above "vet care first". Across 5 real rescuers from PetFinder.my it saved 1.7x the animal-days (728 vs 423 at RM500, about US$120).
+- On What the agent did: every tool call is logged. 10 of 10 test runs finished with zero tool errors.
+- A chatbot without tools went over budget in both shelters we tested.
+- Testing caught bios calling unvaccinated puppies healthy. After the fixes, misleading bios fell from 24% to 2%, using a cheaper model.
 
-**[1:50 to 2:00] Ask.** [Limits slide]
-Next step: a four-week pilot with one partner shelter, recalibrated on its own adoptions, with human approval on every bio.
+## 5. What's next (1:45 to 2:00)
+[Back to presenters on camera]
+- Days saved are model estimates, so we'd prove them in a 4-week pilot with one partner shelter.
+- Recalibrate the model on that shelter's own adoptions, with human approval on every bio.

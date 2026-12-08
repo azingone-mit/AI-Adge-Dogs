@@ -348,7 +348,7 @@ async function vPlan(){
 function drawCurve(){const s=$('#curve');if(!s||!curve)return;const W=s.clientWidth,H=s.clientHeight,pl=44,pb=26,pt=10;
  const xs=b=>pl+(W-pl-10)*b/3000,ymax=Math.max(...curve.map(p=>Math.max(p[1],p[2])))*1.1||1,ys=v=>pt+(H-pt-pb)*(1-v/ymax);
  const line=(i,c,w)=>`<path d="${curve.map((p,j)=>(j?'L':'M')+xs(p[0]).toFixed(1)+','+ys(p[i]).toFixed(1)).join('')}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`;
- const ticks=[0,1000,2000,3000].map(b=>`<text x="${xs(b)}" y="${H-6}" font-size="12" fill="var(--faint)" text-anchor="middle">${rm(b)}</text>`).join('');
+ const ticks=[0,1000,2000,3000].map((b,i,a)=>`<text x="${xs(b)}" y="${H-6}" font-size="12" fill="var(--faint)" text-anchor="${i===0?'start':i===a.length-1?'end':'middle'}">${rm(b)}</text>`).join('');
  const yt=[0,ymax/2,ymax/1.1].map(v=>`<text x="${pl-8}" y="${ys(v)+4}" font-size="12" fill="var(--faint)" text-anchor="end">${Math.round(v)}</text><line x1="${pl}" x2="${W-10}" y1="${ys(v)}" y2="${ys(v)}" stroke="var(--line)"/>`).join('');
  const cur=curve.reduce((a,p)=>Math.abs(p[0]-S.budget)<Math.abs(a[0]-S.budget)?p:a);
  s.innerHTML=yt+ticks+line(2,'var(--faint)',2)+line(1,'var(--green)',3)+`<line x1="${xs(S.budget)}" x2="${xs(S.budget)}" y1="${pt}" y2="${H-pb}" stroke="var(--ink)" stroke-dasharray="3 4"/>`+
